@@ -1,0 +1,1353 @@
+{
+ "vendornotes": [
+  [
+   "我们抓到 TikTok 像素的 9 个站点全部同时有 Meta。反过来，AT&T、Verizon、Liberty Mutual、Uber 有 Meta 而没有 TikTok。",
+   "All nine sites where we captured the TikTok pixel also run Meta. Conversely AT&T, Verizon, Liberty Mutual and Uber run Meta without TikTok."
+  ],
+  [
+   "有像素的站点集中在服饰美妆 DTC 和零售（Sephora、Crocs、Gymshark、Fashion Nova、Nike、Ulta、Samsung）。电信、金融类头部广告主里只有 State Farm 有。",
+   "Sites with the pixel cluster in apparel and beauty DTC and retail (Sephora, Crocs, Gymshark, Fashion Nova, Nike, Ulta, Samsung). Among telecom and finance top spenders only State Farm has it."
+  ],
+  [
+   "8 个站点两个 IP 都没能完整加载。urlscan.io 过去 365 天的公开扫描显示 DoorDash 229 次中 136 次、Disney+ 78 次中 11 次、Wayfair 64 次中 5 次有 TikTok 请求；Shein 310 次、Temu 814 次、Allstate 119 次、Vinted 58 次、H-E-B 9 次都是 0 次。",
+   "Eight sites could not be loaded completely from either IP. Public urlscan.io scans from the last 365 days show a TikTok request in 136 of 229 DoorDash scans, 11 of 78 Disney+ scans and 5 of 64 Wayfair scans, and in none of 310 Shein, 814 Temu, 119 Allstate, 58 Vinted and 9 H-E-B scans."
+  ],
+  [
+   "Amazon、Walmart、Apple、Lego、Dollar Tree、Supercell、Keytruda 的首页没有第三方社交广告像素。这类广告主可能只用服务端回传，或以应用和站外渠道为主。",
+   "The homepages of Amazon, Walmart, Apple, Lego, Dollar Tree, Supercell and Keytruda carry no third-party social ad pixel. Such advertisers may rely on server-side reporting only, or on apps and off-site channels."
+  ],
+  [
+   "Adobe 在我们的首页抓包中没有任何广告标签，但 urlscan.io 过去 365 天的 3538 次公开扫描中有 672 次请求了 TikTok。矩阵中标为“仅第三方扫描见到”，不计入 9 个。",
+   "Adobe showed no ad tag in our homepage capture, but 672 of 3,538 public urlscan.io scans in the last 365 days requested TikTok. The matrix marks it as third-party scans only, and it is not counted among the nine."
+  ],
+  [
+   "按投放目标分组后，头部广告主中可能投网页转化的 12 个里有 6 个见到像素。缺口集中在 Liberty Mutual、AT&T、Verizon、Capital One 和 Lego。",
+   "Regrouped by campaign objective, 6 of the 12 top spenders likely to optimise to web conversions show the pixel. The gap is concentrated in Liberty Mutual, AT&T, Verizon, Capital One and Lego."
+  ]
+ ],
+ "deep.objective": {
+  "intro": [
+   "“17 个完整扫描的头部广告主中 3 个有像素”这个比例的分母里，有不以网页转化为目标的广告主。这里按可能的主要投放目标把 22 个头部广告主分成四组，只对可能以网页转化为目标的一组计算像素缺口。分组是推断，依据有三类：TikTok 官方案例里写明的投放目标、站点上是否装了其他社交平台的广告标签、业务模式。TikTok 创意中心能看到每条广告的目标和落地页，但按品牌搜索需要登录，本研究没有做。",
+   "The ratio \"3 of 17 completely scanned top spenders with the pixel\" has advertisers in its denominator that do not optimise to web conversions. Here the 22 top spenders are split into four groups by likely main campaign objective, and the pixel gap is computed only for the group likely to optimise to web conversions. The grouping is an inference from three kinds of evidence: objectives stated in official TikTok case studies, whether the site runs other social platforms' ad tags, and the business model. TikTok's Creative Center shows each ad's objective and landing page, but searching by brand needs a login and was not done here."
+  ],
+  "scols": [
+   [
+    "分组",
+    "Group"
+   ],
+   [
+    "广告主数",
+    "Advertisers"
+   ],
+   [
+    "见到像素",
+    "Pixel seen"
+   ],
+   [
+    "没有像素",
+    "No pixel"
+   ],
+   [
+    "未知",
+    "Unknown"
+   ],
+   [
+    "没有网页像素说明什么",
+    "What a missing web pixel means"
+   ]
+  ],
+  "srows": [
+   [
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    "12",
+    {
+     "st": "ok",
+     "t": [
+      "6（我们抓到 3 个，第三方扫描另见 3 个）",
+      "6 (3 captured by us, 3 more in third-party scans)"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "5",
+      "5"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "1",
+      "1"
+     ]
+    },
+    [
+     "真实缺口，或纯服务端接入",
+     "A real gap, or a server-only setup"
+    ]
+   ],
+   [
+    [
+     "应用为主",
+     "App-first"
+    ],
+    "2",
+    "0",
+    "1",
+    "1",
+    [
+     "合理。信号来自应用事件",
+     "Expected. Signal comes from app events"
+    ]
+   ],
+   [
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    "5",
+    "0",
+    "4",
+    "1",
+    [
+     "合理。目标是触达、到店或认知",
+     "Expected. The goal is reach, store visits or awareness"
+    ]
+   ],
+   [
+    [
+     "自有闭环",
+     "Closed loop"
+    ],
+    "3",
+    "0",
+    "3",
+    "0",
+    [
+     "合理。用自有标签和零售媒体归因",
+     "Expected. Attribution runs on own tags and retail media"
+    ]
+   ]
+  ],
+  "cols": [
+   [
+    "广告主",
+    "Advertiser"
+   ],
+   [
+    "分组",
+    "Group"
+   ],
+   [
+    "分组依据",
+    "Basis for the group"
+   ],
+   [
+    "依据来源",
+    "Source of evidence"
+   ],
+   [
+    "像素状态",
+    "Pixel status"
+   ],
+   [
+    "解读",
+    "Reading"
+   ]
+  ],
+  "rows": [
+   [
+    "Liberty Mutual (#3)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "保险报价在网页完成。站点装了 Meta、Snap、TTD、Amazon、Google 的标签。",
+     "Insurance quotes complete on the web. The site runs Meta, Snap, TTD, Amazon and Google tags."
+    ],
+    [
+     "站点上的其他标签",
+     "Other tags on the site"
+    ],
+    [
+     "没有（首页和车险页；公开扫描 0/47）",
+     "None (home and auto page; public scans 0/47)"
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "真实缺口",
+      "Real gap"
+     ]
+    }
+   ],
+   [
+    "AT&T (#10)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "套餐和设备在网页下单。站点装了 8 家广告厂商的标签，自有端点里有 ttclid 字段。",
+     "Plans and devices are ordered on the web. The site runs eight ad vendors and its own endpoint has a ttclid field."
+    ],
+    [
+     "站点上的其他标签",
+     "Other tags on the site"
+    ],
+    [
+     "没有（首页和套餐页；公开扫描无数据）",
+     "None (home and plans page; no public-scan data)"
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "真实缺口，或纯服务端",
+      "Real gap, or server-only"
+     ]
+    }
+   ],
+   [
+    "Verizon (#17)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "套餐和设备在网页下单。站点装了 10 家广告厂商的标签。",
+     "Plans and devices are ordered on the web. The site runs ten ad vendors."
+    ],
+    [
+     "站点上的其他标签",
+     "Other tags on the site"
+    ],
+    [
+     "没有（公开扫描 0/155）",
+     "None (public scans 0/155)"
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "真实缺口",
+      "Real gap"
+     ]
+    }
+   ],
+   [
+    "Capital One (#18)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "信用卡申请在网页完成。站点只有 Google。",
+     "Card applications complete on the web. The site runs Google only."
+    ],
+    [
+     "业务模式推断、站点上的其他标签",
+     "Business-model inference, Other tags on the site"
+    ],
+    [
+     "没有（公开扫描 0/146）",
+     "None (public scans 0/146)"
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "缺口，但它对所有社交平台都一样",
+      "A gap, but the same for every social platform"
+     ]
+    }
+   ],
+   [
+    "Lego (#15)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "官网有电商，但本地只见到标签管理器，没有任何广告标签。也可能以品牌和零售商渠道为主。",
+     "The site sells online, yet only a tag manager and no ad tag was seen locally. It may equally be brand-led and retailer-led."
+    ],
+    [
+     "业务模式推断",
+     "Business-model inference"
+    ],
+    [
+     "没有（公开扫描 0/40；美国 IP 被拦）",
+     "None (public scans 0/40; blocked on the US IP)"
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "分组不确定",
+      "Group uncertain"
+     ]
+    }
+   ],
+   [
+    "Allstate (#6)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "保险报价在网页完成。",
+     "Insurance quotes complete on the web."
+    ],
+    [
+     "业务模式推断",
+     "Business-model inference"
+    ],
+    [
+     "未知（扫描被拦；公开扫描 0/119，多为代理人页面）",
+     "Unknown (scan blocked; public scans 0/119, mostly agent pages)"
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "待核实",
+      "To verify"
+     ]
+    }
+   ],
+   [
+    "Ulta Beauty (#12)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "电商。官方案例用了竞价的流量目标和触达类产品。",
+     "E-commerce. The official case used an auction traffic objective and reach products."
+    ],
+    [
+     "官方案例、站点上的其他标签",
+     "Official case study, Other tags on the site"
+    ],
+    [
+     "有（只见 Pageview）",
+     "Present (Pageview only seen)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素",
+      "Has the pixel"
+     ]
+    }
+   ],
+   [
+    "State Farm (#20)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "保险报价在网页完成。",
+     "Insurance quotes complete on the web."
+    ],
+    [
+     "站点上的其他标签",
+     "Other tags on the site"
+    ],
+    [
+     "有（只见 Pageview）",
+     "Present (Pageview only seen)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素",
+      "Has the pixel"
+     ]
+    }
+   ],
+   [
+    "Samsung (#23)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "电商。官方案例包括触达、Smart+ 和 TikTok Shop（德国）。",
+     "E-commerce. Official cases cover reach, Smart+ and TikTok Shop (Germany)."
+    ],
+    [
+     "官方案例、站点上的其他标签",
+     "Official case study, Other tags on the site"
+    ],
+    [
+     "有（点击同意后）",
+     "Present (after consent)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素",
+      "Has the pixel"
+     ]
+    }
+   ],
+   [
+    "Adobe (#5)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "订阅和试用在网页完成。公开扫描中像素出现在首页、帮助中心和作品集站。",
+     "Subscriptions and trials complete on the web. In public scans the pixel appears on the homepage, help centre and portfolio site."
+    ],
+    [
+     "第三方扫描",
+     "Third-party scans"
+    ],
+    [
+     "仅第三方扫描见到（672/3538）",
+     "Third-party scans only (672/3,538)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素，待账户内确认",
+      "Has the pixel; confirm in the account"
+     ]
+    }
+   ],
+   [
+    "Disney+ (#8)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "订阅注册可在网页完成，公开扫描中像素在首页和登录页。官方案例（法国）的目标是认知和购买意向，所以也有品牌成分。",
+     "Sign-up can complete on the web, and in public scans the pixel sits on the homepage and login page. The official case (France) aimed at awareness and purchase intent, so part of the spend is brand-led."
+    ],
+    [
+     "第三方扫描、官方案例",
+     "Third-party scans, Official case study"
+    ],
+    [
+     "仅第三方扫描见到（11/78）",
+     "Third-party scans only (11/78)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素",
+      "Has the pixel"
+     ]
+    }
+   ],
+   [
+    "DoorDash (#25)",
+    [
+     "网页转化",
+     "Web conversion"
+    ],
+    [
+     "像素集中在商家招募落地页；官方案例是骑手招募的线索目标。消费者业务以应用为主。",
+     "The pixel is concentrated on merchant-acquisition landing pages, and the official case is a lead objective for courier recruitment. The consumer business is app-first."
+    ],
+    [
+     "第三方扫描、官方案例",
+     "Third-party scans, Official case study"
+    ],
+    [
+     "仅第三方扫描见到（136/229）",
+     "Third-party scans only (136/229)"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "有像素，用于招募线索",
+      "Has the pixel, for recruitment leads"
+     ]
+    }
+   ],
+   [
+    "Vinted (#7)",
+    [
+     "应用为主",
+     "App-first"
+    ],
+    [
+     "官方案例的目标是应用下载。",
+     "The official case aimed at app downloads."
+    ],
+    [
+     "官方案例",
+     "Official case study"
+    ],
+    [
+     "未知（扫描被拦；公开扫描 0/58）",
+     "Unknown (scan blocked; public scans 0/58)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "不需要网页像素",
+      "No web pixel needed"
+     ]
+    }
+   ],
+   [
+    "Supercell (#21)",
+    [
+     "应用为主",
+     "App-first"
+    ],
+    [
+     "手游。官方案例的目标是用户获取和应用内收入。",
+     "Mobile games. The official cases aimed at user acquisition and in-app revenue."
+    ],
+    [
+     "官方案例",
+     "Official case study"
+    ],
+    [
+     "没有（公开扫描 0/36）",
+     "None (public scans 0/36)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "不需要网页像素",
+      "No web pixel needed"
+     ]
+    }
+   ],
+   [
+    "Keytruda (#9)",
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    [
+     "处方药，不能在线购买。",
+     "A prescription drug that cannot be bought online."
+    ],
+    [
+     "业务模式推断",
+     "Business-model inference"
+    ],
+    [
+     "没有",
+     "None"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "不需要；健康类页面也不宜装",
+      "Not needed, and unsuitable on a health page"
+     ]
+    }
+   ],
+   [
+    "Dollar Tree (#11)",
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    [
+     "以门店销售为主。",
+     "Sales are mostly in store."
+    ],
+    [
+     "业务模式推断",
+     "Business-model inference"
+    ],
+    [
+     "没有（公开扫描 0/4）",
+     "None (public scans 0/4)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "不需要网页像素",
+      "No web pixel needed"
+     ]
+    }
+   ],
+   [
+    "Apple (#19)",
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    [
+     "全站没有任何第三方广告标签。",
+     "No third-party ad tag anywhere on the site."
+    ],
+    [
+     "站点上的其他标签",
+     "Other tags on the site"
+    ],
+    [
+     "没有",
+     "None"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "公司政策",
+      "Company policy"
+     ]
+    }
+   ],
+   [
+    "H-E-B (#22)",
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    [
+     "区域连锁超市。",
+     "A regional grocery chain."
+    ],
+    [
+     "业务模式推断",
+     "Business-model inference"
+    ],
+    [
+     "未知（扫描被拦；公开扫描 0/9）",
+     "Unknown (scan blocked; public scans 0/9)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "可能不需要",
+      "Probably not needed"
+     ]
+    }
+   ],
+   [
+    "McDonald's (#24)",
+    [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    [
+     "官方案例的目标是认知、应用和到店。",
+     "The official cases aimed at awareness, the app and store visits."
+    ],
+    [
+     "官方案例",
+     "Official case study"
+    ],
+    [
+     "美国站没有（公开扫描 2/44，都在澳大利亚站）",
+     "None on the US site (public scans 2/44, both on the Australian site)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "不需要网页像素",
+      "No web pixel needed"
+     ]
+    }
+   ],
+   [
+    "Amazon (#1)",
+    [
+     "自有闭环",
+     "Closed loop"
+    ],
+    [
+     "广告落地页用 Amazon 自己的联盟标签归因。",
+     "Ad landing pages are attributed with Amazon's own associate tag."
+    ],
+    [
+     "第三方扫描",
+     "Third-party scans"
+    ],
+    [
+     "没有（公开扫描 9/6602，在少量商品页）",
+     "None (public scans 9/6,602, on a few product pages)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "自有闭环",
+      "Closed loop"
+     ]
+    }
+   ],
+   [
+    "Walmart (#2)",
+    [
+     "自有闭环",
+     "Closed loop"
+    ],
+    [
+     "有自己的零售媒体业务。官方案例用的是品牌任务和 TopView。",
+     "Runs its own retail media business. The official case used Branded Mission and TopView."
+    ],
+    [
+     "官方案例、站点上的其他标签",
+     "Official case study, Other tags on the site"
+    ],
+    [
+     "没有（公开扫描 0/205）",
+     "None (public scans 0/205)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "自有闭环",
+      "Closed loop"
+     ]
+    }
+   ],
+   [
+    "Target (#4)",
+    [
+     "自有闭环",
+     "Closed loop"
+    ],
+    [
+     "有自己的零售媒体业务。站点只有 Google。",
+     "Runs its own retail media business. The site runs Google only."
+    ],
+    [
+     "业务模式推断、站点上的其他标签",
+     "Business-model inference, Other tags on the site"
+    ],
+    [
+     "没有（公开扫描 0/161）",
+     "None (public scans 0/161)"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "自有闭环",
+      "Closed loop"
+     ]
+    }
+   ]
+  ],
+  "notes": [
+   [
+    "标题数字：12 个可能以网页转化为目标的头部广告主里，6 个见到像素，5 个没有，1 个未知。如果用 3/17 作标题数字，会把另外 10 个本来就不需要网页像素的广告主也算进分母，夸大问题。",
+    "The headline: of 12 top spenders likely to optimise to web conversions, 6 show the pixel, 5 do not and 1 is unknown. Using 3 of 17 as the headline would also count ten advertisers that have no need for a web pixel and overstate the problem."
+   ],
+   [
+    "真实缺口是 5 个账户。Liberty Mutual、AT&T、Verizon 的证据最强：它们给 Meta 等其他社交平台装了标签，唯独没有 TikTok。Capital One 只装了 Google。Lego 的分组不确定。",
+    "The real gap is five accounts. The evidence is strongest for Liberty Mutual, AT&T and Verizon, which tag for Meta and other social platforms but not TikTok. Capital One tags for Google only. Lego's group is uncertain."
+   ],
+   [
+    "6 个见到像素的账户里，3 个只在第三方扫描中见到，事件和匹配情况没有看到；我们抓到的 3 个在浏览器端都只有 Pageview。所以这一组的下一个问题是质量，不是有没有。 同页对照显示：State Farm 的车险页和 Ulta 的品类页上 Meta 也只有 PageView，只有 Samsung 的商品页是 TikTok 少于 Meta。",
+    "Of the six accounts showing the pixel, three were seen only in third-party scans, with no view of events or matching, and the three we captured send Pageview only in the browser. For this group the next question is quality, not presence. The same-page comparison shows: on State Farm's auto page and Ulta's category page Meta also gets PageView only, and Samsung's product page is the one where TikTok gets less than Meta."
+   ],
+   [
+    "如何确认（需要登录）：在 TikTok 创意中心的 Top Ads 中按品牌名搜索，地区选美国，时间选近 180 天，记录每条广告详情页的 Objective 和 Landing Page。内部更直接：看这 22 个账户按投放目标的花费占比。",
+    "How to confirm (login needed): in Top Ads on TikTok's Creative Center, search by brand, set the region to the United States and the period to the last 180 days, and record the Objective and Landing Page on each ad's detail page. Internally it is simpler: read the spend split by objective for these 22 accounts."
+   ],
+   [
+    "局限：官方案例说明的是某一次投放的目标，不一定在美国，也不代表全年花费的构成。“自有闭环”和“品牌与线下”两组主要依据业务模式。",
+    "Limits: an official case describes one campaign's objective, not necessarily in the US and not the make-up of a year's spend. The closed-loop and brand-and-offline groups rest mainly on the business model."
+   ]
+  ],
+  "groups": [
+   {
+    "k": "W",
+    "t": [
+     "网页转化",
+     "Web conversion"
+    ],
+    "note": [
+     "没有像素是真实缺口，或纯服务端接入",
+     "No pixel is a real gap, or a server-only setup"
+    ],
+    "keys": [
+     "libertymutual",
+     "att",
+     "verizon",
+     "capitalone",
+     "lego",
+     "allstate",
+     "ulta",
+     "statefarm",
+     "samsung",
+     "adobe",
+     "disneyplus",
+     "doordash"
+    ]
+   },
+   {
+    "k": "A",
+    "t": [
+     "应用为主",
+     "App-first"
+    ],
+    "note": [
+     "信号来自应用事件，不需要网页像素",
+     "Signal comes from app events; no web pixel needed"
+    ],
+    "keys": [
+     "vinted",
+     "supercell"
+    ]
+   },
+   {
+    "k": "Bd",
+    "t": [
+     "品牌与线下",
+     "Brand and offline"
+    ],
+    "note": [
+     "目标是触达、到店或认知",
+     "The goal is reach, store visits or awareness"
+    ],
+    "keys": [
+     "keytruda",
+     "dollartree",
+     "apple",
+     "heb",
+     "mcdonalds"
+    ]
+   },
+   {
+    "k": "C",
+    "t": [
+     "自有闭环",
+     "Closed loop"
+    ],
+    "note": [
+     "用自有标签和零售媒体归因",
+     "Attribution runs on own tags and retail media"
+    ],
+    "keys": [
+     "amazon",
+     "walmart",
+     "target"
+    ]
+   }
+  ]
+ },
+ "deep.sample": {
+  "intro": [
+   "用公开的大样本数据检查本研究的覆盖率结论。方向一致：TikTok 像素的铺设面明显小于 Meta，差距在大广告主中收窄但没有消失。",
+   "Public large-sample data was used to check this study's coverage finding. The direction agrees: the TikTok pixel is far less widely deployed than Meta's, and the gap narrows among large advertisers without closing."
+  ],
+  "bars": [
+   {
+    "label": [
+     "Meta 像素",
+     "Meta Pixel"
+    ],
+    "v": 2390000,
+    "hot": false
+   },
+   {
+    "label": [
+     "TikTok 像素",
+     "TikTok Pixel"
+    ],
+    "v": 255413,
+    "hot": true
+   },
+   {
+    "label": [
+     "X 广告像素",
+     "X ads pixel"
+    ],
+    "v": 253066,
+    "hot": false
+   },
+   {
+    "label": [
+     "Reddit 像素",
+     "Reddit Pixel"
+    ],
+    "v": 38737,
+    "hot": false
+   }
+  ],
+  "barcap": [
+   "加载各家像素的网站首页数（HTTP Archive，2026 年 9 月，共 1547 万个首页）",
+   "Homepages loading each pixel (HTTP Archive, September 2026, 15.47 million homepages)"
+  ],
+  "cols": [
+   [
+    "来源与范围",
+    "Source and scope"
+   ],
+   [
+    "TikTok",
+    "TikTok"
+   ],
+   [
+    "Meta",
+    "Meta"
+   ],
+   [
+    "Google",
+    "Google"
+   ],
+   [
+    "Meta 与 TikTok 之比",
+    "Meta to TikTok ratio"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "HTTP Archive，Suff Digital 整理。2026 年 9 月，1547 万个移动端首页",
+     "HTTP Archive via Suff Digital. September 2026, 15.47 million mobile homepages"
+    ],
+    [
+     "1.65%（255,413 个）",
+     "1.65% (255,413)"
+    ],
+    [
+     "约 239 万个",
+     "About 2.39 million"
+    ],
+    "—",
+    "9.4"
+   ],
+   [
+    [
+     "W3Techs，全部网站，2026 年 12 月",
+     "W3Techs, all websites, December 2026"
+    ],
+    "0.7%",
+    "8.2%",
+    "—",
+    "11.7"
+   ],
+   [
+    [
+     "W3Techs，前 100 万且已识别分析工具的网站",
+     "W3Techs, top 1 million sites with a known analytics tool"
+    ],
+    "3.0%",
+    "19.1%",
+    "—",
+    "6.4"
+   ],
+   [
+    [
+     "DuckDuckGo，头部网站（BBC 2026 年 2 月引用）",
+     "DuckDuckGo, top websites (cited by the BBC, February 2026)"
+    ],
+    "5%",
+    [
+     "约 21%",
+     "About 21%"
+    ],
+    [
+     "约 72%",
+     "About 72%"
+    ],
+    "4.2"
+   ],
+   [
+    [
+     "Web Almanac 2025，全网页面",
+     "Web Almanac 2025, all pages"
+    ],
+    "—",
+    [
+     "Facebook 像素 16%",
+     "Facebook Pixel 16%"
+    ],
+    [
+     "Google Analytics 53%",
+     "Google Analytics 53%"
+    ],
+    "—"
+   ],
+   [
+    [
+     "本研究：24 个完整扫描的头部广告主站点",
+     "This study: 24 completely scanned top-advertiser sites"
+    ],
+    [
+     "38%（9 个）",
+     "38% (9)"
+    ],
+    [
+     "54%（13 个）",
+     "54% (13)"
+    ],
+    [
+     "62%（15 个）",
+     "62% (15)"
+    ],
+    "1.4"
+   ]
+  ],
+  "notes": [
+   [
+    "TikTok 像素一年增长 15.5%（从 221,176 到 255,413 个首页），增长从 2025 年 8 月开始，2026 年 9 月首次超过 X。",
+    "The TikTok pixel grew 15.5% in a year (221,176 to 255,413 homepages); growth began in August 2025 and it passed X for the first time in September 2026."
+   ],
+   [
+    "各来源的口径不同（首页、全部页面、头部网站），不能相互加总，只用来比较方向和量级。",
+    "The sources use different bases (homepages, all pages, top sites); they cannot be combined and are used only for direction and magnitude."
+   ],
+   [
+    "Web Almanac 指出，服务端追踪和域名伪装让浏览器端的统计成为下限。这与本研究的局限相同。",
+    "The Web Almanac notes that server-side tracking and CNAME cloaking make client-side counts a lower bound. The same limit applies to this study."
+   ]
+  ]
+ },
+ "deep.landing": {
+  "intro": [
+   "首页扫描只覆盖每个站点的一两个页面。这里用 urlscan.io 的公开扫描，把范围扩大到每个品牌主域名下过去 365 天被扫描过的所有子域名和页面，看其中有多少次请求了 TikTok。",
+   "The homepage scans cover only one or two pages per site. Public urlscan.io scans were used here to cover every subdomain and page scanned under each brand's domain in the last 365 days, counting how many requested TikTok."
+  ],
+  "cols": [
+   [
+    "品牌",
+    "Brand"
+   ],
+   [
+    "扫描次数",
+    "Scans"
+   ],
+   [
+    "请求了 TikTok",
+    "Requested TikTok"
+   ],
+   [
+    "出现在哪些页面，或扫描覆盖了哪些页面",
+    "Where it appears, or which pages the scans covered"
+   ]
+  ],
+  "rows": [
+   [
+    "DoorDash (#25)",
+    "229",
+    {
+     "st": "ok",
+     "t": [
+      "136（59%）",
+      "136 (59%)"
+     ]
+    },
+    [
+     "前 100 条中 97 条是商家招募落地页（merchants 子域名），带投放参数。消费者首页不是像素所在的位置。",
+     "97 of the first 100 are the merchant-acquisition landing page (merchants subdomain) with campaign parameters. The consumer homepage is not where the pixel sits."
+    ]
+   ],
+   [
+    "Ulta Beauty (#12)",
+    "10",
+    {
+     "st": "ok",
+     "t": [
+      "6（60%）",
+      "6 (60%)"
+     ]
+    },
+    [
+     "首页。",
+     "Homepage."
+    ]
+   ],
+   [
+    "Adobe (#5)",
+    "3,538",
+    {
+     "st": "ok",
+     "t": [
+      "672（19%）",
+      "672 (19%)"
+     ]
+    },
+    [
+     "主站首页、帮助中心、作品集、开发者站、企业站都有。我们自己的首页抓包没有抓到。",
+     "Main homepage, help centre, portfolio, developer and business sites. Our own homepage capture did not see it."
+    ]
+   ],
+   [
+    "Disney+ (#8)",
+    "78",
+    {
+     "st": "ok",
+     "t": [
+      "11（14%）",
+      "11 (14%)"
+     ]
+    },
+    [
+     "首页 9 次，登录页 2 次。",
+     "Homepage 9, login page 2."
+    ]
+   ],
+   [
+    "Samsung (#23)",
+    "715",
+    {
+     "st": "ok",
+     "t": [
+      "90（13%）",
+      "90 (13%)"
+     ]
+    },
+    [
+     "美国企业业务页 33 次，美国站 11 次，加拿大站 8 次，在线商店子域名 10 次。",
+     "US business pages 33, US site 11, Canada site 8, shop subdomain 10."
+    ]
+   ],
+   [
+    "McDonald's (#24)",
+    "44",
+    {
+     "st": "warn",
+     "t": [
+      "2（5%）",
+      "2 (5%)"
+     ]
+    },
+    [
+     "只在澳大利亚站。",
+     "Australian site only."
+    ]
+   ],
+   [
+    "Uber",
+    "505",
+    {
+     "st": "warn",
+     "t": [
+      "6（1%）",
+      "6 (1%)"
+     ]
+    },
+    [
+     "Uber Eats 登录流程 3 次，叫车页 1 次，代购业务页 1 次，巴西企业页 1 次。美国首页没有。",
+     "Uber Eats sign-in flow 3, ride pickup page 1, shop-and-pay page 1, Brazil business page 1. Not on the US homepage."
+    ]
+   ],
+   [
+    "Amazon (#1)",
+    "6,602",
+    {
+     "st": "warn",
+     "t": [
+      "9（0.1%）",
+      "9 (0.1%)"
+     ]
+    },
+    [
+     "带达人联盟标签的商品页 7 次，验证页 2 次。",
+     "Product pages with creator affiliate tags 7, a checkpoint page 2."
+    ]
+   ],
+   [
+    "Walmart (#2)",
+    "205",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "前 100 条：首页 44，被拦截页 15，商品和品类页约 20，账户页 7。",
+     "First 100: homepage 44, blocked page 15, product and category pages about 20, account pages 7."
+    ]
+   ],
+   [
+    "Target (#4)",
+    "161",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "前 100 条：首页 27，商品页 24，品类页 10，帮助页 9，登录页 6。",
+     "First 100: homepage 27, product pages 24, category pages 10, help 9, login 6."
+    ]
+   ],
+   [
+    "Verizon (#17)",
+    "155",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "首页和登录页为主，企业业务页 8。",
+     "Mostly homepage and login; business pages 8."
+    ]
+   ],
+   [
+    "Capital One (#18)",
+    "146",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "首页 66，信用卡页 5。",
+     "Homepage 66, credit-card pages 5."
+    ]
+   ],
+   [
+    "Allstate (#6)",
+    "119",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "多数是代理人页面（agents 子域名），主站只有 7 条。",
+     "Mostly agent pages (agents subdomain); only 7 on the main site."
+    ]
+   ],
+   [
+    [
+     "Vinted、Liberty Mutual、Lego、Supercell、H-E-B、Dollar Tree",
+     "Vinted, Liberty Mutual, Lego, Supercell, H-E-B, Dollar Tree"
+    ],
+    "58, 47, 40, 36, 9, 4",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "以首页为主，样本少。",
+     "Mostly homepages; small samples."
+    ]
+   ],
+   [
+    [
+     "未进前 25 的站点：Sephora、Crocs、Gymshark、Fashion Nova、Nike、HelloFresh、Wayfair",
+     "Sites outside the top 25: Sephora, Crocs, Gymshark, Fashion Nova, Nike, HelloFresh, Wayfair"
+    ],
+    "24, 4, 8, 15, 83, 7, 64",
+    {
+     "st": "ok",
+     "t": [
+      "17, 4, 5, 8, 12, 5, 5",
+      "17, 4, 5, 8, 12, 5, 5"
+     ]
+    },
+    [
+     "与我们的抓包一致。Wayfair 两个 IP 都被拦，只有这里的数据。",
+     "Consistent with our captures. Wayfair was blocked on both IPs, so this is the only data for it."
+    ]
+   ],
+   [
+    "Shein, Temu",
+    "310, 814",
+    {
+     "st": "bad",
+     "t": [
+      "0",
+      "0"
+     ]
+    },
+    [
+     "两个 IP 都被拦。两家以应用为主。",
+     "Blocked on both IPs. Both are app-first."
+    ]
+   ],
+   [
+    [
+     "AT&T、Apple、State Farm、Keytruda",
+     "AT&T, Apple, State Farm, Keytruda"
+    ],
+    "—",
+    {
+     "st": "na",
+     "t": [
+      "无数据",
+      "No data"
+     ]
+    },
+    [
+     "urlscan 的公开搜索不返回这些域名的扫描。这是没有数据，不是没有 TikTok。",
+     "urlscan's public search returns no scans for these domains. This is missing data, not absence of TikTok."
+    ]
+   ]
+  ],
+  "notes": [
+   [
+    "Target 和 Walmart 的结论因此更稳：不只首页，被扫描到的商品页和品类页上也没有 TikTok。",
+    "This firms up the Target and Walmart finding: no TikTok on the scanned product and category pages either, not just the homepage."
+   ],
+   [
+    "DoorDash、Uber、Amazon 说明“首页没有像素”不等于“全站没有”。像素放在商家招募、注册登录或带联盟标签的商品页上，只看首页会漏掉。",
+    "DoorDash, Uber and Amazon show that no pixel on the homepage does not mean none on the site. The pixel sits on merchant acquisition, sign-in or affiliate-tagged product pages, which a homepage check misses."
+   ],
+   [
+    "真实的 TikTok 广告落地页（网址里带 ttclid）：过去 365 天有 106 次扫描，其中 24 次（23%）请求了 TikTok，82 次没有。这批样本以长尾和可疑域名为主（urlscan 是安全工具，被提交的多是可疑链接），不能代表头部广告主，只说明有相当比例的落地页完全没有像素。",
+    "Real TikTok ad landing pages (ttclid in the address): 106 scans in the last 365 days, of which 24 (23%) requested TikTok and 82 did not. The sample is dominated by long-tail and suspicious domains (urlscan is a security tool and people submit suspicious links), so it does not represent top advertisers; it only shows that a sizeable share of landing pages have no pixel at all."
+   ],
+   [
+    "其中一条是 Amazon 的商品页，网址带 Amazon 自己的 TikTok 联盟标签和购物广告来源参数。Amazon 用自有的标签和网址参数归因 TikTok 广告。",
+    "One of them is an Amazon product page whose address carries Amazon's own TikTok associate tag and a shopping-ads source parameter. Amazon attributes TikTok ads with its own tags and URL parameters."
+   ],
+   [
+    "局限：urlscan 是便利样本，扫描来自多个国家，不与同意弹窗交互，单次扫描的事件明细需要登录才能读取，所以这里只有“是否请求过 TikTok”。",
+    "Limits: urlscan is a convenience sample, scans come from many countries and do not interact with consent banners, and per-scan event detail needs a login, so only whether TikTok was requested is known."
+   ],
+   [
+    "本报告所有的 urlscan 数字现在用同一个口径：过去 365 天，按主域名，包含所有子域名和页面。网址里带 tiktok 字样（例如来源参数）的被扫描页面，在这 32 个品牌下一个也没有。",
+    "Every urlscan figure in this report now uses one definition: the last 365 days, by registered domain, all subdomains and pages included. Not one scanned page under these 32 brands has the word tiktok in its address, as a source parameter for instance."
+   ]
+  ]
+ },
+ "trafficnote": [
+  [
+   "访问量和设备占比来自 Semrush 免费概览页（2026 年 11 月估算）。samsung.com 为全球域名，美国占 21%。",
+   "Visits and device split come from the free Semrush overview pages (November 2026 estimates). samsung.com is a global domain with 21% US traffic."
+  ],
+  [
+   "没有渠道构成：Similarweb 对 11 个站点全部返回 403，Semrush 免费页不提供渠道拆分。因此本报告无法估算 TikTok 或社交渠道的流量占比。",
+   "No channel mix: Similarweb returned 403 for all 11 sites, and the free Semrush page has no channel split. This report therefore cannot size the share of traffic from TikTok or social."
+  ],
+  [
+   "有 TikTok 像素的 9 个站点中，7 个的移动端占比在 59% 以上（Crocs 81%、Fashion Nova 80%、HelloFresh 89%）。本次测试只用了桌面浏览器。",
+   "Seven of the nine sites with a TikTok pixel have a mobile share above 59% (Crocs 81%, Fashion Nova 80%, HelloFresh 89%). This study tested desktop browsers only."
+  ]
+ ],
+ "similarweb": [
+  [
+   "Similarweb 搜索摘要（桌面端）：Sephora 直接访问 56.12%；Fashion Nova 直接访问 65.03%；Walmart 直接访问 36.44%；Crocs 自然搜索 25.2%；Gymshark 自然搜索 35.18%；Samsung 自然搜索 36.91%。",
+   "Similarweb search snippets (desktop): Sephora direct 56.12%; Fashion Nova direct 65.03%; Walmart direct 36.44%; Crocs organic search 25.2%; Gymshark organic search 35.18%; Samsung organic search 36.91%."
+  ]
+ ],
+ "spend": [
+  [
+   "MediaRadar：2024 年 TikTok 美国广告收入约 48 亿美元，前 10 大广告主合计约 6.9 亿美元。",
+   "MediaRadar: about $4.8B US ad spend on TikTok in 2024; the top 10 advertisers account for about $690M."
+  ],
+  [
+   "Sensor Tower：2024 年 Uber 约 30%、Coca-Cola 和 DoorDash 约 25% 的美国数字广告花费投在 TikTok。",
+   "Sensor Tower: in 2024 Uber put about 30%, and Coca-Cola and DoorDash about 25%, of their US digital ad spend on TikTok."
+  ],
+  [
+   "AdCurrent 前 25 名单为 2026 年 9 至 11 月的模型估算。TikTok 没有官方的广告主排名。",
+   "The AdCurrent top-25 list is a modeled estimate for September to November 2026. TikTok publishes no official advertiser ranking."
+  ]
+ ]
+}

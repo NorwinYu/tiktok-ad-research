@@ -1,0 +1,2213 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:14.289",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17936534270/?random=1797957074278&cv=11&fst=1797957074278&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20cz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:14.290",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17936534270/?random=1797957074278&cv=11&fst=1797957074278&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13l3l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:14.291",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=AW-17936",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:18.500",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17936534270/?random=1797957078495&cv=11&fst=1797957078495&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20cz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:18.501",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17936534270/?random=1797957078495&cv=11&fst=1797957078495&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13l3l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:18.501",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=1&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=AW-179365",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:22.419",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17936534270/?random=1797957078495&cv=11&fst=1797955200000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:27.978",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:28.265",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1063988350/?random=1797957088254&cv=11&fst=1797957088254&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:28.265",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1063988350/?random=1797957088254&cv=11&fst=1797957088254&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13l3l3l3l",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:31:28.272",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1063988350/?random=1797957088267&cv=11&fst=1797957088267&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd88",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:31:28.272",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1063988350/?random=1797957088267&cv=11&fst=1797957088267&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd885171220xecxf4&gcd=13l3l3l3l1l",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:28.297",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/992679742/?random=1797957088285&cv=11&fst=1797957088285&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v870056927za20czd8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:28.298",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/992679742/?random=1797957088285&cv=11&fst=1797957088285&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v870056927za20czd870056927xecxf4&gcd=13l3l3l3l1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.303",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=21ulb1;cat=2022ubdu;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=8959173151829.035?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.305",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=ultat0;cat=fy2020;u1=;u2=;u4=;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=8638244493660.465?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.306",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=21ulb1;cat=2022c0;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=605030810526.9475?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.307",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=21ulb1;cat=2022c00;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=3851953120150.1113?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.308",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=21ulb1;cat=2022ubdu;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=1732219130884.1096?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.311",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=21ulb1;cat=2023o0;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=2796212269546.6772?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "16:31:28.333",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16956474286/?random=1797957088319&cv=11&fst=1797957088319&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20c",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "16:31:28.333",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16956474286/?random=1797957088319&cv=11&fst=1797957088319&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20czd9220456603xecxf4&gcd=13l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.437",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=AW-106398",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": null,
+  "account": "4025993",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.437",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=4025993&Ver=2&_rnd=0.9065095835207287",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.438",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=AW-992679",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:28.438",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=AW-16956",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.743",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=CKaij46455gDFSrTuAgd38UyTw;src=4728858;type=21ulb1;cat=2023o0;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=2796212269546.6772?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.748",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=COSoj46455gDFTEYRAgdnIkH_g;src=4728858;type=21ulb1;cat=2022c0;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=605030810526.9475?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.764",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=CM2ej46455gDFQ8TvAEdQ4Yo5w;src=4728858;type=21ulb1;cat=2022ubdu;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=1732219130884.1096?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.765",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=COjlj46455gDFX_auAgd9CoDTA;src=4728858;type=21ulb1;cat=2022ubdu;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=8959173151829.035?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.765",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=CLr4j46455gDFQPm_QUducgFpQ;src=4728858;type=ultat0;cat=fy2020;u1=;u2=;u4=;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=863824449",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:29.765",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=CO2mkY6455gDFXv5_QUdypIKRg;src=4728858;type=21ulb1;cat=2022c00;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=3851953120150.1113?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:31:35.927",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1063988350/?random=1797957088267&cv=11&fst=1797955200000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd885171220xecxf4&gcd=13l3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:35.927",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1063988350/?random=1797957088254&cv=11&fst=1797955200000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:36.348",
+  "status": 0,
+  "url": "https://insight.adsrvr.org/track/cei?merchant_id=11312&cookie_sync=1&upv=3.0.0&ref=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3Dse_research_test%26tt",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-LKM7RC8LP8",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:36.896",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-LKM7RC8LP8&gtm=45je6cg1v875677649za200zb870056927zd870056927xf1&_p=1797957078475&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&_eu=AAAAAGAC&_prs=ok&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": null,
+  "account": "G-LKM7RC8LP8",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:36.896",
+  "status": 204,
+  "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-LKM7RC8LP8&cid=548527603.1797957097&gtm=45je6cg1v875677649za200zb870056927zd870056927xf1&rcb=9&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=1159",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:37.769",
+  "status": 200,
+  "url": "https://match.adsrvr.org/track/cei?merchant_id=11312&cookie_sync=1&upv=3.0.0&ref=https%3a%2f%2fwww.ulta.com&redirect=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:38.134",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:39.469",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=9596862;type=brows0;cat=ulta-00;rcb=0;ord=9079707157520;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%3D",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:39.472",
+  "status": 0,
+  "url": "https://9596862.fls.doubleclick.net/activityi;src=9596862;type=brows0;cat=ulta-00;rcb=0;ord=9079707157520;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:39.473",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=9596862;type=brows0;cat=ulta-0;rcb=0;ord=7154461336932;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dp",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:39.475",
+  "status": 0,
+  "url": "https://9596862.fls.doubleclick.net/activityi;src=9596862;type=brows0;cat=ulta-0;rcb=0;ord=7154461336932;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-9596862",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:39.482",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=DC-959686",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:40.424",
+  "status": 200,
+  "url": "https://9596862.fls.doubleclick.net/activityi;dc_pre=CNGSqZO455gDFZCv7gEdb9knCA;src=9596862;type=brows0;cat=ulta-00;rcb=0;ord=9079707157520;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:40.650",
+  "status": 200,
+  "url": "https://9596862.fls.doubleclick.net/activityi;dc_pre=CMygqZO455gDFUcvRAgddHYMzQ;src=9596862;type=brows0;cat=ulta-0;rcb=0;ord=7154461336932;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.c",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:31:40.830",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/992679742/?random=1797957088285&cv=11&fst=1797955200000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v870056927za20czd870056927xecxf4&gcd=13l",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4675007",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:40.969",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=DC-46750",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:41.348",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:41.459",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_2rdfd0ht/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_2rdfd0ht",
+  "event_id": "60c215fd-810f-4942-816c-88ffd06b845e",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:41.460",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_2rdfd0ht&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "component_impression",
+  "account": "G-LKM7RC8LP8",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:41.906",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-LKM7RC8LP8&gtm=45je6cg1v875677649za200zb870056927zd870056927xf1&_p=1797957078475&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYmQxMT&_eu=BAAAAGQC&cid=548527603.1",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4728858",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:42.379",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=DC-47288",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:43.134",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "16:31:43.692",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16956474286/?random=1797957088319&cv=11&fst=1797955200000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20czd9220456603xecxf4&gcd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:43.722",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.070",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultafl;cat=ultahome;rcb=8;ord=3626830559074;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.073",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultafl;cat=ultahome;rcb=8;ord=3626830559074;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.073",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultafl;cat=ultauniv;rcb=8;ord=2310214744495;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.075",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultafl;cat=ultauniv;rcb=8;ord=2310214744495;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.076",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=9355995097904;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.078",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=9355995097904;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.080",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=537445340237;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chrom",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.082",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=537445340237;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Googl",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.083",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4593774856880;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.085",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4593774856880;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.087",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=488819388704;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chrom",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.089",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=488819388704;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Googl",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.090",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4182252614910;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.091",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4182252614910;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.093",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=3285487927497;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.095",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=3285487927497;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.096",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=8930698623321;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.098",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=8930698623321;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.100",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=6420090335491;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chro",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.102",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=6420090335491;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goog",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-14666520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:45.103",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=986778138.1797957074&dt=Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products&tid=DC-146665",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.099",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CJiZg5a455gDFaac7gEd0ecYCg;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4593774856880;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.101",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CN2lg5a455gDFfQxRAgddxISrg;src=14666520;type=ultafl;cat=ultauniv;rcb=8;ord=2310214744495;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ul",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.105",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CKevg5a455gDFVojRAgdqeIJpw;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=488819388704;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.105",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CK-5g5a455gDFVcL7wIdtb4ntA;src=14666520;type=ultafl;cat=ultahome;rcb=8;ord=3626830559074;npa=0;auiddc=986778138.1797957074;u1=https%3A%2F%2Fwww.ul",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.113",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CMi-g5a455gDFR82RAgdN2UeQg;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=8930698623321;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.114",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=COXHg5a455gDFT_m_QUdMfItYg;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=3285487927497;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.114",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CKmfg5a455gDFU8eRAgdwkgghw;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=537445340237;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.131",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CKang5a455gDFSOc7gEdAiMnaw;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=4182252614910;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.132",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CLuyg5a455gDFWSu7gEdJjoX9A;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=6420090335491;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:46.150",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CIy7hZa455gDFTDzuAgdIMUVPw;src=14666520;type=ultasale;cat=131277289;rcb=8;ord=9355995097904;npa=0;auiddc=986778138.1797957074;gdid=dYmQxMT.dYzZiYj",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2620892613526",
+  "event_id": null,
+  "user_keys": [
+   "country",
+   "np",
+   "opt_out_type",
+   "st"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:48.736",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2620892613526&ov=%7B%22page_name%22%3A%22Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products%22%2C%22page_categor",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2620892613526",
+  "event_id": "pin_view_1797957078473_429882494",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "currency": "USD",
+   "event_id": "pin_view_1797957078473_429882494"
+  },
+  "flags": [],
+  "time": "16:31:48.738",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=PageVisit&ed=%7B%22currency%22%3A%22USD%22%2C%22event_id%22%3A%22pin_view_1797957078473_429882494%22%7D&tid=2620892613526&cb=1797957108737&dep=5%2CEVENT_TAGS_ABSEN",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2620892613526",
+  "event_id": null,
+  "user_keys": [
+   "country",
+   "np",
+   "opt_out_type",
+   "st"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:48.740",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2620892613526&ov=%7B%22page_name%22%3A%22Ulta%20Beauty%20%7C%20Makeup%2C%20Skin%20Care%2C%20Fragrance%2C%20Hair%20Care%20%26%20Beauty%20Products%22%2C%22page_category%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2620892613526",
+  "event_id": "pin_view_1797957078473_429882494",
+  "user_keys": [
+   "aem_ga_client_id",
+   "country",
+   "np",
+   "opt_out_type",
+   "st"
+  ],
+  "click_id": null,
+  "params": {
+   "currency": "USD",
+   "event_id": "pin_view_1797957078473_429882494"
+  },
+  "flags": [],
+  "time": "16:31:49.205",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=PageVisit&ed=%7B%22currency%22%3A%22USD%22%2C%22event_id%22%3A%22pin_view_1797957078473_429882494%22%7D&tid=2620892613526&cb=1797957109205&dep=5%2CEVENT_TAGS_ABSENT&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797957109311",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1797957109321-2471129849465-CQ2N213C77U8BDE394M0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:31:49.321Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797957109311",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF9GHJ0AKB5TF2H0B65RTRR_.tt.1.1797957109313"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.ulta.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c::vE1BNZw87_wUcIkuyO6W-CQ2N213C77U8BDE394M0",
+    "pageview_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c-KVxVs.0.0::2b6bc753-fe25-11f1-8677-123e04d57a6c-CQ2N213C77U8BDE394M0",
+    "variation_id": "default",
+    "csid": "1797957109318::3EKxia1L4stkNSXvJzbT",
+    "page_csid": "1797957109318::PtGvT0sdUVkbJjsMlQXn",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797957109313",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-34344.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:31:49.322",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797957109311",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797957109319-6209181297856-CQ2N213C77U8BDE394M0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:31:49.319Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797957109311",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF9GHJ0AKB5TF2H0B65RTRR_.tt.1.1797957109313"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.ulta.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c::vE1BNZw87_wUcIkuyO6W-CQ2N213C77U8BDE394M0",
+    "pageview_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c-KVxVs.0.0::2b6bc753-fe25-11f1-8677-123e04d57a6c-CQ2N213C77U8BDE394M0",
+    "variation_id": "default",
+    "csid": "1797957109318::3EKxia1L4stkNSXvJzbT",
+    "page_csid": "1797957109318::PtGvT0sdUVkbJjsMlQXn",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797957109313",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 11700,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 3000
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 100
+       },
+       {
+        "id": 24,
+        "d": 0
+       },
+       {
+        "id": 7,
+        "d": 100
+       },
+       {
+        "id": 6,
+        "d": 4300
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 5800
+       },
+       {
+        "id": 22,
+        "d": 900
+       },
+       {
+        "id": 3,
+        "d": 7000
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-34344.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:31:49.322",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797957109311",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797957109531-2614340286244",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:31:49.531Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797957109311",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF9GHJ0AKB5TF2H0B65RTRR_.tt.1.1797957109313"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1",
+     "codes": "CQ2N213C77U8BDE394M0"
+    },
+    "page": {
+     "url": "https://www.ulta.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c::vE1BNZw87_wUcIkuyO6W",
+    "pageview_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c-KVxVs.0.0::2b6bc753-fe25-11f1-8677-123e04d57a6c",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797957109318::3EKxia1L4stkNSXvJzbT",
+      "page_csid": "1797957109318::PtGvT0sdUVkbJjsMlQXn",
+      "csct": 1,
+      "pixel_code": "CQ2N213C77U8BDE394M0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3300,
+      "f": [
+       {
+        "id": 25,
+        "d": 100
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-34344.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:title\":\"Ulta Beauty | Makeup, Skin Care, Fragrance, Hair Care & Beauty Products\",\"og:description\":\"Shop top beauty brands & new arrivals at Ulta Beauty. Join Ulta Beauty Rewards. Free store pickup & curbside available.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org/\",\"@type\":\"Organization\",\"name\":\"Ulta Beauty\",\"description\":\"Ulta Beauty is a beauty retailer that provides makeup, skincare, haircare products, wellness products, and fragrances, as well as in-store salon services, featuring a mix of mass-market and luxury brands.\",\"alternateName\":\"Ulta\",\"slogan\":\"The Possibilities are Beautiful\",\"url\":\"https://www.ulta.com/\",\"logo\":\"https://ulta.a.bigcontent.io/v1/static/Ulta_Beauty_BrandLogo\",\"telephone\":\"1-866-983-8582\",\"address\":{\"@type\":\"PostalAddress\"},\"sameAs\":[\"https://instagram.com/ultabeauty/\",\"https://www.youtube.com/user/ultabeauty\",\"https://www.pinterest.com/ultabeauty/\",\"https://twitter.com/ultabeauty\",\"https://www.facebook.com/UltaBeauty/\"]},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://www.ulta.com/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.ulta.com/search?search={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}]",
+     "meta": "{\"title\":\"Ulta Beauty | Makeup, Skin Care, Fragrance, Hair Care & Beauty Products\",\"meta:description\":\"Shop top beauty brands & new arrivals at Ulta Beauty. Join Ulta Beauty Rewards. Free store pickup & curbside available.\"}"
+    }
+   }
+  },
+  "time": "16:31:49.531",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "558224355430197",
+  "event_id": "8a2088dfe89489b393a673f2c4e60024",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:49.999",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=558224355430197&ev=PageView&dl=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3Dse_research_test%26ttclid%3DE.C.P.TESTCLI",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:50.335",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:52.650",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=e3cqrn3&cookie_sync=1&upv=3.0.0&upid=4eia3k7&ref=https%3A%2F%2Fwww.ulta.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3Dse_r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:54.648",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/syncframe",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:54.714",
+  "status": 200,
+  "url": "https://gum.criteo.com/syncframe?topUrl=www.ulta.com&origin=onetag&ceid=572a0291-ad78-4b31-a56b-915bd0735f85&page_view_id=757a5dc2-caae-435b-a573-68dae7f12207",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "8463",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:31:56.159",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=8463&v=5.54.0&p0=e%3Dce%26m%3D%255B%255D%26h%3Dsha256&p1=e%3Dexd%26ci%3Dc5810095-0dc6-422c-9364-4a9cb3965a79%26rvi%3Dec75ca9b-00db-4e04-900f-8d04e4613637&p2=e%3Dvh",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797957109311",
+  "params": {
+   "lpv_trigger_type": "duration_10s"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1797957119326-1300075049356-CQ2N213C77U8BDE394M0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:31:59.326Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797957109311",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF9GHJ0AKB5TF2H0B65RTRR_.tt.1.1797957109313"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.ulta.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c::vE1BNZw87_wUcIkuyO6W-CQ2N213C77U8BDE394M0",
+    "pageview_id": "2b6bee75-fe25-11f1-8677-123e04d57a6c-KVxVs.0.0::2b6bc753-fe25-11f1-8677-123e04d57a6c-CQ2N213C77U8BDE394M0",
+    "variation_id": "default",
+    "csid": "1797957109318::3EKxia1L4stkNSXvJzbT",
+    "page_csid": "1797957109318::PtGvT0sdUVkbJjsMlQXn",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797957109313",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 3200
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-34344.0::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "lpv_trigger_type": "duration_10s"
+   },
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:31:59.328",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/google/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:32:03.384",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/google/cookiematch.aspx?id=&CriteoUserId=k-CikoLmMlrAvZsGzfCfc-XejF4zJwbVZ8YxYn9w&google_error=15",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/appnexus/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:32:03.926",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/appnexus/cookiematch.aspx?appnxsid=2309916625019918482",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/usersync.aspx",
+  "account": "311",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:32:07.261",
+  "status": 0,
+  "url": "https://dis.criteo.com/dis/usersync.aspx?r=77&p=311&cp=liveintent&cu=1&url=https://i.liadm.com/s/28292?bidder_id%3D71340%26bidder_uuid%3D@@CRITEO_USERID@@&gdpr=0",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:32:09.320",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=vxsrv3i&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ }
+]

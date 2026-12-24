@@ -1,0 +1,154 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:49:06.995",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=1&auid=1572137982.1797958147&dt=Top%20Deals%20at%20Target&tid=AW-1069118966&en=page_view&dl=https%3A%2F%2Fwww.target.com%2Fc%2Ftop-deals%2F-%2FN-4x",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_2084340137.1797958147",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:06.997",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/1069118966/?random=1797958146991&cv=11&fst=1797958146991&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd895464010xecxf4",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_2084340137.1797958147",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:06.998",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/1069118966/?random=1797958146991&cv=11&fst=1797958146991&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd895464010xecxf4",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_2084340137.1797958147",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:07.977",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069118966/?random=1284622588&cv=11&fst=1797958146991&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd8954",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:08.012",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069118966/?random=1654413796&cv=11&fst=1797958146991&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd8954",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:08.875",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/1069118966/?random=1654413796&cv=11&fst=1797958146991&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd895464010xecxf4&gcd=13l3l",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-2906542",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:49:09.066",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&auid=1572137982.1797958147&dt=Top%20Deals%20at%20Target&tid=DC-2906542&en=page_view&dl=https%3A%2F%2Fwww.target.com%2Fc%2Ftop-deals%2F-%2FN-4xw74",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_2084340137.1797958147",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "1610764021.1797958147"
+  },
+  "flags": [],
+  "time": "16:49:09.373",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/1069118966/?random=1284622588&cv=11&fst=1797958146991&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6cg1v895464010za204zd895464010xecxf4&gcd=13l3l",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

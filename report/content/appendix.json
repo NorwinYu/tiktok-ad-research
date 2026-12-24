@@ -1,0 +1,1124 @@
+{
+ "deep.index": {
+  "intro": [
+   "报告里可以从原始数据重算的 26 组数字，由 scripts/analyze/verify_claims.py 重算，并与报告里的写法逐项比对，26 组全部一致。E01 到 E18 来自本地扫描、美国 IP 漏斗抓包和 urlscan.io 汇总，E19 到 E26 来自美国 IP 条件测试。",
+   "Twenty-six sets of numbers in this report that can be recomputed from the raw data are recomputed by scripts/analyze/verify_claims.py and compared with what the report states; all twenty-six agree. E01 to E18 come from the local scans, the US-IP funnel captures and the urlscan.io collection; E19 to E26 come from the US-IP condition tests."
+  ],
+  "cols": [
+   [
+    "编号",
+    "No."
+   ],
+   [
+    "报告中的说法",
+    "Statement in the report"
+   ],
+   [
+    "重算结果",
+    "Recomputed value"
+   ],
+   [
+    "数据来源",
+    "Data source"
+   ],
+   [
+    "核对方法",
+    "How it is checked"
+   ],
+   [
+    "状态",
+    "Status"
+   ]
+  ],
+  "notes": [
+   [
+    "不在索引里的结论：标签管理器的配置（规则数、映射、同意条件）、合规与法律内容、公开资料。它们的出处在研究笔记和公开资料索引里，不能用脚本重算。",
+    "Not in the index: tag-manager configuration (rule counts, mappings, consent conditions), compliance and legal content, and public sources. Their sources are in the research notes and the public reference list; a script cannot recompute them."
+   ],
+   [
+    "服务端回传等级、影响区间和机会规模是推断和假设，没有可核对的原始数据，也不在索引里。",
+    "Server-path levels, impact ranges and the opportunity sizing are inferences and assumptions with no raw data to check, so they are not in the index either."
+   ]
+  ],
+  "rows": [
+   [
+    "E01",
+    [
+     "8 个站点的像素版本都是 2.2.1",
+     "All eight sites run pixel version 2.2.1"
+    ],
+    [
+     "8 个站点均为 2.2.1",
+     "2.2.1 on all eight"
+    ],
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "每个 TikTok 载荷里的版本字段",
+     "The version field in every TikTok payload"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E02",
+    [
+     "互动会话和落地页浏览事件在 8 个站点上都自动发送",
+     "EngagedSession and LandingPageView are sent automatically on all eight sites"
+    ],
+    [
+     "8/8 和 8/8",
+     "8/8 and 8/8"
+    ],
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "载荷里出现这两个事件的站点数",
+     "Sites whose payloads contain the two events"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E03",
+    [
+     "6 个站点上报页面结构化数据",
+     "Six sites report page structured data"
+    ],
+    "Crocs Gymshark Samsung Sephora State Farm Ulta",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "自动采集端点上出现 Metadata 的站点",
+     "Sites with Metadata on the automatic-collection endpoint"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E04",
+    [
+     "TikTok 载荷带隐私字段的站点数",
+     "Sites whose TikTok payloads carry a privacy field"
+    ],
+    [
+     "0/8",
+     "0/8"
+    ],
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "在载荷的所有键名里查找同意、LDU、GPC、退出等字样",
+     "Search of every key name in the payloads for consent, LDU, GPC, opt-out and similar"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E05",
+    [
+     "Meta 事件带 LDU 的数量",
+     "Meta events carrying LDU"
+    ],
+    "Sephora 9/9, Samsung 10/10, State Farm 2/4, AT&T 3/3, Crocs 0/13",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "Meta 事件请求里数据处理选项含 LDU 的数量。Crocs 另有 1 个不带事件名的请求，合计 14 个 Meta 请求",
+     "Meta event requests whose data processing option contains LDU. Crocs has one more request with no event name, 14 Meta requests in all"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E06",
+    [
+     "Meta 事件带去重 id 的数量",
+     "Meta events carrying a dedup id"
+    ],
+    "Sephora 9/9, Crocs 13/13, Fashion Nova 6/6, Nike 3/3, Samsung 8/10, Ulta 3/3, State Farm 2/4, AT&T 3/3, Gymshark 11/40",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "Meta 事件请求里带事件 id 参数的数量",
+     "Meta event requests with an event-id parameter"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E07",
+    [
+     "TikTok 站点事件带去重 id 的数量",
+     "TikTok site events carrying a dedup id"
+    ],
+    "Sephora 5/8, Crocs 11/11, Fashion Nova 4/4, Nike 1/3, Gymshark 0/12, Samsung 0/2, State Farm 0/2, Ulta 0/3",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "站点配置的事件（不含 SDK 自动发送的）中带 event_id 的数量",
+     "Site-configured events (SDK-generated ones excluded) with an event_id"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E08",
+    [
+     "Gymshark 占位邮箱被 SDK 标为有效的载荷数",
+     "Gymshark payloads where the SDK labels the placeholder email valid"
+    ],
+    [
+     "22 个，其中事件端点 10 个",
+     "22, of which 10 on the event endpoint"
+    ],
+    [
+     "美国 IP 抓包（Gymshark）",
+     "US-IP captures (Gymshark)"
+    ],
+    [
+     "邮箱诊断标签为有效且带域名拼写错误标记的载荷",
+     "Payloads whose email diagnostic label is valid with a domain-typo flag"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E09",
+    [
+     "Sephora 传空字符串哈希的步骤",
+     "Steps where Sephora passes the hash of an empty string"
+    ],
+    [
+     "商品页、加购、购物车、结账 4 步",
+     "Four steps: product page, add-to-cart, cart, checkout"
+    ],
+    [
+     "本地调用层抓包（Sephora）",
+     "Local call-level captures (Sephora)"
+    ],
+    [
+     "本地调用层抓包中，identify 调用的 external_id 等于空字符串的 SHA-256",
+     "In the local call-level captures, identify calls whose external_id equals the SHA-256 of an empty string"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E10",
+    [
+     "Sephora 美国抓包中带用户标识的事件",
+     "Sephora events with an identifier in the US captures"
+    ],
+    [
+     "8 个事件中 0 个",
+     "0 of 8 events"
+    ],
+    [
+     "美国 IP 抓包（Sephora）",
+     "US-IP captures (Sephora)"
+    ],
+    [
+     "站点事件的用户字段里的邮箱、手机号、external_id",
+     "Email, phone and external_id in the user field of site events"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E11",
+    [
+     "Crocs 上 SDK 读到数据层的加载次数",
+     "Crocs loads where the SDK read the data layer"
+    ],
+    [
+     "7/7",
+     "7/7"
+    ],
+    [
+     "美国 IP 抓包（Crocs）",
+     "US-IP captures (Crocs)"
+    ],
+    [
+     "带数据层检测消息的抓包数，除以带 TikTok Pageview 的抓包数",
+     "Captures with a data-layer detection message, over captures with a TikTok Pageview"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E12",
+    [
+     "载荷里的合作伙伴标记",
+     "Partner marker in the payloads"
+    ],
+    "Crocs Tealium, Ulta Tealium, Fashion Nova Blotout",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "TikTok 载荷的合作伙伴字段",
+     "The partner field of TikTok payloads"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E13",
+    [
+     "Meta 收到哈希的 external_id 的事件数",
+     "Meta events with a hashed external_id"
+    ],
+    "Crocs 13, Fashion Nova 6, AT&T 3, Verizon 8",
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "Meta 事件请求里 64 位十六进制的 external_id",
+     "A 64-hex external_id in Meta event requests"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E14",
+    [
+     "SDK 加载时间（秒）",
+     "SDK load time in seconds"
+    ],
+    [
+     "Crocs 7 次加载为 13.2 到 54.1，中位 42.3；State Farm 37.7",
+     "Crocs 13.2 to 54.1 over 7 loads, median 42.3; State Farm 37.7"
+    ],
+    [
+     "美国 IP 漏斗抓包",
+     "US-IP funnel captures"
+    ],
+    [
+     "监控端点上报的距导航开始的时间，每个抓包一个值",
+     "Time since navigation start reported to the monitoring endpoint, one value per capture"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E15",
+    [
+     "广告厂商覆盖率",
+     "Ad-vendor coverage"
+    ],
+    "TikTok 9/24, Meta 13/24, Google 15/24",
+    [
+     "合并后的站点矩阵",
+     "Merged site matrix"
+    ],
+    [
+     "完整扫描的站点中装了该厂商标签的站点数",
+     "Sites with the vendor's tag among completely scanned sites"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E16",
+    [
+     "头部广告主中我们抓到像素的数量",
+     "Top spenders where we captured the pixel"
+    ],
+    [
+     "17 个中 3 个（共扫描 22 个）",
+     "3 of 17 (22 scanned)"
+    ],
+    [
+     "合并后的站点矩阵",
+     "Merged site matrix"
+    ],
+    [
+     "完整扫描的头部站点中抓到 TikTok 像素的站点数",
+     "Completely scanned top-25 sites with a captured TikTok pixel"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E17",
+    [
+     "公开扫描中请求 TikTok 的次数",
+     "Public scans requesting TikTok"
+    ],
+    "Adobe 672/3538, DoorDash 136/229, Samsung 90/715, Disney+ 11/78, Walmart 0/205, Target 0/161, Verizon 0/155, Capital One 0/146",
+    [
+     "urlscan.io 采集结果",
+     "urlscan.io collection"
+    ],
+    [
+     "urlscan.io 搜索接口，过去 365 天，按主域名",
+     "urlscan.io search API, last 365 days, by registered domain"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E18",
+    [
+     "带 ttclid 的落地页中请求 TikTok 的次数",
+     "Landing pages with ttclid that requested TikTok"
+    ],
+    [
+     "106 个中 24 个",
+     "24 of 106"
+    ],
+    [
+     "urlscan.io 采集结果",
+     "urlscan.io collection"
+    ],
+    [
+     "urlscan.io，过去 365 天，网址含 ttclid 的页面",
+     "urlscan.io, last 365 days, pages with ttclid in the address"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E19",
+    [
+     "移动端浏览器标识下带测试点击 id 的事件",
+     "Events with the test click id under a mobile user agent"
+    ],
+    [
+     "落地页 27/27，下一页 25/25，cookie 8/8，移动端设置 18/18",
+     "Landing 27/27, next page 25/25, cookies 8/8, mobile mode 18/18"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "回调参数以测试点击 id 开头的 TikTok 事件；第二步之后的 _ttp 和 ttclid cookie；每个移动端步骤的浏览器标识和视口宽度",
+     "TikTok events whose callback starts with the test click id; the _ttp and ttclid cookies after the second step; user agent and viewport width on every mobile step"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E20",
+    [
+     "开启 GPC 后的 TikTok 请求和 Meta 事件",
+     "TikTok requests and Meta events with GPC on"
+    ],
+    [
+     "GPC 设置有效 12/12（Sephora 第二页被拒绝访问）；TikTok 请求 0；Meta 仅 Gymshark 的 ViewContent，不带 LDU",
+     "GPC mode valid 12/12 (Sephora's second page refused); 0 TikTok requests; Meta only ViewContent on Gymshark, without LDU"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "带 GPC 请求头、页面内可读到信号的抓包中，发往 TikTok 主机的请求数和 Meta 的事件",
+     "Requests to TikTok hosts and Meta events in captures that send the GPC header and expose the signal in the page"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E21",
+    [
+     "对照组的 TikTok 事件数",
+     "TikTok events in the control"
+    ],
+    [
+     "Sephora 4，Crocs 5，State Farm 5，Ulta 4，Gymshark 0，Samsung 0",
+     "Sephora 4, Crocs 5, State Farm 5, Ulta 4, Gymshark 0, Samsung 0"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "同一落地页，不开 GPC、不点任何按钮时的 TikTok 事件数",
+     "TikTok events on the same landing page with GPC off and no button clicked"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E22",
+    [
+     "点击拒绝之后",
+     "After the reject click"
+    ],
+    [
+     "Gymshark、Samsung：TikTok 请求 0，Meta 事件 0。Ulta：2 份回执各含 2 项退出，之后 TikTok 仍发 Pageview 和 Metadata，Meta 发 PageView（不带 LDU）",
+     "Gymshark, Samsung: 0 TikTok requests, 0 Meta events. Ulta: two receipts with two opt-outs each, then TikTok still sends Pageview and Metadata and Meta sends PageView (no LDU)"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "拒绝之后和下一页的抓包；Ulta 退出过程中同意管理平台提交的回执；下一页的事件",
+     "Captures after the reject click and on the next page; consent receipts posted during the Ulta opt-out; events on the next page"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E23",
+    [
+     "3 次全新会话的事件列表，以及第二页上 TikTok 与 Meta 的对照",
+     "Event lists over three fresh sessions, and TikTok against Meta on the second page"
+    ],
+    [
+     "4 个站点 3 次都一致。第二页：Nike 两家都有 ViewContent；State Farm、Ulta 两家都只有页面浏览；Samsung TikTok 只有 Pageview，Meta 有 Lead 和 ViewContent",
+     "Identical three times on all four sites. Second page: ViewContent for both on Nike; page views only for both on State Farm and Ulta; on Samsung Pageview only for TikTok, Lead and ViewContent for Meta"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "3 次会话中出现的不同事件列表的个数；第二页上站点配置的 TikTok 事件和 Meta 事件",
+     "Number of distinct event lists over three sessions; site-configured TikTok events and Meta events on the second page"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E24",
+    [
+     "TikTok 和 Meta 首个事件的时间",
+     "Time to the first TikTok and Meta events"
+    ],
+    [
+     "38 次加载；TikTok 中位 41.8 秒，Meta 39.9 秒；TikTok 晚 3 秒以上 13 次，Meta 0 次",
+     "38 loads; TikTok median 41.8 s, Meta 39.9 s; TikTok 3 s or more later in 13, Meta in 0"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "没有开启 GPC 的整页加载中，从第一个请求到各自首个事件的秒数",
+     "Seconds from the first request to each vendor's first event, full page loads without GPC"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E25",
+    [
+     "自动点击事件上报的退出按钮文字",
+     "Opt-out button text reported by automatic Click events"
+    ],
+    [
+     "Ulta：Reject Non-Functional、Confirm My Choices；Sephora：Your Privacy Choices；State Farm：Do Not Sell or Share My Personal Information",
+     "Ulta: Reject Non-Functional, Confirm My Choices; Sephora: Your Privacy Choices; State Farm: Do Not Sell or Share My Personal Information"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "点击退出控件时发给 TikTok 的自动点击事件里的元素文字",
+     "Element text in the automatic Click events sent to TikTok while the opt-out controls were clicked"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ],
+   [
+    "E26",
+    [
+     "TikTok 载荷带隐私字段的站点数",
+     "Sites whose TikTok payloads carry a privacy field"
+    ],
+    [
+     "8 个站点中 0 个；152 个事件",
+     "0 of 8 sites; 152 events"
+    ],
+    [
+     "美国 IP 条件测试抓包",
+     "US-IP condition-test captures"
+    ],
+    [
+     "在条件测试的 TikTok 载荷的所有键名里查找同意、LDU、GPC、退出等字样",
+     "Search of every key name in the condition-test TikTok payloads for consent, LDU, GPC, opt-out and similar"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已复现",
+      "Reproduced"
+     ]
+    }
+   ]
+  ]
+ },
+ "refs": [
+  {
+   "cat": [
+    "TikTok 官方文档与公告",
+    "TikTok official documentation and announcements"
+   ],
+   "items": [
+    [
+     "Pixel + Events API benefit (19% events, 15% CPA)",
+     "https://ads.tiktok.com/business/en-US/blog/data-connections-performance-marketing"
+    ],
+    [
+     "Shopify integration and Events API (2023-08-17)",
+     "https://ads.tiktok.com/business/en-US/blog/shopify-ecommerce-integration-pixel-events-api"
+    ],
+    [
+     "Event deduplication",
+     "https://ads.tiktok.com/resources/help/article/event-deduplication?lang=en"
+    ],
+    [
+     "Standard events and parameters",
+     "https://ads.tiktok.com/resources/help/article/standard-events-parameters?lang=en"
+    ],
+    [
+     "Updated standard events (Lead, Purchase)",
+     "https://ads.tiktok.com/resources/help/article/how-to-adopt-tiktoks-updated-standard-events"
+    ],
+    [
+     "Advanced Matching for web",
+     "https://ads.tiktok.com/help/article/advanced-matching-web"
+    ],
+    [
+     "Learning phase",
+     "https://ads.tiktok.com/help/article/learning-phase"
+    ],
+    [
+     "Attribution window",
+     "https://ads.tiktok.com/resources/help/article/about-the-attribution-window-on-tiktok-ads-manager"
+    ],
+    [
+     "VBO for web specifications",
+     "https://ads.tiktok.com/help/article/specifications-for-value-based-optimization-for-web"
+    ],
+    [
+     "Bidding methods (oCPM)",
+     "https://ads.tiktok.com/help/article/bidding-methods?lang=en"
+    ],
+    [
+     "Limited Data Use for Events API and Pixel",
+     "https://business-api.tiktok.com/portal/docs/events-api-v1-limited-data-use/v1.3"
+    ],
+    [
+     "mParticle Events API guide",
+     "https://ads.tiktok.com/help/article/tiktok-mparticle-eapi-implementation-guide?lang=en"
+    ],
+    [
+     "Blotout (EdgeTag) Events API guide",
+     "https://ads.tiktok.com/resources/help/article/tiktok-blotout-eapi-implementation-guide?lang=en"
+    ],
+    [
+     "SAN integration for apps",
+     "https://ads.tiktok.com/help/article/integrate-to-san-for-new-apps"
+    ],
+    [
+     "Amazon native checkout in TikTok",
+     "https://ads.tiktok.com/business/en-US/blog/amazon-ads-native-checkout"
+    ],
+    [
+     "USDS joint venture announcement",
+     "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en"
+    ],
+    [
+     "TikTok help: About Engaged Session",
+     "https://ads.tiktok.com/help/article/about-engaged-session"
+    ],
+    [
+     "TikTok help: How to set up Engaged Session",
+     "https://ads.tiktok.com/help/article/how-to-set-up-engaged-session"
+    ],
+    [
+     "TikTok help: Events Manager, monitor and diagnose",
+     "https://ads.tiktok.com/help/article/tiktok-events-manager-monitor-and-diagnose"
+    ],
+    [
+     "TikTok help: About Events API Gateway",
+     "https://ads.tiktok.com/help/article/about-events-api-gateway"
+    ],
+    [
+     "TikTok: Pixel cookie consent mode",
+     "https://business-api.tiktok.com/portal/docs/pixel-cookie-consent-mode/v1.3"
+    ],
+    [
+     "TikTok GTM web template (source)",
+     "https://github.com/tiktok/gtm-template-pixel"
+    ],
+    [
+     "TikTok GTM Events API server template (source)",
+     "https://github.com/tiktok/gtm-template-eapi"
+    ],
+    [
+     "TikTok help: Data sharing on the TikTok app on Shopify",
+     "https://ads.tiktok.com/help/article/data-sharing-tiktok-app-shopify"
+    ],
+    [
+     "TikTok for Business blog: adapting to an evolving ads ecosystem (Advanced Matching, Events API figures)",
+     "https://ads.tiktok.com/business/en-US/blog/evolving-ads-ecosystem-privacy-enhancing-technologies"
+    ],
+    [
+     "TikTok Events API: Limited Data Use",
+     "https://business-api.tiktok.com/portal/docs/events-api-v2-limited-data-use/v1.3"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "TikTok 官方案例",
+    "TikTok official case studies"
+   ],
+   "items": [
+    [
+     "Ulta Beauty retail media case",
+     "https://ads.tiktok.com/business/en-US/inspiration/ulta-beauty-retail-media-network"
+    ],
+    [
+     "TikTok case: Walmart Branded Mission",
+     "https://ads.tiktok.com/business/en-US/inspiration/walmart-tiktok-branded-mission"
+    ],
+    [
+     "TikTok case: Vinted",
+     "https://ads.tiktok.com/business/en-GB/inspiration/vinted-creators-case-study"
+    ],
+    [
+     "TikTok case: Disney+ France",
+     "https://ads.tiktok.com/business/en/inspiration/disney-france"
+    ],
+    [
+     "TikTok case: Ulta Beauty",
+     "https://ads.tiktok.com/business/en-US/inspiration/ulta-beauty-tiktok-beauty-month"
+    ],
+    [
+     "TikTok case: Supercell",
+     "https://ads.tiktok.com/business/en-US/inspiration/supercell-clash-royale-tiktok-one"
+    ],
+    [
+     "TikTok case: Samsung",
+     "https://ads.tiktok.com/business/en/inspiration/samsung-tiktok-case-study"
+    ],
+    [
+     "TikTok case: McDonald's",
+     "https://ads.tiktok.com/business/en/inspiration/mcdonalds-genz"
+    ],
+    [
+     "TikTok case: DoorDash conversion lift",
+     "https://ads.tiktok.com/business/en-US/inspiration/doordash-conversion-lift-case-study"
+    ],
+    [
+     "TikTok Creative Center: Top Ads",
+     "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "Meta 与 Google 官方",
+    "Meta and Google official"
+   ],
+   "items": [
+    [
+     "Meta: Conversions API benefit (13% CPA)",
+     "https://business.meta.com/news/smb-better-ad-performance-with-conversions-api/"
+    ],
+    [
+     "Meta: Dataset Quality API",
+     "https://developers.facebook.com/docs/marketing-api/conversions-api/dataset-quality-api"
+    ],
+    [
+     "Meta: Signals Gateway",
+     "https://developers.facebook.com/docs/marketing-api/gateway-products/signals-gateway"
+    ],
+    [
+     "Meta: Conversions API Gateway",
+     "https://developers.facebook.com/docs/marketing-api/gateway-products/conversions-api-gateway"
+    ],
+    [
+     "Google: tag gateway for advertisers",
+     "https://developers.google.com/tag-platform/tag-manager/gateway"
+    ],
+    [
+     "Google Ads help: tag gateway",
+     "https://support.google.com/google-ads/answer/16214371"
+    ],
+    [
+     "Google Ads help: Tag Diagnostics",
+     "https://support.google.com/google-ads/answer/14681508"
+    ],
+    [
+     "Meta Pixel GTM web template (source)",
+     "https://github.com/facebookarchive/GoogleTagManager-WebTemplate-For-FacebookPixel"
+    ],
+    [
+     "Meta Conversions API GTM server tag (source)",
+     "https://github.com/facebookincubator/ConversionsAPI-Tag-for-GoogleTagManager"
+    ],
+    [
+     "Google: enhanced conversions overview",
+     "https://services.google.com/fh/files/misc/enhanced_conversions_overview.pdf"
+    ],
+    [
+     "Google: conversion modelling through consent mode",
+     "https://blog.google/products/marketingplatform/360/conversion-modeling-through-consent-mode-google-ads/"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "合作伙伴与标签管理平台",
+    "Partner and tag-management platforms"
+   ],
+   "items": [
+    [
+     "mParticle TikTok event integration (custom flags, event_id)",
+     "https://docs.mparticle.com/integrations/tiktok/event/"
+    ],
+    [
+     "Tealium TikTok Events connector (dedup naming)",
+     "https://docs.tealium.com/server-side-connectors/tiktok-events-connector/"
+    ],
+    [
+     "Tealium: TikTok Pixel tag",
+     "https://docs.tealium.com/client-side-tags/tiktok-pixel-tag/"
+    ],
+    [
+     "Tealium: Facebook Pixel tag",
+     "https://docs.tealium.com/client-side-tags/facebook-pixel-tag/"
+    ],
+    [
+     "Tealium: Facebook Conversions connector",
+     "https://docs.tealium.com/server-side-connectors/facebook-conversions-connector/"
+    ],
+    [
+     "Segment: TikTok Conversions destination",
+     "https://segment.com/docs/connections/destinations/catalog/tiktok-conversions/"
+    ],
+    [
+     "Segment: Facebook Conversions API (Actions)",
+     "https://segment.com/docs/connections/destinations/catalog/actions-facebook-conversions-api/"
+    ],
+    [
+     "mParticle: Facebook event integration",
+     "https://docs.mparticle.com/integrations/facebook/event/"
+    ],
+    [
+     "mParticle: Event Match Quality dashboard",
+     "https://docs.mparticle.com/guides/data-platform/event-match-quality/"
+    ],
+    [
+     "Shopify help: Meta customer data sharing",
+     "https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/meta-data-sharing"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "法规与执法",
+    "Law and enforcement"
+   ],
+   "items": [
+    [
+     "DOJ Data Security Program, 28 CFR Part 202",
+     "https://www.ecfr.gov/current/title-28/chapter-I/part-202"
+    ],
+    [
+     "California AG: Sephora settlement (2022)",
+     "https://oag.ca.gov/news/press-releases/attorney-general-bonta-announces-settlement-sephora-part-ongoing-enforcement"
+    ],
+    [
+     "Morgan Lewis: Filson, FedEx, Hertz orders; server-side in scope (Dec 2026)",
+     "https://www.morganlewis.com/pubs/2026/12/california-privacy-enforcement-and-litigation-risks-expand-beyond-traditional-cookies"
+    ],
+    [
+     "Morgan Lewis: SB 690 (Oct 2026)",
+     "https://www.morganlewis.com/pubs/2026/10/california-eliminates-private-right-of-action-under-cipas-pen-register-and-trap-and-trace-provision"
+    ],
+    [
+     "K&L Gates: SB 690",
+     "https://www.klgates.com/thought-leadership/California-Narrows-CIPA-Litigation-SB-690-Ends-Pen-Register-and-Trap-and-Trace-Claims-10-8-2026"
+    ],
+    [
+     "TikTok pixel CIPA rulings tracker",
+     "https://consentpixel.com/blogs/tiktok-pixel-lawsuit/"
+    ],
+    [
+     "Reuters: pixel tracking litigation (Apr 2026)",
+     "https://www.reuters.com/legal/legalindustry/your-website-is-satisfying-target-what-you-need-know-about-pixel-tracking--pracin-2026-04-13/"
+    ],
+    [
+     "FTC: GoodRx order",
+     "https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising"
+    ],
+    [
+     "Holland & Knight: pixels and health data (Aug 2026)",
+     "https://www.hklaw.com/en/insights/publications/2026/08/the-pixel-problem-advertising-triggers-health-data-obligations"
+    ],
+    [
+     "Orrick: first My Health My Data Act suit",
+     "https://www.orrick.com/en/Insights/2025/02/First-Lawsuit-Filed-Under-Washingtons-My-Health-My-Data-Act"
+    ],
+    [
+     "SelectQuote settlement",
+     "https://www.claimdepot.com/settlements/select-quote-data-settlement"
+    ],
+    [
+     "Krieg DeVault: pixel suits against financial institutions",
+     "https://www.kriegdevault.com/insights/latest-developments-in-meta-pixel-class-action-litigation-impacting-financial-institutions"
+    ],
+    [
+     "Federal Register: amended COPPA Rule",
+     "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule"
+    ],
+    [
+     "FCC location-data fines (2024)",
+     "https://www.privacyworld.blog/2024/05/fcc-fines-national-mobile-providers-for-sharing-customer-location-information-what-are-the-lessons-and-what-to-expect-in-this-new-era-of-fcc-mobile-data-privacy-oversight/"
+    ],
+    [
+     "FAR 52.204-27",
+     "https://www.acquisition.gov/far/52.204-27"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "市场数据与大样本研究",
+    "Market data and large-sample research"
+   ],
+   "items": [
+    [
+     "Jscrambler: TikTok and Meta pixels study (Mar 2026)",
+     "https://jscrambler.com/blog/beyond-analytics-tiktok-meta-ad-pixels/"
+    ],
+    [
+     "eMarketer: TikTok US ad revenue 2026",
+     "https://www.emarketer.com/chart/c/355694/tiktok-will-generate-over-17-billion-us-ad-revenue-2026-355694"
+    ],
+    [
+     "Adweek / MediaRadar: top TikTok advertisers 2024",
+     "https://www.adweek.com/media/brands-advertising-tiktok/"
+    ],
+    [
+     "AdCurrent: top TikTok advertisers",
+     "https://adcurrent.ai/spend/top-tiktok-advertisers"
+    ],
+    [
+     "Web Almanac 2025: privacy chapter",
+     "https://almanac.httparchive.org/en/2025/privacy"
+    ],
+    [
+     "Didomi consent benchmark (via privacyterms.io)",
+     "https://privacyterms.io/cookie-acceptance-by-country-2026"
+    ],
+    [
+     "Ad-blocker usage (GWI, Blockthrough via privacyterms.io)",
+     "https://privacyterms.io/how-many-people-use-ad-blockers"
+    ],
+    [
+     "arXiv 2505.14959: conversion modeling in data clean rooms",
+     "https://arxiv.org/abs/2505.14959"
+    ],
+    [
+     "arXiv 2002.02068: delayed feedback in conversion prediction",
+     "https://arxiv.org/abs/2002.02068"
+    ],
+    [
+     "Triple Whale: Event Match Quality explained",
+     "https://www.triplewhale.com/blog/event-match-quality"
+    ],
+    [
+     "Disconnect: TikTok pixel tracking and health data",
+     "https://disconnect.me/research/tiktok-pixel-tracking-health-data"
+    ],
+    [
+     "Suff Digital: TikTok Pixel adoption growth (HTTP Archive)",
+     "https://www.suffdigital.com/resources/data-studies/tiktok-pixel-adoption-growth"
+    ],
+    [
+     "W3Techs: Meta Pixel vs TikTok Pixel",
+     "https://w3techs.com/technologies/comparison/ta-facebookpixel,ta-tiktokpixel"
+    ],
+    [
+     "Web Almanac 2025: Third Parties",
+     "https://almanac.httparchive.org/en/2025/third-parties"
+    ],
+    [
+     "urlscan.io search API",
+     "https://urlscan.io/docs/api/"
+    ]
+   ]
+  },
+  {
+   "cat": [
+    "浏览器、隐私标准与媒体报道",
+    "Browsers, privacy standards and press"
+   ],
+   "items": [
+    [
+     "WebKit tracking prevention (cookie limits)",
+     "https://webkit.org/tracking-prevention/"
+    ],
+    [
+     "WebKit GPC API",
+     "https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/"
+    ],
+    [
+     "TechRepublic: Safari 27.3 adds GPC",
+     "https://www.techrepublic.com/article/news-safari-global-privacy-control/"
+    ],
+    [
+     "Global Privacy Control overview",
+     "https://en.wikipedia.org/wiki/Global_Privacy_Control"
+    ],
+    [
+     "BBC Future (Feb 2026): TikTok is tracking you even if you don't use the app",
+     "https://www.bbc.com/future/article/20260210-tiktok-is-tracking-you-even-if-you-dont-use-the-app-heres-how-to-stop-it"
+    ]
+   ]
+  }
+ ]
+}

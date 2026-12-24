@@ -1,0 +1,22 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/s0-landing-noconsent.har  entries=459  landing=https://www.fashionnova.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLI  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+12:50:16.955 google_ads page_view                    None                   200 None                        | 
+12:50:26.013 google_ads page_view                    AW-964745028           200 None                        | 
+12:50:27.329 ga4        optimizely-decision-fs       G-CHPZC04957           200 None                        | 
+12:50:27.332 ga4        view_promotion               G-CHPZC04957           200 None                        | 
+12:50:27.341 ga4        page_view                    G-CHPZC04957           200 None                        | 
+12:50:27.710 ga4        None                         G-CHPZC04957           204 None                        | 
+12:50:27.924 google_ads remarketing                  964745028              200 None                        | {"data": "event=page_view"}
+12:50:27.924 google_ads remarketing                  17897115191            200 None                        | {"data": "event=page_view"}
+12:50:31.134 snap       None                         None                   200 None                       ["u_scsid"] | 
+12:50:39.140 microsoft  pageLoad                     187124120              204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 8, 'ga4': 5, 'snap': 2, 'microsoft': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/s0-landing-noconsent.events.json

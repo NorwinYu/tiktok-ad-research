@@ -1,0 +1,1353 @@
+[
+ {
+  "vendor": "x",
+  "event": "/i/adsct",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:47.711",
+  "status": 200,
+  "url": "https://analytics.twitter.com/i/adsct?p_user_id=73411957535159282895041780479271610019&p_id=38594",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:47.711",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=aam&gdpr=0&gdpr_consent=&domain=www.samsung.com&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmb/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:49.910",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmb/generic?ttd_pid=aam&gdpr=0&gdpr_consent=&domain=www.samsung.com&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-1782317",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:53.756",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=1&auid=1866272636.1798042194&dt=Samsung%20US%20%7C%20Mobile%20%7C%20TV%20%7C%20Home%20Electronics%20%7C%20Home%20Appliances%20%7C%20Samsung%20US&ti",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-6709910",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:53.930",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1866272636.1798042194&dt=Samsung%20US%20%7C%20Mobile%20%7C%20TV%20%7C%20Home%20Electronics%20%7C%20Home%20Appliances%20%7C%20Samsung%20US&tid",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/syncframe",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:54.723",
+  "status": 200,
+  "url": "https://gum.criteo.com/syncframe?topUrl=www.samsung.com&origin=onetag&ceid=0aff81c6-079c-4501-81d0-4f0f740d52a2&page_view_id=a49f60b7-47cb-483b-bc75-7acb4bc6d0b5",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-0JTZHYKZ5Z",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:56.776",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-0JTZHYKZ5Z&gtm=45je6ch0h2v898581742za200zb9232655257zd9232655257xf1&_p=1798042186353&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&cid=1157983096.17",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": null,
+  "account": "G-0JTZHYKZ5Z",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:56.776",
+  "status": 204,
+  "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-0JTZHYKZ5Z&cid=1157983096.1798042197&gtm=45je6ch0h2v898581742za200zb9232655257zd9232655257xf1&rcb=12&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_ex",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.730",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1058244264/?random=1798042198718&cv=11&fst=1798042198718&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208zb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.731",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1058244264/?random=1798042198718&cv=11&fst=1798042198718&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208zb9232655257zd9232655257xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.735",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16560152532/?random=1798042198731&cv=11&fst=1798042198731&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208z",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.735",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16560152532/?random=1798042198731&cv=11&fst=1798042198731&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208zb9232655257zd9232655257xecxf1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:09:58.738",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1058244264/?random=1798042198735&cv=11&fst=1798042198735&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6ch0h2v891036929za200zb92",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:09:58.738",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1058244264/?random=1798042198735&cv=11&fst=1798042198735&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6ch0h2v891036929za200zb9232655257zd9232655257xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:58.739",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=1866272636.1798042194&dt=Samsung%20US%20%7C%20Mobile%20%7C%20TV%20%7C%20Home%20Electronics%20%7C%20Home%20Appliances%20%7C%20Samsung%20US&ti",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.770",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/325145837/?random=1798042198762&cv=11&fst=1798042198762&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2z8d_AW-325145837za",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:58.770",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/325145837/?random=1798042198762&cv=11&fst=1798042198762&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2z8d_AW-325145837za208zb9232655257zd9232655257xe",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:58.772",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=1866272636.1798042194&dt=Samsung%20US%20%7C%20Mobile%20%7C%20TV%20%7C%20Home%20Electronics%20%7C%20Home%20Appliances%20%7C%20Samsung%20US&tid",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "[48520]",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:59.724",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=%5B48520%5D&v=5.54.0&p0=e%3Dvpg&bundle=jBBs7l9xenRYQ2FxUGM3WG14eEVqU2NMckolMkZJUzEzRUxCSTBDc2htV2dTT1Z5TWlSdmxHJTJCY3BpdnpEM2JDUm5mSDE1UFh1NzZPZUszTjcxcXBBVUVjUzRh",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:09:59.839",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1058244264/?random=1798042198735&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6ch0h2v891036929za200zb9232655257zd9232655257xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:09:59.857",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16560152532/?random=1798042198731&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208zb9232655257zd923265525",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:10:00.602",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/325145837/?random=1798042198762&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2z8d_AW-325145837za208zb9232655257zd92326",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:10:00.602",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1058244264/?random=1798042198718&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6ch0h2v891036929za208zb9232655257zd9232655257",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:00.789",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1798042201091-2657506632048-CG3RMEJC77UENQEJPDQ0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:10:01.091Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a::fya9YtG6qFWfXb9EffxY-CG3RMEJC77UENQEJPDQ0",
+    "pageview_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a-8aR0W.0.0::4db2a3da-feeb-11f1-a49a-aae3122e937a-CG3RMEJC77UENQEJPDQ0",
+    "variation_id": "default",
+    "csid": "1798042201087::fxzpCfnUxy6sLSWuzp4-",
+    "page_csid": "1798042201088::3hYOVf2pUsYppxy-KlTF",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-94183.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:10:01.092",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798042201089-3673396260156-CG3RMEJC77UENQEJPDQ0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:10:01.089Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a::fya9YtG6qFWfXb9EffxY-CG3RMEJC77UENQEJPDQ0",
+    "pageview_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a-8aR0W.0.0::4db2a3da-feeb-11f1-a49a-aae3122e937a-CG3RMEJC77UENQEJPDQ0",
+    "variation_id": "default",
+    "csid": "1798042201087::fxzpCfnUxy6sLSWuzp4-",
+    "page_csid": "1798042201088::3hYOVf2pUsYppxy-KlTF",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 9400,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 2800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 100
+       },
+       {
+        "id": 6,
+        "d": 2500
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 3800
+       },
+       {
+        "id": 22,
+        "d": 800
+       },
+       {
+        "id": 3,
+        "d": 4800
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 100
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-94183.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:10:01.092",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798042201300-8621550109907",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:10:01.300Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1",
+     "codes": "CG3RMEJC77UENQEJPDQ0"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a::fya9YtG6qFWfXb9EffxY",
+    "pageview_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a-8aR0W.0.0::4db2a3da-feeb-11f1-a49a-aae3122e937a",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1798042201087::fxzpCfnUxy6sLSWuzp4-",
+      "page_csid": "1798042201088::3hYOVf2pUsYppxy-KlTF",
+      "csct": 1,
+      "pixel_code": "CG3RMEJC77UENQEJPDQ0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3100
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-94183.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"twitter:card\":\"Summary\",\"twitter:site\":\"@SamsungUSA\",\"twitter:creator\":\"@SamsungUSA\",\"twitter:url\":\"https://www.samsung.com/us/\",\"twitter:title\":\"Mobile | TV | Home Electronics | Home Appliances | Samsung US | Samsung US\",\"twitter:description\":\"Discover the latest in electronic & smart appliance technology with Samsung. Find the next big thing from smartphones & tablets to laptops & tvs & more.\",\"twitter:image\":\"https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/logo-square-letter.png\",\"og:url\":\"https://www.samsung.com/us/\",\"og:image\":\"https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/logo-square-letter.png\",\"og:type\":\"website\",\"og:site_name\":\"Samsung\",\"og:locale\":\"en\",\"og:title\":\"Mobile | TV | Home Electronics | Home Appliances | Samsung US | Samsung US\",\"og:description\":\"Discover the latest in electronic & smart appliance technology with Samsung. Find the next big thing from smartphones & tablets to laptops & tvs & more.\",\"og:country-name\":\"us\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Samsung\",\"alternateName\":\"samsung.com\",\"url\":\"https://www.samsung.com/\"},{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\",\"@id\":\"https://www.samsung.com/us/#webpage\",\"description\":\"Discover the latest in electronic &amp; smart appliance technology with Samsung. Find the next big thing from smartphones &amp; tablets to laptops &amp; tvs &amp; more.\",\"url\":\"https://www.samsung.com/us/\",\"primaryImageOfPage\":\"https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/logo-square-letter.png\",\"mainEntity\":{\"@id\":\"https://www.samsung.com/us/#corp\"}},{\"@context\":\"https://schema.org\",\"@type\":\"Corporation\",\"@id\":\"https://www.samsung.com/us/#corp\",\"name\":\"Samsung Electronics (America)\",\"legalname\":\"Samsung Electronics America, Inc. (SEA)\",\"description\":\"Samsung Electronics America (SEA) is a subsidiary of Samsung Electronics Co., LTd., based in New Jersey, United States of America.\",\"url\":\"https://www.samsung.com/us/\",\"foundingdate\":\"1978-07-15\",\"foundinglocation\":\"New Jersey, USA\",\"address\":\"700 Sylvan Avenue, Englewood Cliffs, NJ 07632, USA\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://images.samsung.com/is/image/samsung/assets/Samsung_Orig_Wordmark_BLUE_RGB.jpg\"},\"sameAs\":[\"http://www.youtube.com/user/SamsungMobileUSA\",\"https://instagram.com/samsungmobileusa\",\"https://www.facebook.com/SamsungBusinessUSA/\",\"https://www.facebook.com/samsungcareus\",\"https://www.facebook.com/SamsungSolveForTomorrowUS\",\"https://www.facebook.com/SamsungUS/\",\"https://www.instagram.com/samsungbusinessusa/\",\"https://www.instagram.com/samsungus/\",\"https://www.instagram.com/smartthings/\",\"https://www.instagram.com/solvefortomorrow/\",\"https://www.linkedin.com/company/neurologica/\",\"https://www.linkedin.com/company/samsung-ads/\",\"https://www.linkedin.com/company/samsung-electronics-america/\",\"https://www.linkedin.com/company/samsunghvacamerica/\",\"https://www.linkedin.com/company/samsung-next/\",\"https://www.linkedin.com/company/samsung-tv-plus/\",\"https://www.linkedin.com/company/smartthings/\",\"https://www.tiktok.com/@samsungus\",\"https://www.youtube.com/channel/UC27nz0bk9Alm-P20X9BLKVQ\",\"https://www.youtube.com/user/samsungspstv/\",\"https://x.com/SamsungAustin\",\"https://x.com/SamsungBizUSA\",\"https://x.com/SamsungDC\",\"https://x.com/SamsungEDU\",\"https://x.com/SamsungGaming\",\"https://x.com/SamsungMobileUS\",\"https://x.com/SamsungNewsUS\",\"https://x.com/SamsungNext\",\"https://x.com/SamsungSC\",\"https://x.com/SamsungTVPlus\",\"https://x.com/SamsungUS\",\"https://x.com/smartthings\"],\"parentOrganization\":[{\"@type\":\"Organization\",\"@id\":\"https://www.samsung.com/#org\",\"name\":\"Samsung Electronics Co., Ltd.\",\"sameAs\":[\"https://www.facebook.com/SamsungGlobal/\",\"https://www.instagram.com/samsung/\",\"https://www.tiktok.com/@samsung\",\"https://www.youtube.com/samsung\"],\"owns\":{\"@type\":\"OwnershipInfo\",\"name\":\"Samsung Galaxy Smartphones, Galaxy Tab, Galaxy Book, Galaxy Watch, Galaxy Buds, Galaxy Ring, Galaxy XR\"},\"brand\":[{\"@type\":\"Brand\",\"name\":\"Samsung Galaxy\",\"@id\":\"https://www.samsung.com/us/#brand-galaxy\"}]}],\"contactPoint\":[{\"telephone\":\"+1-800-726-7864\",\"contactType\":\"Samsung Electronics America (SEA) Support Center\",\"areaServed\":\"USA\",\"availableLanguage\":[\"English\"],\"url\":\"https://www.samsung.com/us/support/contact/\"}]}]",
+     "meta": "{\"title\":\"Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\",\"meta:description\":\"Discover the latest in electronic & smart appliance technology with Samsung. Find the next big thing from smartphones & tablets to laptops & tvs & more.\",\"meta:keywords\":\"us\"}"
+    }
+   }
+  },
+  "time": "16:10:01.302",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:02.955",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=mzbudiqj&cookie_sync=1&upv=3.0.0&upid=3kcai53&ref=https%3A%2F%2Fwww.samsung.com%2Fus%2F",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:02.957",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=8m6xj3j&cookie_sync=1&upv=3.0.0&upid=cho8zo4&ref=https%3A%2F%2Fwww.samsung.com%2Fus%2F",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:04.953",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:04.953",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1984172545081900",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:05.777",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=1984172545081900&ev=PageView&dl=https%3A%2F%2Fwww.samsung.com%2Fus%2F&rl=&if=false&ts=1798042205773&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=65564&ler=empty&cd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "255663235586551",
+  "event_id": "ob3_plugin-set_f2895d6edeebb4013c9492b6b5a6b094a0e5e899227a2730db37cbf6860cbae1",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:05.780",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1049256285582240",
+  "event_id": "ob3_plugin-set_fc33e692cd3e9e7dc2061af52fad688c7555a18a3aa8bfb578a7dc33867e2402",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:05.780",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "48520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:07.957",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=48520&v=5.54.0&p0=e%3Dexd%26site_type%3Dd&p1=e%3Dvh&p2=e%3Ddis&bundle=jBBs7l9xenRYQ2FxUGM3WG14eEVqU2NMckolMkZJUzEzRUxCSTBDc2htV2dTT1Z5TWlSdmxHJTJCY3BpdnpEM2JDUm5mS",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:08.156",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=unisam17;cat=samsu0;rcb=13;ord=1;num=9176216960233;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:08.161",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=unisam17;cat=samsu0;rcb=13;ord=1;num=9176216960233;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/google/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:08.412",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/google/cookiematch.aspx?id=&CriteoUserId=k-oADOIqmA7FDg63YFL_MDe18nUqMI8Lhxho_rOw&google_error=15",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:09.725",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=22tabs;cat=pccom00f;rcb=13;ord=1;num=8831503620015;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:09.729",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=22tabs;cat=pccom00f;rcb=13;ord=1;num=8831503620015;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "5564940",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "16:10:10.180",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=5564940&Ver=2&mid=d33fcf3b-5626-44e5-a9c7-27ee094d353e&bo=1&sid=53cb22f0feeb11f18b73a746cc10ded3&vid=53cb4040feeb11f180d2632b1fc36a44&vids=1&msclkid=N&clxid=N&pi=91863",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:11.080",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CNfN-Zn16ZgDFUwcRAgdgEEspw;src=1782317;type=unisam17;cat=samsu0;rcb=13;ord=1;num=9176216960233;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;ua",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:11.082",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CNjY-Zn16ZgDFUoGRAgd9PUyQQ;src=1782317;type=22tabs;cat=pccom00f;rcb=13;ord=1;num=8831503620015;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {
+   "lpv_trigger_type": "duration_10s"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1798042211093-8199850631155-CG3RMEJC77UENQEJPDQ0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:10:11.093Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a::fya9YtG6qFWfXb9EffxY-CG3RMEJC77UENQEJPDQ0",
+    "pageview_id": "4db2bef6-feeb-11f1-a49a-aae3122e937a-8aR0W.0.0::4db2a3da-feeb-11f1-a49a-aae3122e937a-CG3RMEJC77UENQEJPDQ0",
+    "variation_id": "default",
+    "csid": "1798042201087::fxzpCfnUxy6sLSWuzp4-",
+    "page_csid": "1798042201088::3hYOVf2pUsYppxy-KlTF",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 6300
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-94183.0::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "lpv_trigger_type": "duration_10s"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:10:11.095",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/appnexus/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:11.374",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/appnexus/cookiematch.aspx?appnxsid=1276459989068089574",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "Lead",
+  "account": "1049256285582240",
+  "event_id": "ob3_plugin-set_f3c0a812285ecc39f74fd565d706216fd448ec5917ecf6aae44c76627bb944eb",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[currency]": "USD",
+   "cd[content_group]": "B2C"
+  },
+  "flags": [],
+  "time": "16:10:13.115",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-BEDJ5GNP5X",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:13.574",
+  "status": 200,
+  "url": "https://us.event-tracking.samsung.com/g/collect?v=2&tid=G-BEDJ5GNP5X&gtm=45je6ch0h2v9232655257za200zd9232655257xf1&_p=1798042186353&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1391313909&_fplc=0&cid=1157983096.",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:15.252",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=vxsrv3i&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:18.066",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=unisam17;cat=samsu00;rcb=13;ord=1;num=9495709208109;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.113%7CNo",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:18.070",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=unisam17;cat=samsu00;rcb=13;ord=1;num=9495709208109;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.815",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:18.279",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CIiA45316ZgDFeIG7wId6BYM6A;src=1782317;type=unisam17;cat=samsu00;rcb=13;ord=1;num=9495709208109;npa=0;auiddc=1866272636.1798042194;uaa=arm;uab=64;u",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:19.027",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=22tabs;cat=pcqua00g;rcb=13;ord=1;num=5902466832202;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:19.032",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=22tabs;cat=pcqua00g;rcb=13;ord=1;num=5902466832202;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:19.239",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=COi6nZ716ZgDFZbA_QUdhBMtuw;src=1782317;type=22tabs;cat=pcqua00g;rcb=13;ord=1;num=5902466832202;npa=0;auiddc=1866272636.1798042194;u13=home;uaa=arm;",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "48520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:24.720",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=48520&rt=gif&v=5.54.0&p0=e%3Dsts%26et%3D30001%26cet%3D1798042224716&session_id=57281ff3-6220-49a5-bba3-5adf03e76168&bundle=jBBs7l9xenRYQ2FxUGM3WG14eEVqU2NMckolMkZJ",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ }
+]

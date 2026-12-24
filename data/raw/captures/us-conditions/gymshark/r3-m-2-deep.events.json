@@ -1,0 +1,1109 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "51148df0-e34c-466b-369e-22c41714f98f",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806366224586\"]",
+   "cd[contents]": "[{\"id\":\"6806366224586\",\"quantity\":1,\"name\":\"Training Straight Leg Regular Leggings\",\"brand\":\"Gymshark\",\"category\":\"Womens>Apparel>Leggings>full_length\",\"item_price\":42}]",
+   "cd[value]": "42"
+  },
+  "flags": [],
+  "time": "15:02:19.717",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.107",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.108",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.125",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&ae=g&auid=2016298195.1798038075&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&en=page_view&dl=https%3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:20.135",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/823557903/?random=1798038140133&cv=11&fst=1798038140133&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd776039",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:20.136",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/823557903/?random=1798038140133&cv=11&fst=1798038140133&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&dma",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.136",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&ae=g&auid=2016298195.1798038075&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&tid=AW-823557903&dl=http",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:20.147",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/933026149/?random=1798038140145&cv=11&fst=1798038140145&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd776039",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:20.147",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/933026149/?random=1798038140145&cv=11&fst=1798038140145&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&dma",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.148",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&ae=g&auid=2016298195.1798038075&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&tid=AW-933026149&dl=http",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.198",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU9EY3hNamt6TlRNdFpHSXlZaTAwWkRSbUxUazVaVGN0TURZMk5UZGtaalEwW",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1569929339,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 1569929339,
+   "sku": 39795637682378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806366224586
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:02:20.200",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A1569929339%2C%22sku%22%3A39795637682378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22pr",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 353960959,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39795637682378,
+     "inStock": true,
+     "inventoryQuantity": 219,
+     "price": 42,
+     "size": "xxs",
+     "sku": "B4B7Y-BB2J-XXS",
+     "barcode": "5063699792934"
+    },
+    {
+     "id": 39795637747914,
+     "inStock": true,
+     "inventoryQuantity": 2138,
+     "price": 42,
+     "size": "xs",
+     "sku": "B4B7Y-BB2J-XS",
+     "barcode": "5063699792880"
+    },
+    {
+     "id": 39795637158090,
+     "inStock": true,
+     "inventoryQuantity": 5046,
+     "price": 42,
+     "size": "s",
+     "sku": "B4B7Y-BB2J-S",
+     "barcode": "5063699792903"
+    },
+    {
+     "id": 39795637977290,
+     "inStock": true,
+     "inventoryQuantity": 1351,
+     "price": 42,
+     "size": "m",
+     "sku": "B4B7Y-BB2J-M",
+     "barcode": "5063699792842"
+    },
+    {
+     "id": 39795637878986,
+     "inStock": true,
+     "inventoryQuantity": 184,
+     "price": 42,
+     "size": "l",
+     "sku": "B4B7Y-BB2J-L",
+     "barcode": "5063699792927"
+    },
+    {
+     "id": 39795638337738,
+     "inStock": true,
+     "inventoryQuantity": 3,
+     "price": 42,
+     "size": "xl",
+     "sku": "B4B7Y-BB2J-XL",
+     "barcode": "5063699792897"
+    },
+    {
+     "id": 39795638468810,
+     "inStock": false,
+     "inventoryQuantity": 0,
+     "price": 42,
+     "size": "xxl",
+     "sku": "B4B7Y-BB2J-XXL",
+     "barcode": "5063699792835"
+    }
+   ],
+   "event_id": 353960959,
+   "currency": "USD",
+   "value": 42,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:02:20.201",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22sku%22%3A%5B%7B%22id%22%3A39795637682378%2C%22inStock%22%3Atrue%2C%22inventoryQuantity%22%3A219%2C%22price%22%3A42%2C%22size%22%3A%22xxs%22%2C",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.203",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.204",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.213",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-training-straight-leg-legging-leggings-black-aw",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.215",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU9EY3hNamt6TlRNdFpHSXlZaTAwWkRSbUxUazVaVGN0TURZMk5UZGtaalEwWXp",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.216",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=34e4decc-2a88-42fe-a043-3c4975a81565&bo=2&sid=b50f3230fee111f1ac42e5b094684786&vid=b50f66b0fee111f1a7d21faf99e4ba49&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.216",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=34e4decc-2a88-42fe-a043-3c4975a81565&bo=3&sid=b50f3230fee111f1ac42e5b094684786&vid=b50f66b0fee111f1a7d21faf99e4ba49&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.237",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=34e4decc-2a88-42fe-a043-3c4975a81565&bo=4&sid=b50f3230fee111f1ac42e5b094684786&vid=b50f66b0fee111f1a7d21faf99e4ba49&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:20.244",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&ae=g&auid=2016298195.1798038075&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&en=page_view&dl=https%3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1569929339,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1569929339,
+   "sku": 39795637682378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806366224586
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:02:20.489",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A1569929339%2C%22sku%22%3A39795637682378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22prod",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 353960959,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39795637682378,
+     "inStock": true,
+     "inventoryQuantity": 219,
+     "price": 42,
+     "size": "xxs",
+     "sku": "B4B7Y-BB2J-XXS",
+     "barcode": "5063699792934"
+    },
+    {
+     "id": 39795637747914,
+     "inStock": true,
+     "inventoryQuantity": 2138,
+     "price": 42,
+     "size": "xs",
+     "sku": "B4B7Y-BB2J-XS",
+     "barcode": "5063699792880"
+    },
+    {
+     "id": 39795637158090,
+     "inStock": true,
+     "inventoryQuantity": 5046,
+     "price": 42,
+     "size": "s",
+     "sku": "B4B7Y-BB2J-S",
+     "barcode": "5063699792903"
+    },
+    {
+     "id": 39795637977290,
+     "inStock": true,
+     "inventoryQuantity": 1351,
+     "price": 42,
+     "size": "m",
+     "sku": "B4B7Y-BB2J-M",
+     "barcode": "5063699792842"
+    },
+    {
+     "id": 39795637878986,
+     "inStock": true,
+     "inventoryQuantity": 184,
+     "price": 42,
+     "size": "l",
+     "sku": "B4B7Y-BB2J-L",
+     "barcode": "5063699792927"
+    },
+    {
+     "id": 39795638337738,
+     "inStock": true,
+     "inventoryQuantity": 3,
+     "price": 42,
+     "size": "xl",
+     "sku": "B4B7Y-BB2J-XL",
+     "barcode": "5063699792897"
+    },
+    {
+     "id": 39795638468810,
+     "inStock": false,
+     "inventoryQuantity": 0,
+     "price": 42,
+     "size": "xxl",
+     "sku": "B4B7Y-BB2J-XXL",
+     "barcode": "5063699792835"
+    }
+   ],
+   "event_id": 353960959,
+   "currency": "USD",
+   "value": 42,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:02:20.491",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:22.194",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798038084185",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798038143652-5191573796611-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:02:23.652Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798038084185",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPQPJW2NWHWCG1GQB4V4Z2_.tt.1.1798038084188"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "b4b3b136-fee1-11f1-b284-a6e01806dd11::f2BIgjEfmI1f4F97mdWV-C8PM4U59481U83L7JFP0",
+    "pageview_id": "b4b3b136-fee1-11f1-b284-a6e01806dd11-bmZIU.1.0::dbcb49ac-fee1-11f1-82c8-020017160b9f-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1798038084192::YU-JNgfcOcfxkqjIdg3A",
+    "page_csid": "1798038084193::xQxh9p7hWXRyVbLm9dyk",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1798038084188",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 13200,
+      "f": [
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 2000
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 1200
+       },
+       {
+        "id": 6,
+        "d": 6700
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 7900
+       },
+       {
+        "id": 22,
+        "d": 900
+       },
+       {
+        "id": 3,
+        "d": 8900
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.51343.59459::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:02:23.653",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798038084185",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798038143872-7644714282614",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:02:23.872Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798038084185",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPQPJW2NWHWCG1GQB4V4Z2_.tt.1.1798038084188"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "b4b3b136-fee1-11f1-b284-a6e01806dd11::f2BIgjEfmI1f4F97mdWV",
+    "pageview_id": "b4b3b136-fee1-11f1-b284-a6e01806dd11-bmZIU.1.0::dbcb49ac-fee1-11f1-82c8-020017160b9f",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798038084192::YU-JNgfcOcfxkqjIdg3A",
+      "page_csid": "1798038084193::xQxh9p7hWXRyVbLm9dyk",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 1100,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.51343.59459::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Training Straight Leg Regular Leggings - Black\",\"og:description\":\"Shop the Training Straight Leg Regular Leggings in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Training Straight Leg Regular Leggings - Black\",\"twitter:description\":\"Shop the Training Straight Leg Regular Leggings in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$42\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806366224586\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.4,\"reviewCount\":344,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-22T18:22:58.000+00:00\",\"description\":\"I’m wearing these for work they are comfortable nice wide waistband and straight slightly wide leg on me.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-22T16:49:29.000+00:00\",\"description\":\"LOVE these flared leggings. they fit perfectly around glutes and quads and flare out right at the knee for comfort. my favorite pair of flared leggings.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"leggings\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"xxs\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-XXS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792934\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"xs\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792880\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"s\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792903\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"m\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792842\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"l\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792927\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"xl\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792897\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Training Straight Leg Regular Leggings\",\"description\":\"YOUR GYM ESSENTIALS With comfy, simple, easy to wear styles, this collection is as versatile as your workouts. \\nStylish, straight leg design\\nCurved back waistband for subtle contouring\\nAffordable, easy to wear style for in and out of the gym\\nLightweight materials to keep you comfortable when training\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nStraight leg fit\\nModel is 5&apos;9&quot; and wears size XS\\nMATERIALS &amp;amp; CARE78% Polyester, 22% ElastaneSKU: B4B7Y-BB2J\",\"size\":\"xxl\",\"sku\":\"B4B7Y-BB2J\",\"mpn\":\"B4B7Y-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/images-TrainingStraightLegLeggingGSBlackB4B7Y_BB2J_0011_V1.jpg?v=1773167065\",\"url\":\"https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25\",\"gtin\":\"5063699792835\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":42,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/OutOfStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Training Straight Leg Regular Leggings - Black | Gymshark\",\"meta:description\":\"Shop the Training Straight Leg Regular Leggings in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:02:23.873",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:23.944",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_av89e34j/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_av89e34j",
+  "event_id": "2dac517c-1b32-4893-9866-f13058654ff1",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:23.946",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_av89e34j",
+  "event_id": "f937cc424b661c896fd8e9ac795661c201783408c4f47b36608f816bfcabecb9",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.products": "[{\"id\":\"6806366224586\",\"name\":\"training straight leg regular leggings\",\"category\":\"womens>apparel>leggings>full_length\"}]",
+   "m.conversionId": "f937cc424b661c896fd8e9ac795661c201783408c4f47b36608f816bfcabecb9"
+  },
+  "flags": [],
+  "time": "15:02:23.948",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:23.962",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/823557903/?random=1798038140133&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:02:23.963",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/933026149/?random=1798038140145&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:24.384",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:24.591",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:24.592",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1798038140108&eventSource=amzn.js&uuid=45786993-1593-456c-be9f-2f3ee9c3988b&asi=amzn1.1.1798038080000.49897",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:24.593",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806366224586,6806005416138,6806288531658,6805281210570,6806618964170,6806366224586,6805281833162,6806577316042,6806711501002,6806601334986"
+  },
+  "flags": [],
+  "time": "15:02:28.535",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1798038148528&cv=11&fst=1798038148528&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb776",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806366224586,6806005416138,6806288531658,6805281210570,6806618964170,6806366224586,6805281833162,6806577316042,6806711501002,6806601334986"
+  },
+  "flags": [],
+  "time": "15:02:28.536",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1798038148528&cv=11&fst=1798038148528&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item_list",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:02:28.537",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&ae=g&auid=2016298195.1798038075&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&tid=AW-11110630210&en=vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806366224586,6806005416138,6806288531658,6805281210570,6806618964170,6806366224586,6805281833162,6806577316042,6806711501002,6806601334986"
+  },
+  "flags": [],
+  "time": "15:02:28.973",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1798038148528&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

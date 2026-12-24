@@ -1,0 +1,366 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:08.669",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&ae=g&auid=1170406665.1797944349&dt=Erin%20Contrast%20Ruched%20Maxi%20Dress%20%7C%20Fashion%20Nova&en=page_view&dl=https%3A%2F%2Fwww.fashionnova.c",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:09.991",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:10.673",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=1170406665.1797944349&dt=Erin%20Contrast%20Ruched%20Maxi%20Dress%20%7C%20Fashion%20Nova&tid=AW-964745028&en=page_view&dl=https%3A%2F%2Fwww.f",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:13.805",
+  "status": 200,
+  "url": "https://tr.snapchat.com/cm/p?rand=1797539104838&pnid=140&pcid=3f65341e-b1ce-43eb-b679-2b5c795609fe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:14.986",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": "optimizely-decision-fs",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:17.036",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1797944338859&gcs=G111&gcd=13v3t3_3v5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "view_item",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:17.039",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1797944338859&gcs=G111&gcd=13v3t3_3v5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:17.046",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1797944338859&gcs=G111&gcd=13v3t3_3v5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": null,
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "12:59:17.410",
+  "status": 204,
+  "url": "https://stats.g.doubleclick.net/g/collect?v=2&dma=0&npa=0&gcs=G111&gcd=13v3t3_3v5l1&tid=G-CHPZC04957&cid=3zxLM1N1h4n4AzE22o%2FmHYDyZftpMxvy3MIEN6pALkk%3D.1797944357&gtm=45g91e6cg1v870064405z876036396z",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:17.733",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/964745028/?random=1253526071&fst=1797944359696&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd7603639",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:17.734",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17897115191/?random=720276513&fst=1797944359697&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd760363",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:17.734",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/964745028/?random=1253526071&fst=1797944359696&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z992279",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:17.734",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17897115191/?random=720276513&fst=1797944359697&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:18.073",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/964745028/?random=1570698245&fst=1797944359706&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd7603639",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:18.073",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17897115191/?random=1987493149&fst=1797944359706&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd76036",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:18.074",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/964745028/?random=1570698245&fst=1797944359706&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z992279",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:18.074",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17897115191/?random=1987493149&fst=1797944359706&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z9922",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:28.104",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17897115191/?random=720276513&fst=1797940800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396z",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "12:59:28.106",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/964745028/?random=1253526071&fst=1797940800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:29.960",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/964745028/?random=1570698245&fst=1797940800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "12:59:29.961",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17897115191/?random=1987493149&fst=1797940800000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

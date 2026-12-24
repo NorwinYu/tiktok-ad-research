@@ -1,0 +1,30 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "4e7ae218-f74a-442f-9f16-7bc4b0fc3d46",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[utm_medium]": "paid_social",
+   "cd[utm_campaign]": "se_research_test",
+   "cd[utm_source]": "tiktok",
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806724280522\"]",
+   "cd[contents]": "[{\"id\":\"6806724280522\",\"quantity\":1,\"name\":\"Cosy Luxe Hoodie\",\"brand\":\"Gymshark\",\"category\":\"Mens>Apparel>Pullovers>hoodie\",\"item_price\":60}]",
+   "cd[value]": "60"
+  },
+  "flags": [],
+  "time": "15:17:42.425",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

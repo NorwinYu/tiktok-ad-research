@@ -1,0 +1,445 @@
+{
+  "sephora": {
+    "site_url": "https://www.sephora.com/",
+    "pixel": "C4E2IGE9UAPKMTRVH0H0",
+    "manager": "Adobe Launch",
+    "steps": {
+      "s1b-landing-consent": {
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "pageview4s707bo596t179793989771352940",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {}
+      },
+      "s1-landing-consent": {
+        "tiktok": [],
+        "others": {}
+      },
+      "s0-landing-noconsent": {
+        "tiktok": [],
+        "others": {}
+      }
+    },
+    "blocked": {
+      "s2-category": "https://www.sephora.com/shop/skincare HTTP 403 Access Denied (Akamai, datacenter IP)"
+    },
+    "hypotheses": {
+      "SEP-1": {
+        "result": "refuted",
+        "evidence": "toolkit/out/sephora/s1b-landing-consent.har: Pageview",
+        "note": "context.user only anonymous_id; no external_id"
+      },
+      "SEP-2": {
+        "result": "partial confirmed",
+        "evidence": "s1b Pageview properties value=\"0.00\" content_type=\"product\"",
+        "note": "PDP not tested"
+      },
+      "SEP-3": {
+        "result": "not tested",
+        "note": "category blocked"
+      },
+      "SEP-4": {
+        "result": "not tested"
+      },
+      "SEP-5": {
+        "result": "not tested"
+      },
+      "SEP-6": {
+        "result": "not tested"
+      },
+      "SEP-7": {
+        "result": "partial",
+        "note": "ttclid & _ttp cookies present; httpOnly/expiry not checked"
+      },
+      "SEP-8": {
+        "result": "refuted",
+        "note": "only Pageview has event_id; SDK auto events (LandingPageView/Metadata/EngagedSession) have empty event_id"
+      },
+      "SEP-9": {
+        "result": "not tested"
+      }
+    }
+  },
+  "crocs": {
+    "site_url": "https://www.crocs.com/",
+    "pixel": "C0UJFC6F998V43B9CQH0",
+    "manager": "Tealium iQ (ttq._partner=Tealium)",
+    "steps": {
+      "s0-landing-noconsent": {
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "d33fb4655ba8688fa97af2f1f79cdf3b",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {}
+      },
+      "s2-category": {
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "c9a74cf610b14a411298e4fcf9c151f1",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          }
+        ],
+        "others": {}
+      },
+      "s3-search": {
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Search",
+            "event_id": "1f67834d6c77c52e8ae17f214d4054c2",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "9507e2257f0a5836492d96eb7bdd3a51",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          }
+        ],
+        "others": {}
+      },
+      "s4-pdp": {
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "ViewContent",
+            "event_id": "8b0aff5b99d567560556a65f4b780b04",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "24c6a0de2080bb3561c2db028fb2d284",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": "",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": false,
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers",
+              "ttclid not attached"
+            ]
+          }
+        ],
+        "others": {}
+      }
+    },
+    "blocked": {
+      "s5-add-to-cart": "clicked Add to Cart with size Women 8 selected; site error \"We couldn't add this item to your cart. Please try again in a moment.\"; cart 0 Items; no AddToCart event",
+      "s6-cart": "cart empty; page view only",
+      "s7-checkout": "not reached"
+    },
+    "observed_playwright": {
+      "events_seen": [
+        "LandingPageView",
+        "ViewContent",
+        "Pageview",
+        "EngagedSession",
+        "Download",
+        "Metadata"
+      ],
+      "detail": "ViewContent event_id md5, props content_id=10001001 content_type=product content_name=Classic Clog value=49.99 currency=USD; Search props query=black 25 contents value=null currency=USD; Download observed after add-click/cart (qualityTraffic); ttclid callback only on landing query (s0), absent in s2-s4 although cookie present"
+    },
+    "hypotheses": {
+      "CRO-1": {
+        "result": "confirmed",
+        "evidence": "out/crocs/s0 events",
+        "note": "context.user only anonymous_id"
+      },
+      "CRO-2": {
+        "result": "partial",
+        "note": "advertiser events have 32-hex md5 event_id; auto events empty"
+      },
+      "CRO-3": {
+        "result": "confirmed",
+        "evidence": "out/crocs/s3-search.har Search"
+      },
+      "CRO-4": {
+        "result": "partial",
+        "evidence": "s4 ViewContent content_id=10001001 (=item 10001 + color 001)",
+        "note": "AddToCart not tested (blocked)"
+      },
+      "CRO-5": {
+        "result": "confirmed",
+        "note": "Download observed after add-click on PDP / later cart"
+      },
+      "CRO-6": {
+        "result": "not tested"
+      },
+      "CRO-7": {
+        "result": "not tested"
+      },
+      "CRO-8": {
+        "result": "not tested"
+      },
+      "CRO-9": {
+        "result": "partial",
+        "note": "tealm-c.crocs.com utag*.js observed; no Collect POST with tiktok_event_id* observed"
+      }
+    }
+  },
+  "fashionnova": {
+    "site_url": "https://www.fashionnova.com/",
+    "pixel": "CNAIAVBC77U398K7PQ10",
+    "manager": "Blotout EdgeTag first-party server tag ldpsh.fashionnova.com + browser TikTok pixel",
+    "steps": {
+      "s0-landing": {
+        "server_tag": [
+          "PageView"
+        ],
+        "pixel": []
+      },
+      "s4-pdp": {
+        "server_tag": [
+          "ViewContent",
+          "PageView"
+        ],
+        "pixel": [
+          "LandingPageView",
+          "ViewContent",
+          "Pageview"
+        ]
+      },
+      "s6-cart": {
+        "server_tag": [
+          "PageView"
+        ],
+        "pixel": [
+          "Pageview"
+        ]
+      },
+      "s5-add-to-bag": "attempted; size not selected; bag stayed empty; no AddToCart / no server add event",
+      "s7-checkout": "not reached (bag empty)"
+    },
+    "dedupe": "same event_id shared between server tag eventId and browser pixel event_id (ViewContent Vmlld0NvbnRlbnQ=-...-3664.7000; Pageview UGFnZVZpZXc=-...)",
+    "ttclid": "pixel ViewContent context.ad.callback = E.C.P.TESTCLICKID123.<ts> (ttclid present on PDP); server tag body includes utm params + ttclid in pageUrl",
+    "hypotheses": {
+      "FAN-1": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/fashionnova/pw-events.json + s4-pdp",
+        "note": "top-level event_id equals base64(event)+uuid pattern"
+      },
+      "FAN-2": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/fashionnova/s0-landing-noconsent.har / ldpsh POST body",
+        "note": "eventName PageView, eventId, providerData contains tiktok"
+      },
+      "FAN-3": {
+        "result": "not checked",
+        "note": "user fields not captured (payload truncated)"
+      },
+      "FAN-4": {
+        "result": "not tested",
+        "note": "Add to Bag did not fire (size not selected; bag empty)"
+      },
+      "FAN-5": {
+        "result": "not tested"
+      }
+    }
+  }
+}

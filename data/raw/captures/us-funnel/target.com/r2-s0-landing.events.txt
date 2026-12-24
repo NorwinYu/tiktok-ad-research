@@ -1,0 +1,16 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/target.com/r2-s0-landing.har  entries=323  landing=https://www.target.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID1  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:34:54.313 google_ads page_view                    AW-1069118966          200 None                        | 
+16:34:54.315 google_ads conversion                   1069118966             200 GG_1441408846.1797957294    | {"label": "ER9JCOaw-d0CEPbr5f0D", "data": "event=conversion", "ecsid": "2061206466.1797957294"}
+16:34:55.398 google_ads conversion                   1069118966               0 None                        | {"label": "ER9JCOaw-d0CEPbr5f0D", "data": "event=conversion", "ecsid": "2061206466.1797957294"}
+16:34:57.336 google_ads page_view                    DC-2906542             200 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 8}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/target.com/r2-s0-landing.events.json

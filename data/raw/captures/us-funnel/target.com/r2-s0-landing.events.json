@@ -1,0 +1,154 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:34:54.313",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&auid=533887148.1797957294&dt=Target%20%3A%20Expect%20More.%20Pay%20Less.&tid=AW-1069118966&en=page_view&dl=https%3A%2F%2Fwww.target.com%2F%3Futm_",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_1441408846.1797957294",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:54.315",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/1069118966/?random=1797957294309&cv=11&fst=1797957294309&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895464010xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_1441408846.1797957294",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:54.316",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/1069118966/?random=1797957294309&cv=11&fst=1797957294309&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895464010xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_1441408846.1797957294",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:55.376",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069118966/?random=634822140&cv=11&fst=1797957294309&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:55.398",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069118966/?random=593724550&cv=11&fst=1797957294309&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:56.475",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/1069118966/?random=593724550&cv=11&fst=1797957294309&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895464010xecxf4&gcd=13l3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "1069118966",
+  "event_id": "GG_1441408846.1797957294",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "ER9JCOaw-d0CEPbr5f0D",
+   "data": "event=conversion",
+   "ecsid": "2061206466.1797957294"
+  },
+  "flags": [],
+  "time": "16:34:56.737",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/1069118966/?random=634822140&cv=11&fst=1797957294309&fmt=3&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45892e6ch0h2v895464010za204zd895464010xecxf4&gcd=13l3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-2906542",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:34:57.336",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=533887148.1797957294&dt=Target%20%3A%20Expect%20More.%20Pay%20Less.&tid=DC-2906542&en=page_view&dl=https%3A%2F%2Fwww.target.com%2F%3Futm_sou",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Direct",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797954526786",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797954584480-7427565255154",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:49:44.480Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797954526786",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF71QJ4JCJ31J98680F3F79_.tt.1.1797954526788"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "23849e17-fe1f-11f1-873a-020017095ec3::dYJj49hF_Y3LyH1QkQBj",
+    "pageview_id": "23849e17-fe1f-11f1-873a-020017095ec3-gk-zZ.0.0::23846d12-fe1f-11f1-873a-020017095ec3",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797954564156::2T-IHWYzW8Xzp_Y8a9EW",
+      "page_csid": "1797954564158::vAlTh8deNUK5oFDIvl99",
+      "csct": 1,
+      "pixel_code": "C4E2IGE9UAPKMTRVH0H0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 2200
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Direct",
+   "auto_collected_properties": {
+    "page_trigger": "tts-lr-page-first-click",
+    "trigger_element": {
+     "tag": "A",
+     "attributes": {
+      "class": "css-7aritm e15t7owz0",
+      "destination": "/shop/skincare",
+      "id": "top_nav_drop_3_trigger"
+     },
+     "inner_text": "Skincare",
+     "xpath": "/HTML/body[1]/div[1]/header[1]/div[3]/div[2]/div[1]/div[2]/nav[1]/div[4]/a[1]",
+     "num_child_buttons": 0,
+     "timestamp": "2026-12-22T15:49:44.473Z",
+     "position": {
+      "x": 337.96875,
+      "y": 146
+     },
+     "filter_version": "v1"
+    }
+   }
+  },
+  "time": "15:49:44.480",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Click",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797954526786",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797954584481-8490890625231",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:49:44.481Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797954526786",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF71QJ4JCJ31J98680F3F79_.tt.1.1797954526788"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "23849e17-fe1f-11f1-873a-020017095ec3::dYJj49hF_Y3LyH1QkQBj",
+    "pageview_id": "23849e17-fe1f-11f1-873a-020017095ec3-gk-zZ.0.0::23846d12-fe1f-11f1-873a-020017095ec3",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797954564156::2T-IHWYzW8Xzp_Y8a9EW",
+      "page_csid": "1797954564158::vAlTh8deNUK5oFDIvl99",
+      "csct": 1,
+      "pixel_code": "C4E2IGE9UAPKMTRVH0H0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Click",
+   "auto_collected_properties": {
+    "page_trigger": "Click",
+    "trigger_element": {
+     "tag": "A",
+     "attributes": {
+      "class": "css-7aritm e15t7owz0",
+      "destination": "/shop/skincare",
+      "id": "top_nav_drop_3_trigger"
+     },
+     "inner_text": "Skincare",
+     "xpath": "/HTML/body[1]/div[1]/header[1]/div[3]/div[2]/div[1]/div[2]/nav[1]/div[4]/a[1]",
+     "num_child_buttons": 0,
+     "timestamp": "2026-12-22T15:49:44.473Z",
+     "position": {
+      "x": 337.96875,
+      "y": 146
+     },
+     "filter_version": "v1"
+    }
+   }
+  },
+  "time": "15:49:44.481",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "354147298086799",
+  "event_id": "ob3_plugin-set_1cc2a1eb7cb532496ae47ff89593e82cd4bc0f26c34317b99acdeed9a0c5b7e7",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"css-7aritm e15t7owz0\",\"destination\":\"https://www.sephora.com/shop/skincare\",\"id\":\"top_nav_drop_3_trigger\",\"imageUrl\":\"\",\"innerText\":\"Skincare\",\"numChildButtons\":0,\"tag\":\"a\",\"type\":null,\"name\":\"\"}",
+   "cd[buttonText]": "Skincare",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephora\"}"
+  },
+  "flags": [],
+  "time": "15:49:44.513",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797954526786",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797954586796-6855896089927",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:49:46.796Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797954526786",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF71QJ4JCJ31J98680F3F79_.tt.1.1797954526788"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "23849e17-fe1f-11f1-873a-020017095ec3::dYJj49hF_Y3LyH1QkQBj",
+    "pageview_id": "23849e17-fe1f-11f1-873a-020017095ec3-gk-zZ.0.0::23846d12-fe1f-11f1-873a-020017095ec3",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0
+   },
+   "_inspection": {
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 1,
+     "st": 0
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 1,
+     "st": 0
+    }
+   }
+  },
+  "time": "15:49:46.798",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

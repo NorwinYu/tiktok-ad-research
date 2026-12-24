@@ -1,0 +1,53 @@
+{
+  "domain": "gymshark.com",
+  "url": "https://www.gymshark.com/",
+  "collected": "2026-12-22T12:09:05.415Z",
+  "status": "ok",
+  "title": "Gymshark Official Store - Gym Clothes & Workout Clothes",
+  "noconsent": {
+    "tiktok": false,
+    "meta": true,
+    "google_ads": true,
+    "google_cm": false,
+    "pinterest": false,
+    "snapchat": false,
+    "reddit": false,
+    "microsoft": false,
+    "x": false,
+    "linkedin": false,
+    "criteo": false,
+    "ttd": false,
+    "amazon_ads": false,
+    "gtm": true,
+    "adobe_launch": false,
+    "tealium": false
+  },
+  "consent": {
+    "tiktok": true,
+    "meta": true,
+    "google_ads": true,
+    "google_cm": false,
+    "pinterest": true,
+    "snapchat": false,
+    "reddit": true,
+    "microsoft": true,
+    "x": false,
+    "linkedin": false,
+    "criteo": false,
+    "ttd": true,
+    "amazon_ads": true,
+    "gtm": true,
+    "adobe_launch": false,
+    "tealium": false
+  },
+  "note": "",
+  "http": 200,
+  "tiktok_urls": [],
+  "title2": "Gymshark Official Store - Gym Clothes & Workout Clothes",
+  "tiktok_urls_all": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C8PM4U59481U83L7JFP0&lib=ttq",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5MQ.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js",
+    "https://analytics.tiktok.com/api/v2/pixel"
+  ]
+}

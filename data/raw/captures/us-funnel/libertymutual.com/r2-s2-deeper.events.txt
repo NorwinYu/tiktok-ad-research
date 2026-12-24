@@ -1,0 +1,22 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/libertymutual.com/r2-s2-deeper.har  entries=134  landing=https://www.libertymutual.com/vehicle/auto-insurance  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:52:50.575 google_ads gtag.config                  1034635325             200 None                        | {"data": "event=gtag.config;enable_event_matching_conversions=false"}
+16:52:50.578 google_ads page_view                    1034635325             200 GG_172901571.1797958371    ["em"] | {"label": "Ama2COOqneMDEL2Qre0D", "data": "event=gtag.config;enable_event_matching_conversions=false", "em": "…
+16:52:50.580 google_ads page_view                    AW-1034635325          200 None                        | 
+16:52:50.685 snap       None                         None                   200 None                       ["u_scsid"] | 
+16:52:50.954 meta       PageView                     1441372226170327       200 482e5c3be6772aeed194d08770…  | 
+16:52:51.846 google_ads page_view                    1034635325               0 None                       ["em"] | {"label": "Ama2COOqneMDEL2Qre0D", "data": "event=gtag.config;enable_event_matching_conversions=false", "em": "…
+16:52:52.892 meta       PageView                     1393258665121793       200 7aedeae2c6b44c2ad238875701…  | 
+16:52:53.029 ga4        page_view                    G-RKQSGSRYLS           204 None                        | 
+16:52:53.029 ga4        None                         G-RKQSGSRYLS           204 None                        | 
+16:52:58.035 ga4        first-paint                  G-RKQSGSRYLS           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'amazon_ads': 2, 'ttd': 4, 'google_ads': 7, 'snap': 2, 'meta': 2, 'ga4': 3}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/libertymutual.com/r2-s2-deeper.events.json

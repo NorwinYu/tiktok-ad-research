@@ -1,0 +1,1708 @@
+{
+ "method": {
+  "questions": [
+   [
+    "这些广告主网站上装了哪些广告供应商的标签？TikTok 像素的覆盖和 Meta、Google 相比如何？",
+    "Which ad vendors' tags run on these advertiser sites, and how does TikTok pixel coverage compare with Meta and Google?"
+   ],
+   [
+    "装了 TikTok 像素的站点，发给 TikTok 的信号质量如何（事件覆盖、参数、用户标识、去重、点击 id、同意与退出信号）？和同一页面上 Meta、Google 收到的相比差在哪里？",
+    "Where the TikTok pixel is present, how good is the signal TikTok receives (event coverage, parameters, identifiers, dedup, click id, consent and opt-out signals), and where does it fall short of what Meta and Google receive on the same page?"
+   ],
+   [
+    "基于这些观察，TikTok 在产品、合作伙伴模板和客户支持上应该优先改什么，量级多大？",
+    "Given these observations, what should TikTok change first in product, partner templates and account support, and how large is the effect?"
+   ]
+  ],
+  "approach": [
+   [
+    "只观察，不干预。用真实浏览器打开公开页面，记录浏览器发出的请求。不登录，不注册，不提交表单，不下单，不填写真实个人信息。",
+    "Observe only. Public pages are opened in a real browser and the requests it sends are recorded. No login, no sign-up, no form submitted, no order placed, no real personal data entered."
+   ],
+   [
+    "三层证据互相印证。网络层：浏览器实际发给各广告厂商的请求和载荷。调用层：站点代码传给各厂商 SDK 的调用队列。配置层：标签管理器容器里的规则。每条结论都标注证据等级。",
+    "Three layers of evidence that corroborate each other. Network: the requests and payloads the browser actually sends to each ad vendor. Call: the queue of calls the site's code passes to each vendor SDK. Configuration: the rules in the tag-manager containers. Every conclusion is labelled with its evidence level."
+   ],
+   [
+    "用对照下判断。同页对照：同一次页面加载里比较 TikTok 和 Meta、Google 等收到的内容。条件对照：同一页面在开启和不开启某个条件时比较。这样排除了站点、页面和网络的差异。",
+    "Judge by comparison. Same-page comparison: what TikTok receives against what Meta, Google and others receive in the same page load. Condition comparison: the same page with and without a condition. This removes differences between sites, pages and networks."
+   ],
+   [
+    "用公开数据扩大范围。自己的扫描以首页为主，样本小，所以用 urlscan.io 的公开扫描看首页以外的页面，用 HTTP Archive、W3Techs 等大样本数据核对覆盖率。",
+    "Widen the scope with public data. Our own scans are homepage-led and small, so public urlscan.io scans are used to look beyond homepages and large-sample data from HTTP Archive, W3Techs and others to check coverage."
+   ],
+   [
+    "事实和推断分开。服务端回传等级、投放目标分组、影响区间和机会规模是推断或情景算术，正文里单独标明，不混入观察结果。",
+    "Keep facts and inferences apart. Server-path levels, the objective grouping, impact ranges and the opportunity sizing are inferences or scenario arithmetic; they are labelled as such and kept separate from observations."
+   ],
+   [
+    "可复核。原始抓包全部保留；26 组关键数字由一个脚本从原始数据重算。",
+    "Checkable. Every raw capture is kept; 26 sets of key numbers are recomputed from the raw data by one script."
+   ]
+  ],
+  "worksteps": {
+   "cols": [
+    [
+     "步骤",
+     "Step"
+    ],
+    [
+     "做法",
+     "How"
+    ],
+    [
+     "产出",
+     "Output"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "1 选站",
+      "1 Site selection"
+     ],
+     [
+      "AdCurrent 估算的美国前 25 大 TikTok 广告主，去掉 Google、Microsoft 和 TikTok 自身，得 22 个；加上 10 个在 TikTok 上投放活跃的零售和 DTC 站点。共 32 个。",
+      "AdCurrent's modeled top 25 US TikTok advertisers minus Google, Microsoft and TikTok itself (22 sites), plus 10 retail and DTC sites active on TikTok. 32 sites in all."
+     ],
+     "report/sites.py"
+    ],
+    [
+     [
+      "2 首页扫描",
+      "2 Homepage scans"
+     ],
+     [
+      "本地有头浏览器（上海 IP）打开每个站点的美国首页，记录全部第三方请求和页面上的像素状态。美国数据中心 IP 再扫一遍，分同意前、点击同意后和一个深层页，每步等待 60 秒。",
+      "A local headed browser (Shanghai IP) opens each site's US homepage and records every third-party request and the pixel state on the page. A second pass through a US data-centre IP covers before consent, after the consent click and one deeper page, waiting 60 s per step."
+     ],
+     "data/raw/homepage-scans/, data/raw/captures/us-funnel/"
+    ],
+    [
+     [
+      "3 公开扫描补充",
+      "3 Public-scan supplement"
+     ],
+     [
+      "被拦截的站点用 urlscan.io 的公开扫描补充。三个来源由 report/merge.py 合并成站点乘厂商的矩阵。",
+      "Blocked sites are supplemented with public urlscan.io scans. report/merge.py merges the three sources into the site-by-vendor matrix."
+     ],
+     "data/derived/urlscan_matrix.json"
+    ],
+    [
+     [
+      "4 容器解读",
+      "4 Container reading"
+     ],
+     [
+      "下载 Sephora、Crocs、Gymshark、Fashion Nova、Samsung 的标签管理容器，逐条读 TikTok 和其他厂商的规则：触发条件、事件映射、同意条件。",
+      "Tag-manager containers for Sephora, Crocs, Gymshark, Fashion Nova and Samsung were downloaded and the TikTok and other vendor rules read one by one: triggers, event mappings, consent conditions."
+     ],
+     "data/raw/tag-containers/"
+    ],
+    [
+     [
+      "5 漏斗抓包",
+      "5 Funnel captures"
+     ],
+     [
+      "带 utm 参数和测试 ttclid 落地，在同一会话内走首页、搜索、品类、商品页、加购、购物车、结账起点，每步等待 60 秒，同意前后分别记录。",
+      "Land with utm parameters and a test ttclid, then walk home, search, category, product page, add to cart, cart and checkout start in one session, waiting 60 s per step and recording before and after consent."
+     ],
+     "data/raw/captures/us-funnel/"
+    ],
+    [
+     [
+      "6 本地调用层抓包",
+      "6 Local call-level captures"
+     ],
+     [
+      "上海 IP 下 TikTok 和 Meta 的 SDK 无法加载，站点传给 SDK 的调用留在队列里，可以完整读出。Sephora、Crocs、Gymshark，共 16 步。",
+      "From a Shanghai IP the TikTok and Meta SDKs cannot load, so the calls the site passes to them stay in the queue and can be read in full. Sephora, Crocs and Gymshark, 16 steps."
+     ],
+     "data/raw/captures/local-calls/"
+    ],
+    [
+     [
+      "7 载荷解码与同页对照",
+      "7 Payload decoding and same-page comparison"
+     ],
+     [
+      "解码 8 个有像素站点发往 TikTok 的全部请求，整理 SDK 自动发送的事件、诊断标签和监控数据。在同一批抓包中逐条核对 Meta、Google、Microsoft、Pinterest 收到的去重 id、隐私信号和用户标识。",
+      "Every request sent to TikTok on the eight sites with the pixel is decoded to list the events, diagnostic labels and monitoring data the SDK sends by itself. In the same captures, the dedup ids, privacy signals and identifiers received by Meta, Google, Microsoft and Pinterest are checked request by request."
+     ],
+     "scripts/analyze/parse_har.py"
+    ],
+    [
+     [
+      "8 条件测试",
+      "8 Condition tests"
+     ],
+     [
+      "8 个有像素的站点。A：iPhone 浏览器标识带测试点击 id 落地并跳转一步。B：6 个站点分别开启 GPC、点击拒绝，与不做任何操作的对照比较。C：4 个样本少的站点各做 3 次全新会话。每一步都核对浏览器设置是否生效。",
+      "Eight sites with the pixel. A: land with an iPhone user agent and a test click id, then take one step. B: on six sites switch on GPC and, separately, click reject, against a control with no action. C: three fresh sessions on each of four thinly sampled sites. The browser settings are checked on every step."
+     ],
+     "data/raw/captures/us-conditions/"
+    ],
+    [
+     [
+      "9 服务端旁证",
+      "9 Server-side evidence"
+     ],
+     [
+      "检索全部抓包，找客户数据平台、服务端标签和第一方采集端点中与 TikTok 有关的字段，据此给每个站点的 Events API 接入可能性分级。",
+      "All captures are searched for TikTok-related fields in customer data platforms, server-side tagging and first-party collection endpoints, and each site is given a level for how likely the Events API is connected."
+     ],
+     [
+      "服务端回传评估一章",
+      "Server-path chapter"
+     ]
+    ],
+    [
+     [
+      "10 首页以外与大样本",
+      "10 Beyond homepages, large samples"
+     ],
+     [
+      "用 urlscan.io 过去 365 天的公开扫描检查每个品牌主域名下的所有页面；用 HTTP Archive、W3Techs 等大样本数据核对覆盖率。",
+      "Public urlscan.io scans from the last 365 days cover every page under each brand's domain; large-sample data from HTTP Archive, W3Techs and others is used to check coverage."
+     ],
+     "data/derived/urlscan_landing.json"
+    ],
+    [
+     [
+      "11 投放目标分组",
+      "11 Objective grouping"
+     ],
+     [
+      "用 TikTok 官方案例、站点上的其他广告标签和业务模式，把 22 个头部广告主按可能的主要投放目标分组，只对可能投网页转化的一组计算像素缺口。",
+      "Official TikTok case studies, other ad tags on the site and the business model are used to group the 22 top spenders by likely main objective; the pixel gap is computed only for the group likely to optimise to web conversions."
+     ],
+     "report/content/vendors.json"
+    ],
+    [
+     [
+      "12 模板审计与产品对标",
+      "12 Template audit and benchmarks"
+     ],
+     [
+      "读 GTM、Tealium、Segment、mParticle、Shopify 中 TikTok 和 Meta 模板的公开源码和文档，比较去重 id、隐私设置和自动采集开关；对照 Meta 和 Google 的公开产品文档。",
+      "The public source and documentation of the TikTok and Meta templates in GTM, Tealium, Segment, mParticle and Shopify are read to compare dedup id, privacy settings and the automatic-collection switch; Meta's and Google's public product documentation is used for benchmarks."
+     ],
+     "docs/notes/"
+    ],
+    [
+     [
+      "13 影响估算与机会规模",
+      "13 Impact estimates and sizing"
+     ],
+     [
+      "以公开基准和一个换算区间推出每条建议的量级，给每个区间背后的公开证据分级。是情景算术，不是测量结果。",
+      "Public benchmarks and a conversion band give the order of magnitude for each recommendation, and the public evidence behind each range is graded. This is scenario arithmetic, not measurement."
+     ],
+     "report/content/recommendations.json, sizing.json"
+    ],
+    [
+     [
+      "14 数字复核",
+      "14 Recheck of numbers"
+     ],
+     [
+      "一个脚本从原始抓包和采集结果重算报告里的 26 组关键数字，与报告逐项比对。",
+      "One script recomputes 26 sets of key numbers from the raw captures and collections and compares them with the report."
+     ],
+     "scripts/analyze/verify_claims.py → data/derived/evidence_index.json"
+    ]
+   ]
+  },
+  "batches": {
+   "cols": [
+    [
+     "批次",
+     "Batch"
+    ],
+    [
+     "时间与出口",
+     "When and from where"
+    ],
+    [
+     "浏览器与设置",
+     "Browser and settings"
+    ],
+    [
+     "范围",
+     "Scope"
+    ],
+    [
+     "数据位置",
+     "Data location"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "本地首页扫描",
+      "Local homepage scans"
+     ],
+     [
+      "2026-12-22，上海 IP",
+      "2026-12-22, Shanghai IP"
+     ],
+     [
+      "桌面 Chrome，有头模式",
+      "Desktop Chrome, headed"
+     ],
+     [
+      "32 个站点，36 次页面加载",
+      "32 sites, 36 page loads"
+     ],
+     "data/raw/homepage-scans/"
+    ],
+    [
+     [
+      "本地调用层抓包",
+      "Local call-level captures"
+     ],
+     [
+      "2026-12-22，上海 IP",
+      "2026-12-22, Shanghai IP"
+     ],
+     [
+      "桌面 Chrome，有头模式；读取各厂商 SDK 的调用队列",
+      "Desktop Chrome, headed; reads each vendor SDK's call queue"
+     ],
+     [
+      "Sephora、Crocs、Gymshark，16 步",
+      "Sephora, Crocs, Gymshark; 16 steps"
+     ],
+     "data/raw/captures/local-calls/"
+    ],
+    [
+     [
+      "美国 IP 漏斗抓包",
+      "US-IP funnel captures"
+     ],
+     [
+      "2026-12-22 11:39 至 16:55（UTC），洛杉矶数据中心 IP 144.168.61.6（AS25820）",
+      "2026-12-22, 11:39 to 16:55 UTC; Los Angeles data-centre IP 144.168.61.6 (AS25820)"
+     ],
+     [
+      "桌面 Chrome，有头模式；每步等待 60 秒；同意前后分别记录",
+      "Desktop Chrome, headed; 60 s wait per step; recorded before and after consent"
+     ],
+     [
+      "17 个站点，76 次抓包：9 个有像素站点的漏斗和深层页 56 次，9 个头部广告主的首页和深层页 20 次",
+      "17 sites, 76 captures: 56 funnel and deeper-page captures on nine sites with the pixel, 20 homepage and deeper-page captures on nine top spenders"
+     ],
+     "data/raw/captures/us-funnel/"
+    ],
+    [
+     [
+      "美国 IP 条件测试",
+      "US-IP condition tests"
+     ],
+     [
+      "2026-12-23 14:43 至 16:13（UTC），同一个 IP",
+      "2026-12-23, 14:43 to 16:13 UTC; same IP"
+     ],
+     [
+      "A：iPhone 浏览器标识、390 宽视口、测试点击 id。B：GPC 请求头加页面内 GPC 信号，或点击拒绝。C：桌面，全新会话 3 次",
+      "A: iPhone user agent, 390-pixel viewport, test click id. B: GPC request header plus in-page GPC signal, or a reject click. C: desktop, three fresh sessions"
+     ],
+     [
+      "8 个站点，76 次抓包",
+      "8 sites, 76 captures"
+     ],
+     "data/raw/captures/us-conditions/"
+    ],
+    [
+     [
+      "标签管理容器",
+      "Tag-manager containers"
+     ],
+     [
+      "2026-12-22",
+      "2026-12-22"
+     ],
+     [
+      "从站点公开加载的地址直接下载",
+      "Downloaded from the public URLs the sites load"
+     ],
+     [
+      "Sephora、Crocs、Gymshark、Fashion Nova、Samsung",
+      "Sephora, Crocs, Gymshark, Fashion Nova, Samsung"
+     ],
+     "data/raw/tag-containers/"
+    ],
+    [
+     [
+      "公开扫描",
+      "Public scans"
+     ],
+     [
+      "2026-12-22 和 2026-12-23",
+      "2026-12-22 and 2026-12-23"
+     ],
+     [
+      "urlscan.io Search API，回看 30 天（按厂商主机）和 365 天（按品牌主域名）",
+      "urlscan.io Search API, looking back 30 days (by vendor host) and 365 days (by brand domain)"
+     ],
+     [
+      "8 个被拦截站点；32 个品牌",
+      "8 blocked sites; 32 brands"
+     ],
+     "data/derived/urlscan_matrix.json, urlscan_landing.json"
+    ],
+    [
+     [
+      "流量数据",
+      "Traffic data"
+     ],
+     [
+      "2026-12-22",
+      "2026-12-22"
+     ],
+     [
+      "Semrush 免费概览页（2026 年 11 月数据）；Similarweb 返回 403",
+      "Semrush free overview pages (November 2026 data); Similarweb returned 403"
+     ],
+     [
+      "21 个域名",
+      "21 domains"
+     ],
+     "data/raw/traffic/"
+    ]
+   ]
+  },
+  "tools": {
+   "cols": [
+    [
+     "工具",
+     "Tool"
+    ],
+    [
+     "版本",
+     "Version"
+    ],
+    [
+     "用途",
+     "Used for"
+    ]
+   ],
+   "rows": [
+    [
+     "agent-browser",
+     "0.37.1",
+     [
+      "命令行驱动本机 Chrome：打开页面、点击、截图、录制 HAR、在页面内执行脚本。首页扫描、漏斗抓包和条件测试都用它。",
+      "Drives local Chrome from the command line: open pages, click, screenshot, record HAR, run scripts in the page. Used for the homepage scans, funnel captures and condition tests."
+     ]
+    ],
+    [
+     "Google Chrome",
+     [
+      "159，有头模式",
+      "159, headed"
+     ],
+     [
+      "实际加载页面的浏览器。有头模式比无头模式更少被站点防护拦截。",
+      "The browser that loads the pages. Headed mode is blocked by bot protection less often than headless."
+     ]
+    ],
+    [
+     "Playwright (playwright-core)",
+     "1.64.1",
+     [
+      "美国 IP 的首页扫描，以及 Crocs、Fashion Nova 需要脚本化点击的漏斗步骤。",
+      "The US-IP homepage scan, and funnel steps on Crocs and Fashion Nova that needed scripted clicks."
+     ]
+    ],
+    [
+     "scripts/capture/hook.js",
+     [
+      "自写",
+      "Own"
+     ],
+     [
+      "页面加载前注入，记录发往广告厂商端点的请求体，作为 HAR 之外的第二个通道。",
+      "Injected before page load; records request bodies sent to ad-vendor endpoints as a second channel beside the HAR."
+     ]
+    ],
+    [
+     "scripts/capture/snapshot.js, calldump.js",
+     [
+      "自写",
+      "Own"
+     ],
+     [
+      "读取页面状态：浏览器标识、视口、广告 cookie（_ttp、ttclid、_fbp 等）、GPC 状态，以及各厂商 SDK 的调用队列。",
+      "Read the page state: user agent, viewport, ad cookies (_ttp, ttclid, _fbp and others), GPC state, and each vendor SDK's call queue."
+     ]
+    ],
+    [
+     "scripts/capture/gpc.js",
+     [
+      "自写",
+      "Own"
+     ],
+     [
+      "让页面读到 navigator.globalPrivacyControl 为 true。Sec-GPC 请求头由浏览器启动参数另行设置。",
+      "Makes the page see navigator.globalPrivacyControl as true. The Sec-GPC request header is set separately at browser launch."
+     ]
+    ],
+    [
+     "scripts/analyze/parse_har.py",
+     [
+      "自写，Python 3.13",
+      "Own, Python 3.13"
+     ],
+     [
+      "从 HAR 中识别各厂商的事件请求，解码 TikTok 载荷，输出事件表和数据质量标记。",
+      "Finds each vendor's event requests in a HAR, decodes TikTok payloads, and outputs an event table with data-quality flags."
+     ]
+    ],
+    [
+     "scripts/analyze/gtmlib.py",
+     [
+      "自写",
+      "Own"
+     ],
+     [
+      "解析 GTM 容器文件里的标签、触发器和变量。",
+      "Parses tags, triggers and variables in GTM container files."
+     ]
+    ],
+    [
+     "urlscan.io Search API",
+     [
+      "公开接口",
+      "Public API"
+     ],
+     [
+      "检索公开扫描中对指定主机的请求。",
+      "Searches public scans for requests to given hosts."
+     ]
+    ],
+    [
+     [
+      "Semrush 免费概览页",
+      "Semrush free overview pages"
+     ],
+     [
+      "2026 年 11 月数据",
+      "November 2026 data"
+     ],
+     [
+      "访问量、移动端占比、国家占比。",
+      "Visits, mobile share, country share."
+     ]
+    ],
+    [
+     "scripts/analyze/verify_claims.py",
+     [
+      "自写",
+      "Own"
+     ],
+     [
+      "从原始数据重算 26 组关键数字并与报告比对。",
+      "Recomputes 26 sets of key numbers from the raw data and compares them with the report."
+     ]
+    ],
+    [
+     [
+      "运行环境",
+      "Runtime"
+     ],
+     "Python 3.13.5, Node.js 23.11, macOS",
+     [
+      "采集、解析和生成报告。",
+      "Collection, parsing and report generation."
+     ]
+    ]
+   ]
+  },
+  "rules": {
+   "cols": [
+    [
+     "判断",
+     "Judgement"
+    ],
+    [
+     "规则",
+     "Rule"
+    ],
+    [
+     "依据的数据",
+     "Data used"
+    ]
+   ],
+   "rows": [
+    [
+     [
+      "某厂商的标签“观察到”",
+      "A vendor's tag is \"observed\""
+     ],
+     [
+      "一次完整的页面加载中，浏览器向该厂商的像素或事件端点发出过请求（按主机名匹配）。只展示了该厂商投放的广告素材不算。",
+      "In a complete page load the browser sent a request to that vendor's pixel or event endpoint (matched by host name). Merely displaying an ad creative served by the vendor does not count."
+     ],
+     [
+      "HAR、首页扫描的请求记录",
+      "HARs, request logs of the homepage scans"
+     ]
+    ],
+    [
+     [
+      "“完整扫描”",
+      "\"Complete scan\""
+     ],
+     [
+      "至少有一次页面完整加载（本地或美国 IP）。被 403、验证码或地区限制拦截的记为“扫描被拦”，不计入覆盖率的分母。",
+      "At least one complete page load, locally or from the US IP. Sites stopped by a 403, a captcha or a region block are \"scan blocked\" and excluded from coverage denominators."
+     ],
+     "report/sites.py"
+    ],
+    [
+     [
+      "“仅第三方扫描见到”",
+      "\"Third-party scans only\""
+     ],
+     [
+      "自己没有完整加载，但 urlscan.io 至少 3 次公开扫描见到对该厂商的请求。",
+      "No complete load of our own, but at least three public urlscan.io scans show a request to that vendor."
+     ],
+     "data/derived/urlscan_*.json"
+    ],
+    [
+     [
+      "站点事件与 SDK 自动事件",
+      "Site events versus SDK automatic events"
+     ],
+     [
+      "以 TikTok 载荷里的事件名区分。SDK 自己发送的 LandingPageView、EngagedSession、EnrichAM、EnrichIpv6、Metadata、Click、Direct、Pf 不算站点埋点。",
+      "Told apart by the event name in the TikTok payload. LandingPageView, EngagedSession, EnrichAM, EnrichIpv6, Metadata, Click, Direct and Pf are sent by the SDK itself and do not count as site tagging."
+     ],
+     [
+      "TikTok 请求载荷",
+      "TikTok request payloads"
+     ]
+    ],
+    [
+     [
+      "去重 id",
+      "Dedup id"
+     ],
+     [
+      "TikTok 载荷里的 event_id；Meta 请求里的 eid 参数。站点有浏览器端和服务端两条通道而事件没有 id，记为无法去重。",
+      "event_id in the TikTok payload; the eid parameter in Meta requests. Where a site has both a browser and a server path and events carry no id, they are recorded as not deduplicable."
+     ],
+     [
+      "同一次加载的 TikTok 和 Meta 请求",
+      "TikTok and Meta requests of the same load"
+     ]
+    ],
+    [
+     [
+      "用户标识与无效值",
+      "Identifiers and invalid values"
+     ],
+     [
+      "载荷里的 email、phone_number、external_id。空字符串的 SHA-256 值和占位邮箱记为无效值。",
+      "email, phone_number and external_id in the payload. The SHA-256 of an empty string and placeholder emails are recorded as invalid values."
+     ],
+     [
+      "TikTok 请求载荷、调用层抓包",
+      "TikTok request payloads, call-level captures"
+     ]
+    ],
+    [
+     [
+      "点击 id 保持",
+      "Click id persists"
+     ],
+     [
+      "落地网址带测试 ttclid。事件的回调参数以该测试 id 开头，且 _ttp 和 ttclid 两个 cookie 在下一页仍在，记为保持。",
+      "The landing URL carries a test ttclid. Persistence means the event callback starts with that test id and the _ttp and ttclid cookies are still present on the next page."
+     ],
+     [
+      "TikTok 请求载荷、页面状态快照",
+      "TikTok request payloads, page-state snapshots"
+     ]
+    ],
+    [
+     [
+      "隐私字段",
+      "Privacy fields"
+     ],
+     [
+      "在 TikTok 载荷的所有键名里查找 consent、limited_data、ldu、gpc、opt_out、do_not_sell、privacy。Meta 请求查 dpo、dpoco、dpost 参数（LDU）。",
+      "Every key name in TikTok payloads is searched for consent, limited_data, ldu, gpc, opt_out, do_not_sell and privacy. Meta requests are checked for the dpo, dpoco and dpost parameters (LDU)."
+     ],
+     [
+      "TikTok 和 Meta 请求",
+      "TikTok and Meta requests"
+     ]
+    ],
+    [
+     [
+      "GPC 生效",
+      "GPC honoured"
+     ],
+     [
+      "前提：请求带 Sec-GPC: 1，页面内 navigator.globalPrivacyControl 为 true，逐步核对。判定：该次加载对 TikTok 的请求为 0，而同一页面不开 GPC 的对照有 TikTok 事件。",
+      "Precondition: requests carry Sec-GPC: 1 and navigator.globalPrivacyControl is true in the page, checked on every step. Test: zero requests to TikTok in that load while the control on the same page with GPC off has TikTok events."
+     ],
+     [
+      "条件测试的 HAR 和页面状态快照",
+      "HARs and page-state snapshots of the condition tests"
+     ]
+    ],
+    [
+     [
+      "服务端回传等级",
+      "Server-path level"
+     ],
+     [
+      "按抓包里见到的旁证强弱分级，定义见“服务端回传评估”一章。全部是推断。",
+      "Graded by the strength of the evidence seen in the captures; definitions are in the server-path chapter. All levels are inferences."
+     ],
+     [
+      "全部抓包、容器文件",
+      "All captures, container files"
+     ]
+    ],
+    [
+     [
+      "首个事件时间",
+      "Time to first event"
+     ],
+     [
+      "从抓包开始到该厂商第一个事件请求的秒数。只统计未开启 GPC、两家都发了事件的整页加载。",
+      "Seconds from the start of the capture to the vendor's first event request. Only full page loads without GPC in which both vendors sent events are counted."
+     ],
+     [
+      "条件测试的 HAR",
+      "HARs of the condition tests"
+     ]
+    ]
+   ]
+  },
+  "scripts": {
+   "cols": [
+    [
+     "脚本",
+     "Script"
+    ],
+    [
+     "用途",
+     "Purpose"
+    ],
+    [
+     "输入和输出",
+     "Input and output"
+    ]
+   ],
+   "rows": [
+    [
+     "scripts/capture/capture.sh",
+     [
+      "抓一步：开始录制，打开网址或等待人工操作，等待，保存页面状态、截图和 HAR，再调用解析脚本。",
+      "Captures one step: start recording, open a URL or wait for manual interaction, wait, save page state, screenshot and HAR, then call the parser."
+     ],
+     [
+      "网址 → data/raw/captures/<批次>/<站点>/<步骤>.har、.state.json、.png、.events.*",
+      "URL → data/raw/captures/<batch>/<site>/<step>.har, .state.json, .png, .events.*"
+     ]
+    ],
+    [
+     "scripts/capture/funnel_helpers.sh",
+     [
+      "漏斗抓包的命令：nav、clk、links、fresh，以及会话核对。",
+      "Commands for the funnel captures: nav, clk, links, fresh, and the session check."
+     ],
+     [
+      "调用 capture.sh，写入 us-funnel/",
+      "Calls capture.sh; writes to us-funnel/"
+     ]
+    ],
+    [
+     "scripts/capture/condition_helpers.sh",
+     [
+      "条件测试的命令：start desktop|mobile [gpc]、accept、reject、choices、note、sum3。",
+      "Commands for the condition tests: start desktop|mobile [gpc], accept, reject, choices, note, sum3."
+     ],
+     [
+      "调用 capture.sh，写入 us-conditions/",
+      "Calls capture.sh; writes to us-conditions/"
+     ]
+    ],
+    [
+     "scripts/capture/hook.js, gpc.js, snapshot.js, calldump.js",
+     [
+      "注入页面或在页面内执行的脚本，见工具表。",
+      "Scripts injected into or run inside the page; see the tools table."
+     ],
+     [
+      "页面 → 请求体记录、页面状态、调用队列",
+      "Page → request-body log, page state, call queues"
+     ]
+    ],
+    [
+     "scripts/capture/localcap.sh, fmt_calls.py",
+     [
+      "本地调用层抓包，以及把结果排成可读的列表。",
+      "Local call-level capture, and formatting the result into a readable list."
+     ],
+     [
+      "网址 → local-calls/<站点>/<步骤>.calls.json",
+      "URL → local-calls/<site>/<step>.calls.json"
+     ]
+    ],
+    [
+     "scripts/capture/preflight.sh",
+     [
+      "运行前检查：出口 IP 是否在美国，能否访问 TikTok 的像素端点。",
+      "Check before a run: is the exit IP in the US and are TikTok's pixel endpoints reachable."
+     ],
+     [
+      "无输入 → PREFLIGHT OK 或失败原因",
+      "No input → PREFLIGHT OK or the reason for failure"
+     ]
+    ],
+    [
+     "scripts/capture/RUNBOOK.md",
+     [
+      "条件测试的运行手册：规则、命令、每个站点的网址和步骤名。",
+      "Runbook for the condition tests: rules, commands, URLs and step names per site."
+     ],
+     [
+      "文档",
+      "Document"
+     ]
+    ],
+    [
+     "scripts/capture/runs/",
+     [
+      "各批次实际运行过的命令序列，作为存档。其中 .mjs 文件依赖本机的 Playwright 安装路径。",
+      "The command sequences actually run for each batch, kept as a record. The .mjs files depend on this machine's Playwright install path."
+     ],
+     [
+      "存档",
+      "Record"
+     ]
+    ],
+    [
+     "scripts/collect/collect_urlscan.py",
+     [
+      "urlscan.io 过去 30 天里，各厂商主机在被拦截站点上的出现次数。",
+      "Occurrences of each vendor host on the blocked sites in urlscan.io over the last 30 days."
+     ],
+     "→ data/derived/urlscan_matrix.json"
+    ],
+    [
+     "scripts/collect/collect_urlscan_landing.py",
+     [
+      "过去 365 天按品牌主域名的全部公开扫描，以及其中请求 TikTok 的次数；带 ttclid 的落地页扫描。",
+      "All public scans under each brand domain in the last 365 days and how many requested TikTok; scans of landing URLs carrying a ttclid."
+     ],
+     "→ data/derived/urlscan_landing.json"
+    ],
+    [
+     "scripts/collect/fetch_semrush.mjs, parse_semrush.py",
+     [
+      "抓取并解析 Semrush 免费概览页。",
+      "Fetch and parse Semrush free overview pages."
+     ],
+     "→ data/raw/traffic/semrush/"
+    ],
+    [
+     "scripts/collect/fetch_similarweb.sh",
+     [
+      "尝试抓取 Similarweb，11 个站点返回 403。",
+      "Attempt to fetch Similarweb; eleven sites returned 403."
+     ],
+     "→ data/raw/traffic/similarweb/"
+    ],
+    [
+     "scripts/analyze/parse_har.py",
+     [
+      "HAR 转事件表，解码 TikTok 载荷并给出数据质量标记。",
+      "HAR to event table; decodes TikTok payloads and flags data-quality issues."
+     ],
+     [
+      "<步骤>.har → <步骤>.events.json、.events.txt",
+      "<step>.har → <step>.events.json, .events.txt"
+     ]
+    ],
+    [
+     "scripts/analyze/summarize_us_funnel.py",
+     [
+      "汇总漏斗抓包每一步的 TikTok 和 Meta 事件、cookie。",
+      "Summarises TikTok and Meta events and cookies for each funnel step."
+     ],
+     [
+      "us-funnel/ → 终端输出",
+      "us-funnel/ → terminal output"
+     ]
+    ],
+    [
+     "scripts/analyze/summarize_us_conditions.py",
+     [
+      "汇总条件测试每一步的浏览器设置、TikTok 和 Meta 事件、隐私字段、cookie。",
+      "Summarises browser settings, TikTok and Meta events, privacy fields and cookies for each condition-test step."
+     ],
+     "us-conditions/ → summary.json, summary.md"
+    ],
+    [
+     "scripts/analyze/gtmlib.py",
+     [
+      "解析 GTM 容器文件。",
+      "Parses GTM container files."
+     ],
+     [
+      "容器 .js → 标签、触发器、变量列表",
+      "Container .js → lists of tags, triggers, variables"
+     ]
+    ],
+    [
+     "scripts/analyze/verify_claims.py",
+     [
+      "重算报告里的 26 组关键数字。",
+      "Recomputes the 26 sets of key numbers in the report."
+     ],
+     [
+      "原始抓包、urlscan 汇总 → data/derived/evidence_index.json",
+      "Raw captures, urlscan collection → data/derived/evidence_index.json"
+     ]
+    ],
+    [
+     "report/sites.py, merge.py",
+     [
+      "站点清单，以及三个扫描来源的合并规则。",
+      "The site list, and the rules for merging the three scan sources."
+     ],
+     [
+      "data/derived/ → 站点乘厂商矩阵",
+      "data/derived/ → site-by-vendor matrix"
+     ]
+    ],
+    [
+     "report/build.py",
+     [
+      "读取 report/content/ 的内容和合并后的矩阵，核对汇总数字和 26 项复核结果，生成仪表盘和报告的排版页。",
+      "Reads the content in report/content/ and the merged matrix, checks the summary numbers and the 26 rechecked items, and generates the dashboard and the print page of the report."
+     ],
+     [
+      "report/content/, data/derived/ → deliverables/（仪表盘），report/build/",
+      "report/content/, data/derived/ → deliverables/ (dashboard), report/build/"
+     ]
+    ],
+    [
+     "report/make_pdf.py",
+     [
+      "调用 build.py，用 Chrome 把排版页打印成 PDF，读出各章起始页并填入目录，再打印一次并核对页码。",
+      "Calls build.py, prints the print page to PDF with Chrome, reads the page each chapter starts on, fills in the contents page, prints again and checks the page numbers."
+     ],
+     [
+      "report/build/ → deliverables/（PDF）",
+      "report/build/ → deliverables/ (PDF)"
+     ]
+    ],
+    [
+     "report/deck/briefing.mjs",
+     [
+      "生成演示文稿，并检查每页文字是否放得下。",
+      "Generates the slide deck and checks that the text fits on every slide."
+     ],
+     [
+      "→ deliverables/（演示文稿）",
+      "→ deliverables/ (slide deck)"
+     ]
+    ]
+   ]
+  },
+  "datasets": {
+   "cols": [
+    [
+     "位置",
+     "Location"
+    ],
+    [
+     "内容",
+     "Content"
+    ],
+    [
+     "规模",
+     "Size"
+    ]
+   ],
+   "rows": [
+    [
+     "data/raw/captures/us-funnel/",
+     [
+      "美国 IP 漏斗抓包。每一步有 HAR、页面状态、截图和解析出的事件。",
+      "US-IP funnel captures. Each step has a HAR, page state, screenshot and parsed events."
+     ],
+     [
+      "76 个 HAR，535 个文件，210 MB",
+      "76 HARs, 535 files, 210 MB"
+     ]
+    ],
+    [
+     "data/raw/captures/us-conditions/",
+     [
+      "美国 IP 条件测试。另有汇总（summary.json）和执行记录（NOTES.md、REPORT.md）。",
+      "US-IP condition tests, with a summary (summary.json) and run notes (NOTES.md, REPORT.md)."
+     ],
+     [
+      "76 个 HAR，453 个文件，243 MB",
+      "76 HARs, 453 files, 243 MB"
+     ]
+    ],
+    [
+     "data/raw/captures/local-calls/",
+     [
+      "本地调用层抓包：Sephora、Crocs、Gymshark。",
+      "Local call-level captures: Sephora, Crocs, Gymshark."
+     ],
+     [
+      "16 步，57 个文件，17 MB",
+      "16 steps, 57 files, 17 MB"
+     ]
+    ],
+    [
+     "data/raw/homepage-scans/",
+     [
+      "本地首页扫描：每次加载的请求列表和页面状态。",
+      "Local homepage scans: request list and page state per load."
+     ],
+     [
+      "32 个站点，106 个文件，15 MB",
+      "32 sites, 106 files, 15 MB"
+     ]
+    ],
+    [
+     "data/raw/tag-containers/",
+     [
+      "5 个站点的标签管理容器文件。",
+      "Tag-manager container files for five sites."
+     ],
+     [
+      "213 个文件，4.5 MB",
+      "213 files, 4.5 MB"
+     ]
+    ],
+    [
+     "data/raw/traffic/",
+     [
+      "Semrush 概览页（21 个域名）和 Similarweb 的返回页面。",
+      "Semrush overview pages (21 domains) and the pages Similarweb returned."
+     ],
+     [
+      "43 个文件，28 MB",
+      "43 files, 28 MB"
+     ]
+    ],
+    [
+     "data/derived/",
+     [
+      "汇总数据：本地扫描矩阵、urlscan 汇总、美国 IP 批次的厂商和漏斗汇总、数字复核结果。",
+      "Derived data: local scan matrix, urlscan collections, vendor and funnel summaries of the US-IP batch, the recheck result."
+     ],
+     [
+      "12 个文件",
+      "12 files"
+     ]
+    ],
+    [
+     "docs/",
+     [
+      "方法、数据字典、来源清单、修订记录；notes/ 里是研究过程中写下的 5 份笔记。",
+      "Method, data dictionary, source list and revision log; notes/ holds the five working notes written during the study."
+     ],
+     [
+      "4 份文档，5 份笔记",
+      "4 documents, 5 notes"
+     ]
+    ]
+   ]
+  },
+  "verification": [
+   [
+    "数字：scripts/analyze/verify_claims.py 从原始 HAR、调用层抓包和 urlscan 汇总重算 26 组数字（E01 到 E26），与报告里的写法逐项比对，全部一致。生成报告时会再检查这 26 项，并核对覆盖率等汇总数字。",
+    "Numbers: scripts/analyze/verify_claims.py recomputes 26 sets of numbers (E01 to E26) from the raw HARs, the call-level captures and the urlscan collection and compares them with the report; all agree. The report build checks these 26 items again, together with summary numbers such as coverage."
+   ],
+   [
+    "条件测试的设置：每一步的页面状态快照都核对过。18 个移动端步骤都是 iPhone 浏览器标识和 390 宽视口；12 个 GPC 步骤的请求都带 GPC 请求头，页面内也能读到这个信号。",
+    "Condition-test settings: the page-state snapshot of every step was checked. All 18 mobile steps show the iPhone user agent and a 390-pixel viewport; all 12 GPC steps send the GPC request header and expose the signal in the page."
+   ],
+   [
+    "独立重算：美国 IP 的抓包由部署在美国机器上的执行方按运行手册操作，原始抓包全量交回。报告里的数字都由本研究从原始抓包重算，与执行方的统计一致；没有原始证据的结论不采用。",
+    "Independent recomputation: the US-IP captures were run by an operator on a US machine following the runbook, and every raw capture was returned. Every number in the report was recomputed from the raw captures for this study and agrees with the operator's own counts; claims without raw evidence are not used."
+   ],
+   [
+    "不能用脚本重算的内容：标签管理器的配置、合规与法律内容、公开资料。它们的出处在研究笔记和公开资料索引里。服务端回传等级、影响区间和机会规模是推断和假设，没有可核对的原始数据。",
+    "What a script cannot recompute: tag-manager configuration, compliance and legal content, public sources. Their sources are in the research notes and the public reference list. Server-path levels, impact ranges and the opportunity sizing are inferences and assumptions with no raw data to check."
+   ]
+  ],
+  "env": [
+   [
+    "美国出口：数据中心 IP 144.168.61.6（洛杉矶，AS25820），桌面 Chrome，有头模式。该出口下 TikTok 和 Meta 的首个事件常在 40 秒左右才发出，所以每步等待 60 秒。",
+    "US exit: data-centre IP 144.168.61.6 (Los Angeles, AS25820), desktop Chrome, headed. Through this exit the first TikTok and Meta events often fire at about 40 seconds, so every step waits 60 seconds."
+   ],
+   [
+    "本地：上海 IP。TikTok 和 Meta 的 SDK 无法加载，因此可以完整读到站点传给 SDK 的调用队列。",
+    "Local: Shanghai IP. The TikTok and Meta SDKs cannot load, so the full queue of calls the site passed to them can be read."
+   ],
+   [
+    "移动端测试是桌面 Chrome 加 iPhone 浏览器标识和 390 宽视口，不是真实的 Safari 或应用内浏览器。GPC 测试同时发送 GPC 请求头并在页面内暴露该信号。",
+    "Mobile tests are desktop Chrome with an iPhone user agent and a 390-pixel viewport, not real Safari or an in-app browser. GPC tests send the GPC request header and expose the signal inside the page."
+   ]
+  ]
+ },
+ "limits": [
+  [
+   "只能看到浏览器端。Events API、应用内事件、TikTok Shop 都不可见，所以“没有网页像素”不等于“没有测量”。",
+   "Browser side only. The Events API, app events and TikTok Shop are invisible, so \"no web pixel\" does not mean \"no measurement\"."
+  ],
+  [
+   "扫描以首页为主。24 个完整扫描的站点中多数只看了首页和一个深层页，广告落地页上可能另有标签。",
+   "Scans are homepage-led. Most of the 24 completely scanned sites were checked on the homepage and one deeper page only; campaign landing pages may carry other tags."
+  ],
+  [
+   "美国出口只有一个加州数据中心 IP。同意行为只代表加州；该 IP 下 TikTok 和 Meta 的首个事件常在 40 秒左右才发出，不代表真实用户；DoorDash、Lego、Temu、Shein、Wayfair 等被拦截。",
+   "The only US exit is one California data-centre IP. Consent behaviour reflects California only; on this IP the first TikTok and Meta events often fire about 40 seconds in, which does not represent real users; DoorDash, Lego, Temu, Shein, Wayfair and others were blocked."
+  ],
+  [
+   "移动端只用桌面 Chrome 加 iPhone 浏览器标识和窄视口测过落地和一步跳转。真实的 Safari（包括它对 cookie 的限制）和应用内浏览器没有测。",
+   "Mobile was tested only as desktop Chrome with an iPhone user agent and a narrow viewport, for a landing and one step. Real Safari, with its cookie limits, and in-app browsers were not tested."
+  ],
+  [
+   "结账和支付阶段没有任何站点的 TikTok 事件证据。未下单，Purchase 事件全部未测。",
+   "No TikTok event evidence at checkout or payment on any site. No orders were placed, so Purchase is untested everywhere."
+  ],
+  [
+   "Sephora 商品页、加购、购物车的结论只有调用层证据（本地，上海 IP），没有美国 IP 的网络层证据。",
+   "Sephora's product-page, add-to-cart and basket findings rest on call-level evidence only (local, Shanghai IP), with no network evidence from the US IP."
+  ],
+  [
+   "样本量小。时序丢失比例（1/3、3/3）来自 6 次加载；HelloFresh 两次扫描结果不一致；Crocs 加购需要人工在普通浏览器中测试。",
+   "Small samples. The timing-loss ratios (1/3, 3/3) come from six loads; HelloFresh's two rounds disagree; Crocs add-to-cart needs a human in a normal browser."
+  ],
+  [
+   "广告主排名、花费、访问量都是第三方模型估算。",
+   "Advertiser rankings, spend and visits are third-party modeled estimates."
+  ],
+  [
+   "TikTok 的一份合作伙伴指南写明 Events API 的 external_id 需要 SHA-256 哈希；像素端是否自动处理没有确认。因此“未哈希”只作为事实记录，不判定为错误。",
+   "A TikTok partner guide states that external_id must be SHA-256 hashed for the Events API; whether the pixel handles this automatically was not confirmed. \"Unhashed\" is therefore recorded as a fact, not judged an error."
+  ],
+  [
+   "服务端通道的判断全部是推断。看到的是站点把数据发给了 mParticle、Tealium、EdgeTag，以及其中带有 TikTok 相关字段；没有看到这些平台是否真的转发给 TikTok、转发了哪些事件。",
+   "Every judgment about server paths is an inference. What was seen is sites sending data to mParticle, Tealium or EdgeTag with TikTok-related fields; whether those platforms actually forward to TikTok, and which events, was not seen."
+  ],
+  [
+   "影响估算是情景区间。没有任何账户的投放数据，没有测到购买事件，换算区间（0.3 到 0.8）来自 TikTok 公布的一个跨广告主平均值。数字只用于判断量级和排序。",
+   "Impact figures are scenario ranges. There is no delivery data from any account and no observed purchase event, and the conversion band (0.3 to 0.8) derives from one cross-advertiser average published by TikTok. Use the numbers for scale and order only."
+  ],
+  [
+   "合规部分不是法律意见。部分案例和金额来自律所、媒体的二手报道，未逐一核对原始文书。法规在快速变化，内容截至 2026-12-23。",
+   "The compliance section is not legal advice. Some cases and amounts come from secondary reports by law firms and media and were not each checked against the original filings. The rules are changing quickly; content is as of 2026-12-23."
+  ],
+  [
+   "退出行为的每个条件只测了一次、两个页面。点击拒绝只在 Gymshark、Samsung、Ulta 上完成；Sephora 和 State Farm 的退出需要提交表单，Crocs 横幅上的拒绝没有点成，这三个站点没有证据。Ulta 退出后仍加载标签是单次观察。",
+   "Each opt-out condition was tested once, on two pages. The reject click was completed only on Gymshark, Samsung and Ulta; Sephora and State Farm need a form submitted and Crocs's banner reject could not be clicked, so there is no evidence for those three. Tags still loading after the Ulta opt-out is a single observation."
+  ],
+  [
+   "Shopify 结账页加载的网页像素（Gymshark 8 个、Fashion Nova 18 个）内容没有抓到，无法确认其中是否包含 TikTok。",
+   "The contents of the web pixels loaded on Shopify checkout (8 on Gymshark, 18 on Fashion Nova) were not captured, so whether any of them is TikTok's is unconfirmed."
+  ],
+  [
+   "SDK 行为的结论来自请求载荷，脚本本体没有保存。SDK 是否在其他站点也读取数据层，只能说本次没有看到。",
+   "Findings on SDK behaviour come from request payloads; the script body was not saved. Whether the SDK reads the data layer on other sites can only be stated as not seen here."
+  ],
+  [
+   "urlscan.io 是便利样本，只能知道某次扫描是否请求过 TikTok，读不到事件明细。AT&T、Apple、State Farm、Keytruda 没有数据。",
+   "urlscan.io is a convenience sample that shows only whether a scan requested TikTok, with no event detail. There is no data for AT&T, Apple, State Farm or Keytruda."
+  ],
+  [
+   "产品对标依据截至 2026-12-23 的公开文档。TikTok 是否已有面向合作伙伴的质量接口没有确认，可能已有而未公开。",
+   "The product comparison rests on public documentation as of 2026-12-23. Whether TikTok already has a partner-facing quality interface is unconfirmed; one may exist unpublished."
+  ],
+  [
+   "机会规模是在假设之上的算术。没有任何账户的花费数据；三个比例都是假设，高低相差 160 倍。",
+   "The opportunity sizing is arithmetic on assumptions. There is no spend data for any account; all three ratios are assumed and low and high differ by a factor of 160."
+  ],
+  [
+   "头部广告主按投放目标的分组是推断。没有登录 TikTok 创意中心逐个品牌核对，官方案例也不代表全年花费的构成。",
+   "The grouping of top spenders by campaign objective is an inference. TikTok's Creative Center was not checked brand by brand with a login, and an official case does not describe a year's spend."
+  ],
+  [
+   "模板审计只读了公开源码和文档，没有在各平台的界面里实际配置，结论对应 2026-12-23 的版本。",
+   "The template audit read public source and documentation only; nothing was configured in the platforms' interfaces, and the findings reflect the versions of 2026-12-23."
+  ],
+  [
+   "影响区间的幅度几乎都是没有公开证据的假设（见公开证据分级表）。",
+   "The magnitude of almost every impact range is an assumption with no public evidence behind it (see the graded evidence table)."
+  ]
+ ],
+ "deep.nexttests": {
+  "intro": [
+   "下表列出每项条件测试的完成情况，以及本研究没有做的测试。没有做的部分不在任何结论里当作证据。",
+   "The table lists the status of each condition test and the tests this study did not run. Nothing that was not run is used as evidence for any conclusion."
+  ],
+  "cols": [
+   [
+    "测试",
+    "Test"
+   ],
+   [
+    "状态",
+    "Status"
+   ],
+   [
+    "结果，或还要做什么",
+    "Result, or what remains"
+   ],
+   [
+    "涉及的结论",
+    "Conclusions involved"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "移动端浏览器标识加广告点击参数",
+     "Mobile user agent with ad-click parameters"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已完成，8 个站点",
+      "Done, 8 sites"
+     ]
+    },
+    [
+     "落地页 27 / 27、下一页 25 / 25 的事件带测试点击 id；cookie 8 / 8 写入并保持。",
+     "27 of 27 landing events and 25 of 25 next-page events carry the test click id; cookies written and kept on 8 of 8."
+    ],
+    "R2, R9, R11"
+   ],
+   [
+    [
+     "开启 GPC",
+     "GPC on"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已完成，6 个站点",
+      "Done, 6 sites"
+     ]
+    },
+    [
+     "TikTok 请求为 0。Sephora 的第二页被站点拒绝访问。",
+     "Zero TikTok requests. Sephora's second page was refused by the site."
+    ],
+    [
+     "发现 7、R10",
+     "Finding 7, R10"
+    ]
+   ],
+   [
+    [
+     "点击拒绝或在页面上退出",
+     "Reject click or on-page opt-out"
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "完成 3 / 6",
+      "3 of 6 done"
+     ]
+    },
+    [
+     "Gymshark、Samsung、Ulta 已测。Sephora 和 State Farm 需要提交表单，Crocs 横幅上的拒绝没有点成，都还要做。",
+     "Gymshark, Samsung and Ulta tested. Sephora and State Farm need a form submitted and Crocs's banner reject could not be clicked; all three remain."
+    ],
+    [
+     "发现 7、R10",
+     "Finding 7, R10"
+    ]
+   ],
+   [
+    [
+     "样本少的站点重复抓包",
+     "Repeat captures for thin sites"
+    ],
+    {
+     "st": "ok",
+     "t": [
+      "已完成，4 个站点各 3 次",
+      "Done, 3 runs on each of 4 sites"
+     ]
+    },
+    [
+     "事件列表 3 次一致。",
+     "Event lists identical across the three runs."
+    ],
+    [
+     "发现 5、同页对照表",
+     "Finding 5, same-page table"
+    ]
+   ],
+   [
+    [
+     "Ulta 的页面退出重复一次，并补商品页",
+     "Repeat the Ulta opt-out, and add a product page"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "退出后仍加载标签的结果只有一次。重复时在退出后等待更久，并刷新当前页。",
+     "The tags-after-opt-out result is a single run. On the repeat, wait longer after opting out and reload the current page."
+    ],
+    "R10"
+   ],
+   [
+    [
+     "Samsung 1 月重测",
+     "Samsung re-scan in January"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做，1 月 2 日之后",
+      "Not done; after 2 January"
+     ]
+    },
+    [
+     "规则 12 月 31 日到期。脚本和步骤名已备好。",
+     "The rule expires on 31 December. The script and step names are ready."
+    ],
+    "R8"
+   ],
+   [
+    [
+     "真实的 Safari 和应用内浏览器",
+     "Real Safari and in-app browsers"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "需要真机。当前的移动端结果不包含 Safari 的 cookie 限制。",
+     "Needs a real device. The current mobile result does not include Safari's cookie limits."
+    ],
+    "R9"
+   ],
+   [
+    [
+     "Shopify 结账页、购买事件、State Farm 报价流程",
+     "Shopify checkout, purchase events, State Farm quote flow"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "需要人工操作或下单，本研究没有做。",
+     "Need manual steps or an order, which this study did not make."
+    ],
+    "R3, R12"
+   ],
+   [
+    [
+     "住宅 IP 和其他州的出口",
+     "Residential IP and exits in other states"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "全部美国 IP 抓包来自同一个加州数据中心 IP。同意横幅和防护在住宅 IP、其他州可能不同。",
+     "Every US-IP capture comes from one California data-centre IP. Consent banners and bot protection may differ on residential IPs and in other states."
+    ],
+    [
+     "供应商分布、发现 7",
+     "Vendor distribution, finding 7"
+    ]
+   ],
+   [
+    [
+     "8 个被拦截的站点",
+     "Eight blocked sites"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "Allstate、Vinted、Disney+、H-E-B、DoorDash、Shein、Temu、Wayfair 没有完整加载，只有公开扫描的旁证。",
+     "Allstate, Vinted, Disney+, H-E-B, DoorDash, Shein, Temu and Wayfair never loaded completely; only public-scan evidence exists."
+    ],
+    [
+     "供应商分布",
+     "Vendor distribution"
+    ]
+   ],
+   [
+    [
+     "用 TikTok 内部数据核对",
+     "Check against TikTok internal data"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做，需要内部权限",
+      "Not done; needs internal access"
+     ]
+    },
+    [
+     "服务端回传是否送达、事件匹配质量、去重是否成功，只有 Events Manager 能确认。约 12 个账户的内部数据是对本研究最强的验证。",
+     "Whether server events arrive, event match quality and whether dedup succeeds can only be confirmed in Events Manager. Internal data for about 12 accounts is the strongest validation of this study."
+    ],
+    [
+     "发现 6、服务端回传评估、影响估算",
+     "Finding 6, server-path assessment, impact estimates"
+    ]
+   ],
+   [
+    [
+     "在 TikTok 创意中心逐品牌核对投放目标",
+     "Per-brand objective check in TikTok Creative Center"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做，需要登录",
+      "Not done; needs a login"
+     ]
+    },
+    [
+     "头部广告主的投放目标分组是推断。",
+     "The objective grouping of top spenders is an inference."
+    ],
+    [
+     "头部广告主分组",
+     "Top-spender grouping"
+    ]
+   ],
+   [
+    [
+     "在合作伙伴平台界面里实际配置模板",
+     "Configure the templates in the partner platforms"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未做",
+      "Not done"
+     ]
+    },
+    [
+     "模板审计只读了公开源码和文档。",
+     "The template audit read public source and documentation only."
+    ],
+    "R6"
+   ],
+   [
+    [
+     "Similarweb 流量来源",
+     "Similarweb traffic sources"
+    ],
+    {
+     "st": "na",
+     "t": [
+      "未取得",
+      "Not obtained"
+     ]
+    },
+    [
+     "11 个站点返回 403。流量数据只用 Semrush 的免费概览页。",
+     "Eleven sites returned 403. Traffic data uses Semrush's free overview pages only."
+    ],
+    [
+     "流量与花费背景",
+     "Traffic and spend context"
+    ]
+   ]
+  ]
+ },
+ "datasources": {
+  "cols": [
+   [
+    "来源",
+    "Source"
+   ],
+   [
+    "用于",
+    "Used for"
+   ],
+   [
+    "取得方式与时间",
+    "How and when obtained"
+   ],
+   [
+    "性质与局限",
+    "Nature and limits"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "本研究的抓包（美国 IP、本地）",
+     "This study's captures (US IP and local)"
+    ],
+    [
+     "供应商分布、信号质量、条件测试的全部观察结果",
+     "Every observation on vendor distribution, signal quality and the condition tests"
+    ],
+    [
+     "自行采集，2026-12-22 至 12-23",
+     "Collected for this study, 22-23 December 2026"
+    ],
+    [
+     "一手观察。样本小，单一加州数据中心 IP，只看浏览器端。",
+     "First-hand observation. Small sample, one California data-centre IP, browser side only."
+    ]
+   ],
+   [
+    [
+     "标签管理容器文件",
+     "Tag-manager container files"
+    ],
+    [
+     "规则数、事件映射、同意条件",
+     "Rule counts, event mappings, consent conditions"
+    ],
+    [
+     "2026-12-22 从站点公开加载的地址下载",
+     "Downloaded on 2026-12-22 from the public URLs the sites load"
+    ],
+    [
+     "一手配置证据。容器里有规则不等于规则被触发。",
+     "First-hand configuration evidence. A rule in the container is not proof that it fires."
+    ]
+   ],
+   [
+    [
+     "AdCurrent 前 25 大 TikTok 广告主",
+     "AdCurrent top 25 TikTok advertisers"
+    ],
+    [
+     "选站，头部广告主名单",
+     "Site selection, the top-spender list"
+    ],
+    [
+     "公开网页，2026 年 9 至 11 月的估算",
+     "Public web page; estimate for September to November 2026"
+    ],
+    [
+     "第三方模型估算。TikTok 没有官方排名。",
+     "Third-party modeled estimate. TikTok publishes no official ranking."
+    ]
+   ],
+   [
+    [
+     "urlscan.io 公开扫描",
+     "urlscan.io public scans"
+    ],
+    [
+     "被拦截站点的补充；首页以外页面上的像素",
+     "Supplement for blocked sites; the pixel on pages beyond the homepage"
+    ],
+    [
+     "Search API，2026-12-22 和 12-23，回看 30 天和 365 天",
+     "Search API, 22 and 23 December 2026, looking back 30 and 365 days"
+    ],
+    [
+     "便利样本。只知道某次扫描是否请求过 TikTok，读不到事件明细。4 个品牌没有数据。",
+     "Convenience sample. It only shows whether a scan requested TikTok, not the events. Four brands have no data."
+    ]
+   ],
+   [
+    [
+     "Semrush 免费概览页",
+     "Semrush free overview pages"
+    ],
+    [
+     "访问量、移动端占比、美国占比",
+     "Visits, mobile share, US share"
+    ],
+    [
+     "2026-12-22 抓取，数据月份为 2026 年 11 月",
+     "Fetched 2026-12-22; data month November 2026"
+    ],
+    [
+     "第三方模型估算。",
+     "Third-party modeled estimate."
+    ]
+   ],
+   [
+    "Similarweb",
+    [
+     "6 个流量来源数字",
+     "Six traffic-source figures"
+    ],
+    [
+     "2026-12-22 尝试，11 个站点返回 403",
+     "Tried 2026-12-22; eleven sites returned 403"
+    ],
+    [
+     "没有取得完整数据，只引用了搜索结果摘要里的数字。",
+     "No full data obtained; only figures shown in search-result snippets are quoted."
+    ]
+   ],
+   [
+    [
+     "HTTP Archive（经 Suff Digital 和 Web Almanac 2025）、W3Techs",
+     "HTTP Archive (via Suff Digital and Web Almanac 2025), W3Techs"
+    ],
+    [
+     "大样本的像素覆盖率",
+     "Large-sample pixel coverage"
+    ],
+    [
+     "公开网页",
+     "Public web pages"
+    ],
+    [
+     "抓取的是首页，各家口径不同。",
+     "Homepage crawls; definitions differ between sources."
+    ]
+   ],
+   [
+    [
+     "MediaRadar（经 Adweek）、eMarketer、Sensor Tower",
+     "MediaRadar (via Adweek), eMarketer, Sensor Tower"
+    ],
+    [
+     "花费背景",
+     "Spend context"
+    ],
+    [
+     "公开报道",
+     "Public reports"
+    ],
+    [
+     "第三方估算。",
+     "Third-party estimates."
+    ]
+   ],
+   [
+    [
+     "TikTok、Meta、Google 的官方文档和帮助中心",
+     "Official documentation and help centres of TikTok, Meta and Google"
+    ],
+    [
+     "机制解释、产品对标、平台公布的效果数字",
+     "Mechanisms, product benchmarks, platform-published performance figures"
+    ],
+    [
+     "公开网页，截至 2026-12-23",
+     "Public web pages, as of 2026-12-23"
+    ],
+    [
+     "平台公布的效果数字是观察性的平均值，方法没有公开。",
+     "Platform-published performance figures are observational averages with no published method."
+    ]
+   ],
+   [
+    [
+     "合作伙伴模板的源码和文档（GTM、Tealium、Segment、mParticle、Shopify）",
+     "Source and documentation of partner templates (GTM, Tealium, Segment, mParticle, Shopify)"
+    ],
+    [
+     "模板审计",
+     "Template audit"
+    ],
+    [
+     "GitHub 和官方文档，截至 2026-12-23",
+     "GitHub and official documentation, as of 2026-12-23"
+    ],
+    [
+     "只读了源码和文档，没有在平台界面里配置。",
+     "Source and documentation only; nothing was configured in the platforms."
+    ]
+   ],
+   [
+    [
+     "法规原文、执法公告、律所简报、媒体报道",
+     "Legal texts, enforcement notices, law-firm briefings, press"
+    ],
+    [
+     "合规环境",
+     "Compliance context"
+    ],
+    [
+     "公开网页",
+     "Public web pages"
+    ],
+    [
+     "部分是二手报道，没有逐一核对原始文书。不是法律意见。",
+     "Partly second-hand; original filings were not all checked. Not legal advice."
+    ]
+   ],
+   [
+    [
+     "行业研究（Didomi、GWI、Blockthrough、WebKit、arXiv 论文、Jscrambler、Disconnect）",
+     "Industry research (Didomi, GWI, Blockthrough, WebKit, arXiv papers, Jscrambler, Disconnect)"
+    ],
+    [
+     "同意率、广告拦截、浏览器限制、转化建模的基准",
+     "Benchmarks for consent rates, ad blocking, browser limits and conversion modelling"
+    ],
+    [
+     "公开网页",
+     "Public web pages"
+    ],
+    [
+     "口径各不相同，只作基准。",
+     "Definitions differ; used as benchmarks only."
+    ]
+   ]
+  ]
+ },
+ "materials": [
+  [
+   "研究笔记：docs/notes/01-tag-deep-dive.md（逐站点的证据摘录），docs/notes/02-public-research.md（公开资料摘录和链接），其余见 docs/notes/README.md",
+   "Research notes: docs/notes/01-tag-deep-dive.md (evidence excerpts per site), docs/notes/02-public-research.md (public-source excerpts with links); the rest are listed in docs/notes/README.md"
+  ],
+  [
+   "原始抓包：data/raw/captures/（us-funnel、us-conditions、local-calls）",
+   "Raw captures: data/raw/captures/ (us-funnel, us-conditions, local-calls)"
+  ],
+  [
+   "容器文件：data/raw/tag-containers/",
+   "Container files: data/raw/tag-containers/"
+  ],
+  [
+   "汇总数据和数字复核结果：data/derived/",
+   "Derived data and the recheck result: data/derived/"
+  ],
+  [
+   "方法、数据字典、来源清单和修订记录：docs/METHOD.md、docs/DATA.md、docs/SOURCES.md、docs/CHANGELOG.md",
+   "Method, data dictionary, source list and revision log: docs/METHOD.md, docs/DATA.md, docs/SOURCES.md, docs/CHANGELOG.md"
+  ]
+ ]
+}

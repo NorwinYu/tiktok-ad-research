@@ -1,0 +1,10 @@
+Amazon: scans=2059 tiktok=8 meta=5 google_ads=2 google_cm=8 pinterest=0 snapchat=0 reddit=0 microsoft=0 x=0 linkedin=0 criteo=0 ttd=1 amazon_ads=1552 gtm=8 adobe_launch=0 tealium=0
+  429 window=hour wait=406s
+  long rate-limit window; stopping (rerun to resume)
+Walmart: scans=140 tiktok=0 meta=2 google_ads=2 google_cm=2 pinterest=0 snapchat=0 reddit=2 microsoft=1 x=2 linkedin=0 criteo=28 ttd=0 amazon_ads=2 gtm=2 adobe_launch=0 tealium=0
+Ulta Beauty: scans=8 tiktok=6 meta=6 google_ads=2 google_cm=7 pinterest=6 snapchat=6 reddit=6 microsoft=6 x=0 linkedin=0 criteo=6 ttd=6 amazon_ads=0 gtm=8 adobe_launch=0 tealium=8
+Shein: scans=31 tiktok=0 meta=6 google_ads=5 google_cm=5 pinterest=6 snapchat=6 reddit=6 microsoft=6 x=6 linkedin=6 criteo=6 ttd=1 amazon_ads=0 gtm=6 adobe_launch=0 tealium=0
+Temu: scans=809 tiktok=0 meta=21 google_ads=0 google_cm=0 pinterest=0 snapchat=0 reddit=0 microsoft=0 x=0 linkedin=0 criteo=0 ttd=0 amazon_ads=0 gtm=0 adobe_launch=0 tealium=0
+Nike: scans=37 tiktok=10 meta=10 google_ads=8 google_cm=10 pinterest=10 snapchat=9 reddit=6 microsoft=10 x=0 linkedin=0 criteo=1 ttd=7 amazon_ads=4 gtm=10 adobe_launch=0 tealium=0
+Wayfair: scans=41 tiktok=3 meta=3 google_ads=3 google_cm=3 pinterest=3 snapchat=3 reddit=3 microsoft=3 x=3 linkedin=0 criteo=0 ttd=3 amazon_ads=0 gtm=12 adobe_launch=0 tealium=0
+  429 window=hour wait=2815s

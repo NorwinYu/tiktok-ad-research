@@ -1,0 +1,482 @@
+{
+ "legal": {
+  "disclaimer": [
+   "本节整理公开的法规和执法信息，供产品和客户团队判断风险，不构成法律意见。涉及具体客户或 TikTok 自身义务的结论，需由法务确认。部分内容来自律所和媒体的二手解读。",
+   "This section summarises public rules and enforcement to help product and account teams judge risk. It is not legal advice. Conclusions about a specific advertiser or TikTok's own obligations need counsel. Some items rely on secondary readings by law firms and media."
+  ],
+  "regimes": [
+   {
+    "name": [
+     "州综合隐私法",
+     "State comprehensive privacy laws"
+    ],
+    "rule": [
+     "23 个州已立法，用户有权退出个人数据的出售、共享和定向广告。12 个州要求网站识别浏览器的通用退出信号（GPC）。加州执法案例：Sephora 120 万美元（2022）、Healthline 155 万（2025）、Disney 275 万（2026 年 2 月）、FedEx 297.5 万和 Hertz 155 万（2026 年 11 月）。Filson 案（2026 年 11 月）明确，退出请求也必须阻止服务器对服务器的传输。",
+     "23 states have laws giving users the right to opt out of sale, sharing and targeted advertising. 12 require sites to honour a browser's universal opt-out signal (GPC). California enforcement: Sephora $1.2M (2022), Healthline $1.55M (2025), Disney $2.75M (February 2026), FedEx $2.975M and Hertz $1.55M (November 2026). The Filson order (November 2026) states that an opt-out must also stop server-to-server transfers."
+    ],
+    "pixel": [
+     "像素和 Events API 都在范围内。把事件改走服务端，不能绕开退出义务。",
+     "Both the pixel and the Events API are in scope. Moving events server-side does not get around the opt-out duty."
+    ],
+    "tiktok": [
+     "TikTok 已提供 LDU（有限数据使用）参数，像素和 Events API 都支持。需要让各标签管理模板默认带上它。",
+     "TikTok already offers the Limited Data Use (LDU) parameter for both the pixel and the Events API. Partner templates should carry it by default."
+    ]
+   },
+   {
+    "name": [
+     "浏览器通用退出信号",
+     "Browser opt-out signals"
+    ],
+    "rule": [
+     "加州法律要求浏览器从 2027-01-01 起提供退出信号的设置。Safari 已在 27.3 版本（2026-12-14）加入 GPC 开关，默认关闭。Firefox、Brave、DuckDuckGo 早已支持。",
+     "California law requires browsers to offer an opt-out signal setting from 2027-01-01. Safari added a GPC switch in version 27.3 (2026-12-14), off by default. Firefox, Brave and DuckDuckGo already support it."
+    ],
+    "pixel": [
+     "退出用户的比例会从目前的水平上升。Didomi 统计 2025 年美国有弹窗的站点退出率为 5.8%，加州为 8.7%。",
+     "The share of opted-out users will rise from today's level. Didomi's 2025 figures put the opt-out rate on US sites with a banner at 5.8%, and 8.7% in California."
+    ],
+    "tiktok": [
+     "需要 LDU 或抑制处理的流量会增加。iOS 是 TikTok 点击的主要环境，Safari 的变化值得持续跟踪。",
+     "More traffic will need LDU or suppression. iOS is where most TikTok clicks land, so the Safari change deserves tracking."
+    ]
+   },
+   {
+    "name": [
+     "加州 CIPA（窃听和 pen register 条款）",
+     "California CIPA (wiretap and pen-register provisions)"
+    ],
+    "rule": [
+     "针对网站追踪的诉讼数以千计。TikTok 像素在 2025 年三次被驳回，但 Camplisson 诉 Adidas（2025 年 11 月）认定其可能构成 pen register。SB 690 于 2026-09-30 签署，2027-01-01 生效，并适用于 2025-01-01 之后提起的诉讼：网站相关的 pen register 索赔只能由州检察长提起。第 631、632 条的窃听索赔仍对私人原告开放，每次违法 5000 美元。",
+     "Thousands of suits target website tracking. The TikTok pixel won three dismissals in 2025, but Camplisson v. Adidas (November 2025) held it a plausible pen register. SB 690 was signed on 2026-09-30, takes effect on 2027-01-01 and applies to actions commenced from 2025-01-01: only the Attorney General may bring website pen-register claims. Wiretap claims under sections 631 and 632 remain open to private plaintiffs at $5,000 per violation."
+    ],
+    "pixel": [
+     "风险点是用户做出同意选择之前像素就已发出请求。",
+     "The exposure is a pixel firing before the visitor makes a consent choice."
+    ],
+    "tiktok": [
+     "这解释了 Gymshark 和 Samsung 在加州对 TikTok 采用先同意后加载的做法。像素的同意模式可以在不丢事件的前提下满足这一点。",
+     "This explains why Gymshark and Samsung gate TikTok behind consent in California. The pixel's consent mode can meet the same need without dropping events."
+    ]
+   },
+   {
+    "name": [
+     "健康数据",
+     "Health data"
+    ],
+    "rule": [
+     "FTC 依据健康数据泄露通知规则处罚过向广告平台发送健康数据的公司：GoodRx 150 万美元，BetterHelp 780 万美元。华盛顿州《我的健康我的数据法》允许个人起诉，首案于 2025 年 2 月提起。HHS 关于追踪技术的指引在 2024 年被法院部分撤销。",
+     "The FTC has penalised companies that sent health data to ad platforms under the Health Breach Notification Rule: GoodRx $1.5M, BetterHelp $7.8M. Washington's My Health My Data Act allows private suits; the first was filed in February 2025. HHS guidance on tracking technologies was partly vacated by a court in 2024."
+    ],
+    "pixel": [
+     "处方药、病症相关页面上的任何第三方像素都有风险。",
+     "Any third-party pixel on prescription or condition pages carries risk."
+    ],
+    "tiktok": [
+     "Keytruda 首页只有 GTM，没有任何广告标签，与此一致。这类广告主不适合用标准像素方案。",
+     "Keytruda's homepage has GTM only and no ad tag, consistent with this. The standard pixel pitch does not fit such advertisers."
+    ]
+   },
+   {
+    "name": [
+     "保险与金融",
+     "Insurance and finance"
+    ],
+    "rule": [
+     "SelectQuote 因 Meta 和 TikTok 像素发送报价表单数据，以 825 万美元和解。针对金融机构的像素集体诉讼在增加（Gassman 诉 Guardian Credit Union，2026 年 3 月，9 项主张通过初审）。康涅狄格州检察长与 TaxAct 以 27.5 万美元和解（2026 年 8 月，二手来源）。",
+     "SelectQuote settled for $8.25M over Meta and TikTok pixels sending quote-form data. Pixel class actions against financial institutions are increasing (Gassman v. Guardian Credit Union, March 2026, nine claims survived the pleadings). Connecticut's Attorney General settled with TaxAct for $275K (August 2026, secondary source)."
+    ],
+    "pixel": [
+     "报价和申请表单是风险集中处。自动高级匹配会读取表单字段，TikTok 自己也建议受监管行业改用手动方式。",
+     "Quote and application forms are where the risk sits. Automatic Advanced Matching reads form fields, and TikTok itself advises regulated industries to use the manual method."
+    ],
+    "tiktok": [
+     "涉及 State Farm、Liberty Mutual、Capital One、Allstate。需要一套不采集表单字段的受监管行业接入方案。",
+     "Relevant to State Farm, Liberty Mutual, Capital One and Allstate. A regulated-sector setup that never captures form fields is needed."
+    ]
+   },
+   {
+    "name": [
+     "儿童",
+     "Children"
+    ],
+    "rule": [
+     "COPPA 修订规则于 2025-06-23 生效，2026-04-22 起全面适用：向第三方披露儿童数据（例如用于定向广告）需要单独的家长同意。",
+     "The amended COPPA Rule took effect on 2025-06-23 with full compliance due by 2026-04-22: disclosing children's data to third parties, for example for targeted advertising, needs separate parental consent."
+    ],
+    "pixel": [
+     "面向儿童或混合受众的站点很难使用第三方广告像素。",
+     "Sites directed to children or mixed audiences can hardly use third-party ad pixels."
+    ],
+    "tiktok": [
+     "涉及 Lego、Disney+、Supercell。",
+     "Relevant to Lego, Disney+ and Supercell."
+    ]
+   },
+   {
+    "name": [
+     "电信",
+     "Telecom"
+    ],
+    "rule": [
+     "《通信法》第 222 条限制运营商使用和披露客户专有网络信息（CPNI）。FCC 在 2024 年就位置数据共享对 AT&T、T-Mobile、Verizon、Sprint 开出约 1.96 亿美元罚单。",
+     "Section 222 of the Communications Act limits carriers' use and disclosure of customer proprietary network information (CPNI). In 2024 the FCC fined AT&T, T-Mobile, Verizon and Sprint about $196M over location-data sharing."
+    ],
+    "pixel": [
+     "运营商对客户数据外传更谨慎。",
+     "Carriers are more cautious about sending customer data out."
+    ],
+    "tiktok": [
+     "但 AT&T 和 Verizon 的网站上有 Meta、Snap、Reddit 等 8 到 10 家的标签，所以这一条不能单独解释它们为何没有 TikTok。",
+     "Yet AT&T and Verizon run 8 to 10 vendors including Meta, Snap and Reddit, so this alone does not explain the absence of TikTok."
+    ]
+   },
+   {
+    "name": [
+     "数据安全与所有权",
+     "Data security and ownership"
+    ],
+    "rule": [
+     "司法部数据安全规则（28 CFR 202，2025-04-08 生效）的示例 7 写明：网站通过像素或 SDK 把大量美国敏感个人数据提供给“受关注国家或受涵盖主体所有的社交媒体应用”用于定向广告，属于被禁止的数据经纪。涵盖标识的门槛是 12 个月内超过 10 万名美国人。TikTok 美国合资公司已于 2026-01-22 成立（字节跳动持股 19.9%），但公告写明广告、电商和营销业务仍由 TikTok 全球的美国实体管理。联邦采购条例 52.204-27 禁止承包商在用于联邦合同的设备上使用 TikTok，范围有限，不涉及网页像素。",
+     "Example 7 of the DOJ Data Security Program rule (28 CFR 202, in force 2025-04-08) says a website whose pixels or SDKs give bulk US sensitive personal data to a \"country of concern or covered person-owned social media app\" for targeted advertising engages in prohibited data brokerage. The threshold for covered identifiers is more than 100,000 US persons in 12 months. The TikTok US joint venture closed on 2026-01-22 (ByteDance holds 19.9%), but the announcement says advertising, e-commerce and marketing stay with TikTok global's US entities. FAR 52.204-27 bars contractors from using TikTok on equipment used for federal contracts; its scope is limited and does not cover web pixels."
+    ],
+    "pixel": [
+     "这是唯一只针对 TikTok、不针对 Meta 和 Google 的一类规则。接收像素数据的广告实体是否属于“受涵盖主体”，公开信息无法判断，是法务问题。",
+     "This is the only class of rule that applies to TikTok and not to Meta or Google. Whether the ad entity receiving pixel data is a \"covered person\" cannot be determined from public information and is a question for counsel."
+    ],
+    "tiktok": [
+     "它是大型企业“有 Meta 没有 TikTok”的一个候选解释，本研究无法证实。建议准备一份面向广告主法务的书面说明，讲清数据由哪个实体接收、存放在哪里。",
+     "It is a candidate explanation for large enterprises running Meta but not TikTok, which this study cannot confirm. A written note for advertisers' counsel on which entity receives the data and where it is stored would help."
+    ]
+   },
+   {
+    "name": [
+     "自动高级匹配",
+     "Automatic Advanced Matching"
+    ],
+    "rule": [
+     "开启后，像素会识别页面上的表单字段，把邮箱和手机号在浏览器里哈希后上报。Jscrambler（2026 年 3 月）在部分欧洲零售站点上观察到 TikTok 像素在用户选择之前、以及点击拒绝之后仍在采集。",
+     "When enabled, the pixel detects form fields on the page and reports email and phone after hashing them in the browser. Jscrambler (March 2026) observed the TikTok pixel collecting before a choice was made, and after a reject click, on some European retail sites."
+    ],
+    "pixel": [
+     "广告主如果不清楚自己站点上有哪些表单，就无法评估这项功能采集了什么。",
+     "An advertiser that lacks an inventory of its forms cannot assess what this feature collects."
+    ],
+    "tiktok": [
+     "在受监管行业，默认开启的自动采集会成为不装像素的理由。",
+     "In regulated sectors, automatic capture that is on by default becomes a reason not to install the pixel."
+    ]
+   }
+  ],
+  "posture": [
+   {
+    "site": "sephora",
+    "ev": [
+     "N",
+     "F",
+     "T"
+    ],
+    "load": [
+     "加州出口下没有同意弹窗，TikTok 直接加载。",
+     "No consent banner from a California exit; TikTok loads immediately."
+    ],
+    "optout": [
+     "Adobe Launch 给 Meta 设置了 LDU。容器里没有找到 TikTok 的 LDU，也没有针对 TikTok 的 GPC 判断。 抓包中 Meta 的 9 个请求都带 LDU。",
+     "Adobe Launch sets LDU for Meta. No TikTok LDU and no GPC check for TikTok were found in the container. In the captures all 9 Meta requests carry LDU."
+    ],
+    "note": [
+     "Sephora 的隐私声明称 GPC 或“请勿出售或共享”链接会停止部分第三方追踪。2022 年它因未识别 GPC 被罚 120 万美元。开启 GPC 后首页没有任何广告厂商的请求，TikTok 和 Meta 都是 0。页面上的退出需要提交表单，没有测。",
+     "Sephora's privacy notice says GPC or the Do Not Sell or Share link stops certain third-party trackers. In 2022 it paid $1.2M for not honouring GPC. With GPC on the homepage makes no request to any ad vendor; TikTok and Meta are both zero. The on-page opt-out needs a form and was not tested."
+    ]
+   },
+   {
+    "site": "crocs",
+    "ev": [
+     "N",
+     "F"
+    ],
+    "load": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "optout": [
+     "Tealium 读取浏览器的 GPC 信号并关闭对应的同意类别。Meta 标签有 LDU 逻辑，TikTok 标签没有。 抓包中 14 个 Meta 请求都没有带 LDU，Microsoft 收到了同意状态。",
+     "Tealium reads the browser's GPC signal and switches the consent categories off. The Meta tag has LDU logic; the TikTok tag has none. In the captures none of the 14 Meta requests carries LDU; Microsoft receives a consent state."
+    ],
+    "note": [
+     "开启 GPC 后两个页面都没有任何广告厂商的请求。合规上成立，但 TikTok 和 Meta 对这部分用户一个事件也收不到。横幅上的拒绝没有测成。",
+     "With GPC on neither page makes a request to any ad vendor. That is compliant, but TikTok and Meta receive no event for these users. The banner's reject could not be tested."
+    ]
+   },
+   {
+    "site": "gymshark",
+    "ev": [
+     "N",
+     "F"
+    ],
+    "load": [
+     "OneTrust。TikTok 标签受 C0004 组控制，加州出口下同意前没有任何请求。Meta 在同意前已发事件。",
+     "OneTrust. TikTok tags are gated on group C0004 and send nothing before consent from a California exit. Meta fires before consent."
+    ],
+    "optout": [
+     "发往 mParticle 的事件带同意状态字段。 Google 和 Microsoft 的请求带同意状态。 点击“只接受必要 cookie”后，TikTok 0 个请求，Meta 0 个事件。开启 GPC 而横幅未作答时，商品页 Meta 仍发 ViewContent（不带 LDU），TikTok 为 0。",
+     "Events sent to mParticle carry a consent-state field. Google and Microsoft requests carry a consent state. After Accept only essential cookies, zero TikTok requests and zero Meta events. With GPC on and the banner unanswered, Meta still sends ViewContent on the product page (no LDU) while TikTok sends nothing."
+    ],
+    "note": [
+     "对 TikTok 比对 Meta 更严。原因不明，可能是把欧洲的同意配置沿用到了美国。",
+     "Stricter for TikTok than for Meta. The reason is unknown; a European consent setup may have been carried over to the US."
+    ]
+   },
+   {
+    "site": "fashionnova",
+    "ev": [
+     "N"
+    ],
+    "load": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "optout": [
+     "EdgeTag 端点有 /consent 接口（4 次调用）。",
+     "The EdgeTag endpoint has a /consent route (4 calls)."
+    ],
+    "note": [
+     "同意状态由服务端组件管理，浏览器端看不到它如何影响转发。",
+     "Consent state is managed by the server-side component; how it affects forwarding is not visible from the browser."
+    ]
+   },
+   {
+    "site": "samsung",
+    "ev": [
+     "N",
+     "F"
+    ],
+    "load": [
+     "TrustArc。点 Accept All 之后 TikTok 才加载。",
+     "TrustArc. TikTok loads only after Accept All."
+    ],
+    "optout": [
+     "TikTok SDK 代码里有 holdConsent 和 grantConsent 方法，但站点没有调用。 Meta 的 10 个请求都带 LDU。 只保留必要 cookie 后 TikTok 和 Meta 都是 0；开启 GPC 时站点写入“已识别 GPC”的 cookie，两家也是 0。",
+     "The TikTok SDK code exposes holdConsent and grantConsent, but the site does not call them. All 10 Meta requests carry LDU. After choosing required cookies only, TikTok and Meta are both zero; with GPC on the site writes a GPC-honoured cookie and both are zero as well."
+    ],
+    "note": [
+     "同意前的访问全部丢失，不会在同意后补发。",
+     "Everything before consent is lost and not replayed afterwards."
+    ]
+   },
+   {
+    "site": "statefarm",
+    "ev": [
+     "N"
+    ],
+    "load": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "optout": [
+     "Meta 的 4 个请求中 2 个带 LDU，TikTok 没有隐私字段。 开启 GPC 后两个页面都没有广告厂商的请求，标签管理器也不加载。页面上的退出需要提交表单，没有测。",
+     "Two of 4 Meta requests carry LDU; TikTok gets no privacy field. With GPC on neither page makes a request to any ad vendor and the tag manager does not load. The on-page opt-out needs a form and was not tested."
+    ],
+    "note": [
+     "保险行业。报价流程未测，自动高级匹配是否在报价页开启是需要确认的问题。",
+     "Insurance. The quote flow was not tested; whether Automatic Advanced Matching is on for quote pages needs checking."
+    ]
+   },
+   {
+    "site": "nike",
+    "ev": [
+     "N"
+    ],
+    "load": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "optout": [
+     "Google 同意模式从拒绝变为同意，Microsoft 也收到同意状态；TikTok 没有隐私字段。",
+     "Google consent mode moves from denied to granted and Microsoft receives a consent state too; TikTok gets no privacy field."
+    ],
+    "note": [
+     "只测了首页和商品页。",
+     "Only home and product page tested."
+    ]
+   },
+   {
+    "site": "ulta",
+    "ev": [
+     "N"
+    ],
+    "load": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "optout": [
+     "Pinterest 收到退出类型字段；TikTok 没有隐私字段。 开启 GPC 后 TikTok、Meta、Snap、Pinterest、TTD 都不再加载。但在页面的隐私选项里选择“Reject Non-Functional”并确认后，下一页仍加载了这些标签（单次测试）。",
+     "Pinterest receives an opt-out type field; TikTok gets no privacy field. With GPC on, TikTok, Meta, Snap, Pinterest and TTD no longer load. But after choosing Reject Non-Functional in the on-page privacy choices and confirming, the next page still loaded them (single test)."
+    ],
+    "note": [
+     "只测了首页和品类页。",
+     "Only home and category tested."
+    ]
+   }
+  ],
+  "common": [
+   [
+    "5 个深度站点的容器中，没有一个调用像素的同意模式（holdConsent、grantConsent、revokeConsent），也没有一个给 TikTok 设置 LDU。Meta 的请求在 Sephora、Samsung、State Farm 带 LDU；Crocs 的容器有 Meta 的 LDU 逻辑，但请求里没有带。",
+    "None of the five deep-dive containers calls the pixel's consent mode (holdConsent, grantConsent, revokeConsent), and none sets LDU for TikTok. Meta requests carry LDU on Sephora, Samsung and State Farm; Crocs's container has LDU logic for Meta, but its requests do not carry it."
+   ],
+   [
+    "美国多数州是“可退出”制度，不点同意就加载像素本身不违法。风险在两处：加州 CIPA 诉讼针对同意前的采集；州隐私法要求识别 GPC 等退出信号。",
+    "Most US states use an opt-out regime, so loading a pixel without a consent click is not unlawful in itself. The risk sits in two places: California CIPA suits target collection before consent, and state privacy laws require honouring opt-out signals such as GPC."
+   ],
+   [
+    "条件测试在 6 个站点上开启了 GPC，TikTok 的请求全部为 0。Sephora、Crocs、State Farm、Ulta 平时不点同意就加载像素，开启 GPC 后不再加载广告标签。所以这些站点对退出用户的处理是整体不发送，而不是带标记发送。页面上的退出流程只测成 3 个站点：Gymshark 和 Samsung 有效，Ulta 在单次测试中无效；Sephora、State Farm、Crocs 没有测。",
+    "The condition tests switched on GPC on six sites, and TikTok requests are zero on all of them. Sephora, Crocs, State Farm and Ulta normally load the pixel without a consent click; with GPC on they stop loading ad tags. These sites therefore handle opted-out users by not sending at all rather than by sending with a flag. The on-page opt-out was completed on three sites only: it works on Gymshark and Samsung and did not work on Ulta in a single test; Sephora, State Farm and Crocs were not tested."
+   ],
+   [
+    "像素的自动采集范围本身是一个合规话题。SDK 自动上报页面结构化数据、点击元素的文字和表单状态，并在 Crocs 上读取了 GTM 数据层。Disconnect 和 BBC 在 2026 年 2 月报道了这次像素更新，并点名了开启自动高级匹配的健康类网站。TikTok 的回应是：像素是行业通行做法，网站对配置负责，禁止传输敏感数据。TikTok 帮助中心建议金融、医疗等受监管行业使用手动高级匹配。",
+    "The pixel's automatic collection is a compliance topic in its own right. The SDK reports page structured data, the text of clicked elements and form state by itself, and on Crocs it read the GTM data layer. Disconnect and the BBC reported on this pixel update in February 2026 and named health sites with automatic Advanced Matching on. TikTok's response was that pixels are industry standard, sites are responsible for configuration, and sending sensitive data is prohibited. TikTok's help centre recommends manual Advanced Matching for regulated industries such as financial services and healthcare."
+   ]
+  ],
+  "absent": [
+   {
+    "group": [
+     "自有闭环的零售商",
+     "Retailers with their own closed loop"
+    ],
+    "sites": [
+     "amazon",
+     "walmart",
+     "target"
+    ],
+    "seen": [
+     "Amazon 只有自家广告系统；Walmart 只有 Criteo 和自有标签；Target 只有 Google。 过去一年 Walmart 205 次、Target 161 次公开扫描（含商品页）都没有 TikTok；Amazon 6602 次中 9 次，在商品页。",
+     "Amazon runs only its own ad system; Walmart only Criteo and first-party tags; Target only Google. In the last year none of 205 Walmart and 161 Target public scans (product pages included) show TikTok; Amazon shows it in 9 of 6,602, on product pages."
+    ],
+    "hyp": [
+     "转化在自有体系内衡量，不向任何社交平台共享购物事件。Amazon 自 2024 年 8 月起可在 TikTok 内直接结账；Walmart Connect 代品牌投放 TikTok 并用自有数据闭环归因。",
+     "Conversions are measured inside their own systems and shopper events are not shared with any social platform. Amazon has offered checkout inside TikTok since August 2024; Walmart Connect runs TikTok campaigns for brands with closed-loop attribution on its own data."
+    ],
+    "test": [
+     "与客户团队确认衡量方式。这类客户需要的是数据合作或洁净室方案，不是像素。",
+     "Confirm the measurement route with account teams. These accounts need a data partnership or clean-room route, not a pixel."
+    ]
+   },
+   {
+    "group": [
+     "电信",
+     "Telecom"
+    ],
+    "sites": [
+     "att",
+     "verizon"
+    ],
+    "seen": [
+     "AT&T 有 8 家、Verizon 有 10 家广告厂商的标签，包括 Meta、Snap、Reddit、Pinterest。AT&T 的自有端点里有 ttclid 和 _ttp 字段（本次为空）。",
+     "AT&T runs 8 and Verizon 10 ad vendors, including Meta, Snap, Reddit and Pinterest. AT&T's first-party endpoint has ttclid and _ttp fields (empty in this capture)."
+    ],
+    "hyp": [
+     "三种可能：只走服务端；针对 TikTok 的内部政策（联邦承包商身份或数据安全审查）；以触达和品牌为目标的投放不需要像素。",
+     "Three possibilities: server-side only; an internal policy specific to TikTok (federal-contractor status or a data-security review); or reach and brand buying that needs no pixel."
+    ],
+    "test": [
+     "查看事件管理工具中是否有 Events API 事件，并直接询问客户。",
+     "Check Events Manager for Events API events and ask the account directly."
+    ]
+   },
+   {
+    "group": [
+     "保险与金融",
+     "Insurance and finance"
+    ],
+    "sites": [
+     "libertymutual",
+     "capitalone"
+    ],
+    "seen": [
+     "Liberty Mutual 有 Meta、Google、Snap、TTD、Amazon 五家；Capital One 只有 Google。同行业的 State Farm 有 TikTok 像素。",
+     "Liberty Mutual runs Meta, Google, Snap, TTD and Amazon; Capital One runs Google only. State Farm, in the same sector, has the TikTok pixel."
+    ],
+    "hyp": [
+     "以品牌投放为主；对报价和申请表单上的像素持谨慎态度；或针对 TikTok 的审查。",
+     "Mostly brand buying; caution about pixels on quote and application forms; or a TikTok-specific review."
+    ],
+    "test": [
+     "以 State Farm 的做法为参照，提供受监管行业的接入方案后再推进。",
+     "Use State Farm as the reference and approach them with a regulated-sector setup."
+    ]
+   },
+   {
+    "group": [
+     "以应用为主",
+     "App-first"
+    ],
+    "sites": [
+     "uber",
+     "doordash",
+     "supercell",
+     "temu",
+     "shein"
+    ],
+    "seen": [
+     "Uber 有 Meta、Google、Microsoft、TTD，页面上有一个空的 ttq 对象。DoorDash、Temu、Shein 扫描被拦；公开扫描中 DoorDash 229 次有 136 次见到 TikTok，Temu 和 Shein 为 0。 扩大到所有被扫描的页面后，DoorDash 的像素集中在商家招募页，Uber 的在登录流程和个别业务页。",
+     "Uber runs Meta, Google, Microsoft and TTD and has an empty ttq object on the page. DoorDash, Temu and Shein blocked the scan; public scans show TikTok in 136 of 229 DoorDash scans and in none for Temu and Shein. Across all scanned pages, DoorDash's pixel is concentrated on merchant-acquisition pages and Uber's in the sign-in flow and a few business pages."
+    ],
+    "hyp": [
+     "转化发生在应用里，通过应用 SDK 和第三方归因平台衡量，网页像素是次要的。",
+     "Conversions happen in the app and are measured through the app SDK and a mobile measurement partner; the web pixel is secondary."
+    ],
+    "test": [
+     "确认应用事件接入状态；网页像素只对网页下单的场景有意义。",
+     "Confirm the app-event setup; a web pixel matters only where orders happen on the web."
+    ]
+   },
+   {
+    "group": [
+     "医药与儿童",
+     "Pharma and children"
+    ],
+    "sites": [
+     "keytruda",
+     "lego",
+     "disneyplus"
+    ],
+    "seen": [
+     "Keytruda 只有 GTM；Lego 只有 Adobe Launch；Disney+ 扫描被拦，公开扫描 78 次中 11 次见到 TikTok。",
+     "Keytruda has GTM only; Lego has Adobe Launch only; Disney+ blocked the scan, and 11 of 78 public scans show TikTok."
+    ],
+    "hyp": [
+     "健康数据法规和儿童隐私规则使第三方广告像素的风险高于收益。",
+     "Health-data laws and children's privacy rules make third-party ad pixels riskier than they are worth."
+    ],
+    "test": [
+     "不建议按标准像素方案推进。",
+     "Do not push the standard pixel setup."
+    ]
+   },
+   {
+    "group": [
+     "首页没有任何社交像素",
+     "No social pixel on the homepage"
+    ],
+    "sites": [
+     "apple",
+     "adobe",
+     "dollartree",
+     "mcdonalds"
+    ],
+    "seen": [
+     "Apple、Dollar Tree 没有广告标签；McDonald's 只有 Google。Adobe 在我们的抓包中没有广告标签，但过去一年 19% 的第三方扫描（672/3538）见到了 TikTok，包括首页。",
+     "Apple and Dollar Tree have no ad tags; McDonald's has Google only. Adobe showed no ad tags in our capture, but 19% of third-party scans in the last year (672/3,538) show TikTok, the homepage included."
+    ],
+    "hyp": [
+     "品牌政策，或投放以品牌曝光为目标。标签也可能只放在活动落地页上。",
+     "Brand policy, or awareness buying. Tags may also sit only on campaign landing pages."
+    ],
+    "test": [
+     "扫描实际的广告落地页。",
+     "Scan the actual ad landing pages."
+    ]
+   }
+  ]
+ }
+}

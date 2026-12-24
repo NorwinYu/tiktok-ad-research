@@ -1,0 +1,13 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-s4-pdp-landing-b.har  entries=174  landing=https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_so  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:19:30.747 meta       ViewContent                  1263319854288554       200 4983738d-3c14-4a2b-9b3a-94…  | {"cd[utm_medium]": "paid_social", "cd[utm_campaign]": "se_research_test", "cd[utm_source]": "tiktok", "cd[stor…
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'meta': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-s4-pdp-landing-b.events.json

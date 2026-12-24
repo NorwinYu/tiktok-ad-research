@@ -1,0 +1,38 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/att.com/r2-s2-deeper.har  entries=363  landing=https://www.att.com/plans/wireless/  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:50:12.794 google_ads page_view                    None                   200 None                        | 
+16:50:12.795 snap       PAGE_VIEW                    4dbb00a6-3fa0-46e7-ad5… 200 40512543086421778043434267…  | 
+16:50:12.795 pinterest  lead                         2617006558156          200 None                        | 
+16:50:12.795 pinterest  pagevisit                    2617006558156          200 None                        | 
+16:50:12.795 pinterest  pagevisit                    2612771419701          200 None                        | 
+16:50:12.795 snap       PAGE_VIEW                    1c65aa6b-bc1a-414a-9ef… 200 40512543086421778043434267…  | 
+16:50:12.795 snap       PAGE_VIEW                    94d83373-73a7-4d9a-872… 200 40512543086421778043434267…  | 
+16:50:12.795 reddit     PageVisit                    t2_3hc2ryxv            200 40512543086421778043434267…  | {"m.conversionId": "40512543086421778043434267270750506934"}
+16:50:12.795 reddit     PageVisit                    a2_f6y1q8tou1cf        200 40512543086421778043434267…  | {"m.conversionId": "40512543086421778043434267270750506934"}
+16:50:12.795 reddit     ViewContent                  t2_3hc2ryxv            200 40512543086421778043434267…  | {"m.conversionId": "40512543086421778043434267270750506934"}
+16:50:14.913 floodlight None/None                    None                     0 None                        | 
+16:50:14.918 google_ads page_view                    DC-6100125             200 None                        | 
+16:50:15.224 google_ads gtag.config                  1049001539             200 None                        | {"data": "event=gtag.config"}
+16:50:15.235 google_ads page_view                    AW-1049001539          200 None                        | 
+16:50:15.236 google_ads page_view                    1049001539             200 GG_977715334.1797958215     | {"label": "DRreCOvugdQDEMP8mfQD", "data": "event=gtag.config", "ecsid": "417127061.1797958215"}
+16:50:15.237 google_ads page_view                    1049001539             200 GG_1658791544.1797958215    | {"label": "uugACOLugdQDEMP8mfQD", "data": "event=gtag.config", "ecsid": "417127061.1797958215"}
+16:50:15.238 google_ads conversion                   1049001539             200 GG_572590307.1797958215     | {"label": "jURQCOiVitQDEMP8mfQD", "data": "event=conversion", "ecsid": "417127061.1797958215"}
+16:50:15.238 google_ads conversion                   1049001539             200 GG_1052973716.1797958215    | {"label": "JsbSCKHm2_0BEMP8mfQD", "data": "event=conversion;loggedIn=(not set);customerType=;pageType-hit=Sale…
+16:50:15.788 google_ads page_view                    DC-6143919             200 None                        | 
+16:50:15.832 google_ads gtag.config                  1036745755             200 None                        | {"data": "event=gtag.config"}
+16:50:15.838 google_ads page_view                    AW-1036745755          200 None                        | 
+16:50:16.471 google_ads page_view                    1049001539               0 None                        | {"label": "DRreCOvugdQDEMP8mfQD", "data": "event=gtag.config", "ecsid": "417127061.1797958215"}
+16:50:16.477 google_ads conversion                   1049001539               0 None                        | {"label": "jURQCOiVitQDEMP8mfQD", "data": "event=conversion", "ecsid": "417127061.1797958215"}
+16:50:20.436 microsoft  pageLoad                     18003891               204 None                        | 
+16:50:20.436 microsoft  page_view                    18003891               204 None                        | {"ec": "DSUNK---", "el": "UF Plans Wireless Pg"}
+16:50:25.372 meta       PageView                     263973384029222        200 40512543086421778043434267… ["ud[external_id]"] | {"cd[customerType]": "CONS", "cd[flowCode]": "DSUNK", "cd[language]": "", "cd[liabilitytype]": "CONS", "cd[fri…
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 35, 'snap': 3, 'pinterest': 3, 'reddit': 3, 'amazon_ads': 2, 'ttd': 3, 'floodlight': 6, 'microsoft': 2, 'meta': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/att.com/r2-s2-deeper.events.json

@@ -1,0 +1,22 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-x-consent-accept.har  entries=44  landing=https://www.google.com/rmkt/collect/823557903/?random=1797952911670&cv=11&fst=1797952911670&fmt=8&bg=ffffff&guid=ON&asyn  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 0)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:21:51.672 google_ads remarketing                  823557903                0 None                        | {"data": "ads_data_redaction=false"}
+15:21:51.675 google_ads remarketing                  933026149                0 None                        | {"data": "ads_data_redaction=false"}
+15:21:51.680 ga4        None                         G-PQJ0N2K1QF             0 None                        | 
+15:21:51.688 google_ads consent_update               None                   200 None                        | 
+15:21:51.695 meta       SubscribedButtonClick        1263319854288554       200 None                        | {"cd[buttonFeatures]": "{\"classList\":\"\",\"destination\":\"\",\"id\":\"onetrust-accept-btn-handler\",\"imag…
+15:21:53.451 reddit     None                         None                   200 None                        | 
+15:21:53.453 reddit     PageVisit                    t2_av89e34j            200 c70adf71-d66a-4c31-ae64-84…  | 
+15:21:53.453 reddit     ViewContent                  t2_av89e34j            200 592f387463e34cf700ec7f0190…  | {"m.products": "[{\"id\":\"6806739714250\",\"name\":\"cosy luxe cuffed joggers\",\"category\":\"mens>apparel>p…
+15:21:54.772 meta       PageView                     1263319854288554         0 None                        | 
+15:21:54.773 meta       PageView                     293240424340622          0 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'ttd': 3, 'amazon_ads': 1, 'google_ads': 5, 'ga4': 1, 'meta': 3, 'reddit': 3}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-x-consent-accept.events.json

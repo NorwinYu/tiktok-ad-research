@@ -1,0 +1,23 @@
+done amazon   547124 "{\"title\":\"Amazon.com. Spend less. Smile more.\",\"url\":\"https://www.amazon.com/\",\"ttqType\":\"undefined\",\"cook
+done walmart   958082 "{\"title\":\"Walmart | Save Money. Live better.\",\"url\":\"https://www.walmart.com/\",\"ttqType\":\"undefined\",\"cook
+done target   362129 "{\"title\":\"Target : Expect More. Pay Less.\",\"url\":\"https://www.target.com/\",\"ttqType\":\"undefined\",\"cookies\
+done vinted    86325 "{\"title\":\"Vinted\",\"url\":\"https://www.vinted.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"\"],\"globals\":{\"f
+done dollartree   334934 "{\"title\":\"Glass Vases, Party Supplies, Cleaning & More\",\"url\":\"https://www.dollartree.com/\",\"ttqType\":\"undef
+done ulta     5398 "{\"title\":\"Access Denied\",\"url\":\"https://www.ulta.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"__ruid\",\"X_UL
+done lego   195695 "{\"title\":\"Home | Official LEGO® Shop US\",\"url\":\"https://www.lego.com/en-us?age-gate=grown_up\",\"ttqType\":\"un
+done apple    95172 "{\"title\":\"Apple\",\"url\":\"https://www.apple.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"geo\",\"s_fid\",\"s_cc
+done heb    42869 "{\"title\":\"\",\"url\":\"https://www.heb.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"incap_ses_448_2302070\",\"ree
+done samsung  2072873 "{\"title\":\"Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\",\"url\":\"https://www.samsung
+done shein    11541 "{\"title\":\"outOfService\",\"url\":\"https://us.shein.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"\"],\"globals\":
+done temu   277719 "{\"title\":\"Temu | 没有互联网连接\",\"url\":\"https://www.temu.com/bgn_no_access.html?refer_page_name=home&refe
+done nike   276555 "{\"title\":\"Page not found. Nike.com\",\"url\":\"https://www.nike.com/us/\",\"ttqType\":\"undefined\",\"cookies\":[\"g
+done wayfair    43649 "{\"title\":\"Access to this page has been denied\",\"url\":\"https://www.wayfair.com/\",\"ttqType\":\"undefined\",\"coo
+done hellofresh   228505 "{\"title\":\"请稍候…\",\"url\":\"https://www.hellofresh.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"\"],\"glob
+done libertymutual   169904 "{\"title\":\"Liberty Mutual | Trusted Insurance for Over 100 Years\",\"url\":\"https://www.libertymutual.com/\",\"ttqTy
+done allstate   169825 "{\"title\":\"Allstate Insurance Company\",\"url\":\"https://www.allstate.com/\",\"ttqType\":\"undefined\",\"cookies\":[
+done capitalone   510545 "{\"title\":\"Capital One | Credit Cards, Checking, Savings & Auto Loans\",\"url\":\"https://www.capitalone.com/\",\"ttq
+done statefarm     8703 "{\"title\":\"\",\"url\":\"https://www.statefarm.com/\",\"ttqType\":\"undefined\",\"cookies\":[\"\"],\"globals\":{\"fbq\
+scan_sites.sh: line 45:   480 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' 60 agent-browser open "$url" > "$name.home.open.txt" 2>&1
+scan_sites.sh: line 45:   509 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' 20 agent-browser eval "$(cat state.js)" > "$name.home.state.txt" 2>&1
+done adobe     1252 
+scan_sites.sh: line 45:   523 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV' 60 agent-browser open "$url" > "$name.home.open.txt" 2>&1

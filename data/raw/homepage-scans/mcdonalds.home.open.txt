@@ -1,0 +1,3 @@
+[agent-browser] launched browser
+✓ McDonald's: Burgers, Fries & More. Quality Ingredients.
+  https://www.mcdonalds.com/us/en-us.html

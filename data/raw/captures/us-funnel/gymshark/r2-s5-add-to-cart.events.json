@@ -1,0 +1,139 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953827237-1179840548105",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:37:07.237Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 11
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::710007.2.1053.780::709604.3.318"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 1,
+     "st": 1
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 1,
+     "st": 1
+    }
+   }
+  },
+  "time": "15:37:07.237",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

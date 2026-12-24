@@ -1,0 +1,27 @@
+{
+  "domain": "us.shein.com",
+  "url": "https://www.us.shein.com/",
+  "collected": "2026-12-22T11:54:27.052Z",
+  "status": "error",
+  "title": "",
+  "noconsent": {
+    "tiktok": false,
+    "meta": false,
+    "google_ads": false,
+    "google_cm": false,
+    "pinterest": false,
+    "snapchat": false,
+    "reddit": false,
+    "microsoft": false,
+    "x": false,
+    "linkedin": false,
+    "criteo": false,
+    "ttd": false,
+    "amazon_ads": false,
+    "gtm": false,
+    "adobe_launch": false,
+    "tealium": false
+  },
+  "consent": {},
+  "note": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.us.shein.com/\nCall log:\n  - navigating to \"https://www.us.shein.com/\", waiting until \"domcontentload"
+}

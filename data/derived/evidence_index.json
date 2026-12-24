@@ -1,0 +1,210 @@
+[
+ {
+  "id": "E01",
+  "stated": "2.2.1 x8",
+  "got": "2.2.1 x8",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "context.library.version in every TikTok payload"
+ },
+ {
+  "id": "E02",
+  "stated": "8/8, 8/8",
+  "got": "8/8, 8/8",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "sites whose TikTok payloads include EngagedSession, LandingPageView"
+ },
+ {
+  "id": "E03",
+  "stated": "crocs gymshark samsung sephora statefarm ulta",
+  "got": "crocs gymshark samsung sephora statefarm ulta",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "sites with a Metadata action on /api/v2/pixel/act"
+ },
+ {
+  "id": "E04",
+  "stated": "0/8",
+  "got": "0/8",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "any key matching consent, limited_data, ldu, gpc, opt_out, privacy in TikTok payloads"
+ },
+ {
+  "id": "E05",
+  "stated": "sephora 9/9, samsung 10/10, statefarm 2/4, att 3/3, crocs 0/13",
+  "got": "sephora 9/9, samsung 10/10, statefarm 2/4, att 3/3, crocs 0/13",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "facebook.com/tr events whose dpo parameter contains LDU"
+ },
+ {
+  "id": "E06",
+  "stated": "sephora 9/9, crocs 13/13, fashionnova 6/6, nike 3/3, samsung 8/10, ulta 3/3, statefarm 2/4, att 3/3, gymshark 11/40",
+  "got": "sephora 9/9, crocs 13/13, fashionnova 6/6, nike 3/3, samsung 8/10, ulta 3/3, statefarm 2/4, att 3/3, gymshark 11/40",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "facebook.com/tr events with an eid parameter"
+ },
+ {
+  "id": "E07",
+  "stated": "sephora 5/8, crocs 11/11, fashionnova 4/4, nike 1/3, gymshark 0/12, samsung 0/2, statefarm 0/2, ulta 0/3",
+  "got": "sephora 5/8, crocs 11/11, fashionnova 4/4, nike 1/3, gymshark 0/12, samsung 0/2, statefarm 0/2, ulta 0/3",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "site-configured TikTok events (SDK-generated ones excluded) with event_id"
+ },
+ {
+  "id": "E08",
+  "stated": "22 (10 on the event endpoint)",
+  "got": "22 (10 on the event endpoint)",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/gymshark/*.har",
+  "how": "TikTok payloads whose raw_email diagnostic label is valid with a domain_typo flag"
+ },
+ {
+  "id": "E09",
+  "stated": "s4-pdp s5-add-to-cart s6-cart s7-checkout-start",
+  "got": "s4-pdp s5-add-to-cart s6-cart s7-checkout-start",
+  "ok": true,
+  "src": "data/raw/captures/local-calls/sephora/*.calls.json",
+  "how": "logged ttq.identify calls whose external_id equals SHA-256 of the empty string"
+ },
+ {
+  "id": "E10",
+  "stated": "0 identifiers in 8 events",
+  "got": "0 identifiers in 8 events",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/sephora/*.har",
+  "how": "email, phone or external_id in context.user of site events (US captures)"
+ },
+ {
+  "id": "E11",
+  "stated": "7/7",
+  "got": "7/7",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/crocs/*.har",
+  "how": "captures with a ga_data_detected monitor message, out of captures with a TikTok Pageview"
+ },
+ {
+  "id": "E12",
+  "stated": "crocs Tealium, ulta Tealium, fashionnova Blotout",
+  "got": "crocs Tealium, ulta Tealium, fashionnova Blotout",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "partner field in TikTok payloads"
+ },
+ {
+  "id": "E13",
+  "stated": "crocs 13, fashionnova 6, att 3, verizon 8",
+  "got": "crocs 13, fashionnova 6, att 3, verizon 8",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "facebook.com/tr events with a 64-hex ud[external_id]"
+ },
+ {
+  "id": "E14",
+  "stated": "crocs 7 loads 13.2 to 54.1 median 42.3, statefarm 37.7",
+  "got": "crocs 7 loads 13.2 to 54.1 median 42.3, statefarm 37.7",
+  "ok": true,
+  "src": "data/raw/captures/us-funnel/<site>/*.har",
+  "how": "time_to_navigation_start in /api/v2/monitor, seconds, one value per capture"
+ },
+ {
+  "id": "E15",
+  "stated": "tiktok 9/24, meta 13/24, google 15/24",
+  "got": "tiktok 9/24, meta 13/24, google 15/24",
+  "ok": true,
+  "src": "report/merge.py",
+  "how": "sites with the vendor among completely scanned sites"
+ },
+ {
+  "id": "E16",
+  "stated": "3/17 of 22",
+  "got": "3/17 of 22",
+  "ok": true,
+  "src": "report/merge.py",
+  "how": "top-25 sites with a captured TikTok pixel among completely scanned top-25 sites"
+ },
+ {
+  "id": "E17",
+  "stated": "adobe 672/3538, doordash 136/229, samsung 90/715, disneyplus 11/78, walmart 0/205, target 0/161, verizon 0/155, capitalone 0/146",
+  "got": "adobe 672/3538, doordash 136/229, samsung 90/715, disneyplus 11/78, walmart 0/205, target 0/161, verizon 0/155, capitalone 0/146",
+  "ok": true,
+  "src": "data/derived/urlscan_landing.json",
+  "how": "urlscan.io search API, last 365 days, page.apexDomain"
+ },
+ {
+  "id": "E18",
+  "stated": "24/106",
+  "got": "24/106",
+  "ok": true,
+  "src": "data/derived/urlscan_landing.json",
+  "how": "urlscan.io pages with ttclid in the URL, last 365 days, with a TikTok request"
+ },
+ {
+  "id": "E19",
+  "stated": "landing 27/27, next page 25/25, cookies 8/8, mode 18/18",
+  "got": "landing 27/27, next page 25/25, cookies 8/8, mode 18/18",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "TikTok events whose context.ad.callback starts with the test click id; _ttp and ttclid cookies after the second step; iPhone user agent and 390 px viewport in every r3-m step"
+ },
+ {
+  "id": "E20",
+  "stated": "valid 12/12, blocked: sephora 2-deep, TikTok requests 0, Meta: gymshark ViewContent no LDU",
+  "got": "valid 12/12, blocked: sephora 2-deep, TikTok requests 0, Meta: gymshark ViewContent no LDU",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "r3-gpc captures with navigator.globalPrivacyControl true and Sec-GPC request headers; requests to TikTok hosts; facebook.com/tr events"
+ },
+ {
+  "id": "E21",
+  "stated": "sephora 4, crocs 5, statefarm 5, ulta 4, gymshark 0, samsung 0",
+  "got": "sephora 4, crocs 5, statefarm 5, ulta 4, gymshark 0, samsung 0",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "TikTok events on the same landing page without GPC and before any consent click (r3-rej-1-land)"
+ },
+ {
+  "id": "E22",
+  "stated": "gymshark 0 TikTok requests 0 Meta events, samsung 0 TikTok requests 0 Meta events; ulta 2 receipts with 2 OPT_OUT each, then TikTok Pageview Metadata, Meta PageView no LDU",
+  "got": "gymshark 0 TikTok requests 0 Meta events, samsung 0 TikTok requests 0 Meta events; ulta 2 receipts with 2 OPT_OUT each, then TikTok Pageview Metadata, Meta PageView no LDU",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "captures after the reject click and on the next page; OneTrust consent receipts posted during the Ulta opt-out; events on the next page"
+ },
+ {
+  "id": "E23",
+  "stated": "nike 1/1: Pageview ViewContent | Meta PageView ViewContent; statefarm 1/1: Pageview | Meta PageView; ulta 1/1: Pageview | Meta PageView; samsung 1/1: Pageview | Meta Lead PageView ViewContent",
+  "got": "nike 1/1: Pageview ViewContent | Meta PageView ViewContent; statefarm 1/1: Pageview | Meta PageView; ulta 1/1: Pageview | Meta PageView; samsung 1/1: Pageview | Meta Lead PageView ViewContent",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "distinct TikTok event lists over three fresh sessions (first page / second page), and the site-configured TikTok events against Meta events on the second page"
+ },
+ {
+  "id": "E24",
+  "stated": "38 loads, TikTok median 41.8, Meta median 39.9, TikTok 3 s or more later in 13, Meta in 0",
+  "got": "38 loads, TikTok median 41.8, Meta median 39.9, TikTok 3 s or more later in 13, Meta in 0",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "seconds from the first request of the capture to the first TikTok /pixel event and the first Meta /tr event, full page loads without GPC"
+ },
+ {
+  "id": "E25",
+  "stated": "ulta: Reject Non-Functional; Confirm My Choices | sephora: Your Privacy Choices | statefarm: Do Not Sell or Share My PersonalInformation",
+  "got": "ulta: Reject Non-Functional; Confirm My Choices | sephora: Your Privacy Choices | statefarm: Do Not Sell or Share My PersonalInformation",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "inner_text of the element in automatic Click events sent to TikTok while the opt-out controls were clicked"
+ },
+ {
+  "id": "E26",
+  "stated": "0/8 sites, 152 events",
+  "got": "0/8 sites, 152 events",
+  "ok": true,
+  "src": "data/raw/captures/us-conditions/<site>/*.har",
+  "how": "any key matching consent, limited_data, ldu, gpc, opt_out, privacy in the TikTok payloads of the condition tests"
+ }
+]

@@ -1,0 +1,1838 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:33.551",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17936534270/?random=1798041393546&cv=11&fst=1798041393546&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20cz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:33.551",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17936534270/?random=1798041393546&cv=11&fst=1798041393546&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13l3l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:33.552",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty&tid=AW-17936534270&en=page_view&dl=https%3A%2F%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.249",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:34.281",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1063988350/?random=1798041394270&cv=11&fst=1798041394270&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:34.281",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1063988350/?random=1798041394270&cv=11&fst=1798041394270&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13l3l3l3l",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:56:34.286",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1063988350/?random=1798041394282&cv=11&fst=1798041394282&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd88",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:56:34.286",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1063988350/?random=1798041394282&cv=11&fst=1798041394282&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd885171220xecxf4&gcd=13l3l3l3l1l",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:34.308",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/992679742/?random=1798041394298&cv=11&fst=1798041394298&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2v870056927za20cz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:34.308",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/992679742/?random=1798041394298&cv=11&fst=1798041394298&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2v870056927za20czd870056927xecxf4&gcd=13l3l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.311",
+  "status": 0,
+  "url": "https://4728858.fls.doubleclick.net/activityi;src=4728858;type=ultat0;cat=fy2020;u1=;u2=;u4=;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=5804281569645.529?",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:56:34.325",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16956474286/?random=1798041394317&cv=11&fst=1798041394317&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20c",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:56:34.325",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16956474286/?random=1798041394317&cv=11&fst=1798041394317&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20czd9220456603xecxf4&gcd=13l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.354",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty&tid=AW-1063988350&en=page_view&dl=https%3A%2F%2Fw",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": null,
+  "account": "4025993",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.354",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=4025993&Ver=2&_rnd=0.9423924374776196",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.354",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty&tid=AW-992679742&en=page_view&dl=https%3A%2F%2Fw",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.355",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty&tid=AW-16956474286&en=page_view&dl=https%3A%2F%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "17936534270",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:34.418",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17936534270/?random=1798041393546&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:34.512",
+  "status": 200,
+  "url": "https://4728858.fls.doubleclick.net/activityi;dc_pre=CJOU_JTy6ZgDFWMovAEdW1gPqA;src=4728858;type=ultat0;cat=fy2020;u1=;u2=;u4=;EuPoliticalAdsDeclaration=DOES_NOT_CONTAIN_EU_POLITICAL_ADS;ord=580428156",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:38.817",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1063988350/?random=1798041394270&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v885171220za20czd885171220xecxf4&gcd=13",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1063988350",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:56:38.819",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1063988350/?random=1798041394282&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v885171220za204zd885171220xecxf4&gcd=13l3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:39.240",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.289",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=9596862;type=brows0;cat=ulta-002;rcb=3;ord=9283137602831;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;u5=;u9=;u10=;",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.290",
+  "status": 0,
+  "url": "https://9596862.fls.doubleclick.net/activityi;src=9596862;type=brows0;cat=ulta-002;rcb=3;ord=9283137602831;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;u5=",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.292",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=9596862;type=brows0;cat=ulta-0;rcb=3;ord=9732619743519;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;u15=null;u18=a2",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.293",
+  "status": 0,
+  "url": "https://9596862.fls.doubleclick.net/activityi;src=9596862;type=brows0;cat=ulta-0;rcb=3;ord=9732619743519;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;u15=n",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-9596862",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.297",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%2C%20Perfume%20%26%20Cologne%20%7C%20Ulta%20Beauty&tid=DC-9596862&en=page_view&dl=https%3A%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.300",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.421",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_2rdfd0ht/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_2rdfd0ht",
+  "event_id": "6e01dfb8-4d06-4464-854f-3b5ac6f7ed17",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.424",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_2rdfd0ht&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.494",
+  "status": 200,
+  "url": "https://9596862.fls.doubleclick.net/activityi;dc_pre=CL2T6Zfy6ZgDFZuF7gEd_eUImw;src=9596862;type=brows0;cat=ulta-0;rcb=3;ord=9732619743519;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:40.501",
+  "status": 200,
+  "url": "https://9596862.fls.doubleclick.net/activityi;dc_pre=CNaM6Zfy6ZgDFfSd7gEdmBIqpg;src=9596862;type=brows0;cat=ulta-002;rcb=3;ord=9283137602831;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ult",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4675007",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:42.930",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%2C%20Perfume%20%26%20Cologne%20%7C%20Ulta%20Beauty&tid=DC-4675007&en=page_view&dl=https%3A%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-1957541",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:43.665",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%2C%20Perfume%20%26%20Cologne%20%7C%20Ulta%20Beauty&tid=DC-1957541&en=page_view&dl=https%3A%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:44.237",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "992679742",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:44.256",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/992679742/?random=1798041394298&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2v870056927za20czd870056927xecxf4&gcd=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:44.260",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16956474286",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:56:44.477",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16956474286/?random=1798041394317&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9220456603za20czd9220456603xecxf4&gcd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4728858",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:45.387",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%2C%20Perfume%20%26%20Cologne%20%7C%20Ulta%20Beauty&tid=DC-4728858&en=page_view&dl=https%3A%2F",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.092",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultafl;cat=ultauniv;rcb=18;ord=7862005667593;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;u10=;u11=;u",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.093",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultafl;cat=ultauniv;rcb=18;ord=7862005667593;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall;",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.095",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=951748011935;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chr",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.097",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=951748011935;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goo",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.098",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9564422946210;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.099",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9564422946210;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.101",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=161517159017;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chr",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.102",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=161517159017;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goo",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.104",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3649270107304;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.105",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3649270107304;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.107",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9801934267911;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.108",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9801934267911;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-14666520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.109",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=1317399774.1798041315&dt=Shop%20All%20Fragrance%2C%20Perfume%20%26%20Cologne%20%7C%20Ulta%20Beauty&tid=DC-14666520&en=page_view&dl=https%3A%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.299",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CJK6y5ry6ZgDFfLm_QUdIao6Dw;src=14666520;type=ultafl;cat=ultauniv;rcb=18;ord=7862005667593;npa=0;auiddc=1317399774.1798041315;u1=https%3A%2F%2Fwww.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.300",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CNjJy5ry6ZgDFYic7gEddPQvew;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9564422946210;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.316",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CMC_y5ry6ZgDFQCs7gEd3h0cDg;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=951748011935;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiY",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.317",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CJbRy5ry6ZgDFceV7gEdUPIyQQ;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=161517159017;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiY",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.333",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CKS1zZry6ZgDFUbjfwQd6jUjKg;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3649270107304;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.349",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CLXdzZry6ZgDFTjVfwQdUasPjA;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=9801934267911;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.703",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=201543178663;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Chr",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.706",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=201543178663;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Goo",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.725",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=7234078523003;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.726",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=7234078523003;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.743",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=8915369962578;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.744",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=8915369962578;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.763",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=5980864445435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.765",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=5980864445435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.780",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3693712048332;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.782",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3693712048332;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.797",
+  "status": 200,
+  "url": "https://ad.doubleclick.net/activity;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=1577407095435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Google%2520Ch",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:46.798",
+  "status": 0,
+  "url": "https://14666520.fls.doubleclick.net/activityi;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=1577407095435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiYj.dNWVlNT;uaa=arm;uab=64;uafvl=Go",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.088",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CImu8Jry6ZgDFV8TvAEd6PsGcQ;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=201543178663;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZiY",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.088",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CL_m8Zry6ZgDFfQxRAgddxISrg;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=7234078523003;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.088",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CNTl8pry6ZgDFYuV7gEdPjUIHQ;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=8915369962578;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.089",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CPWL9Jry6ZgDFbYYRAgdoIYb0Q;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=5980864445435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.089",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CKKC9Zry6ZgDFQb6uAgd26k7ew;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=3693712048332;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:47.089",
+  "status": 200,
+  "url": "https://14666520.fls.doubleclick.net/activityi;dc_pre=CLCD9pry6ZgDFeIG7wId6BYM6A;src=14666520;type=ultasale;cat=131277289;rcb=18;ord=1577407095435;npa=0;auiddc=1317399774.1798041315;gdid=dYmQxMT.dYzZi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2620892613526",
+  "event_id": null,
+  "user_keys": [
+   "country",
+   "np",
+   "opt_out_type",
+   "pin_unauth",
+   "st"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:48.357",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2620892613526&ov=%7B%22page_name%22%3A%22Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty%22%2C%22page_category%22%3A%22%22%7D&pd=%7B%22opt_out_typ",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2620892613526",
+  "event_id": "pin_view_1798041393412_554358155",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "currency": "USD",
+   "event_id": "pin_view_1798041393412_554358155"
+  },
+  "flags": [],
+  "time": "15:56:48.359",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=PageVisit&ed=%7B%22currency%22%3A%22USD%22%2C%22event_id%22%3A%22pin_view_1798041393412_554358155%22%7D&tid=2620892613526&cb=1798041408358&dep=5%2CEVENT_TAGS_ABSEN",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2620892613526",
+  "event_id": null,
+  "user_keys": [
+   "country",
+   "np",
+   "opt_out_type",
+   "pin_unauth",
+   "st"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:48.362",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2620892613526&ov=%7B%22page_name%22%3A%22Shop%20All%20Fragrance%20-%203142%20Products%20%7C%20Ulta%20Beauty%22%2C%22page_category%22%3A%22%22%7D&pd=%7B%22opt_out_type%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798041408428-6185525996214-CQ2N213C77U8BDE394M0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:56:48.428Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.ulta.com/shop/fragrance/all",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce::9kXkXFHqJXmFdPHbecOS-CQ2N213C77U8BDE394M0",
+    "pageview_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce-AKo29.1.0::714ac5a0-fee9-11f1-9755-5e6520c744dd-CQ2N213C77U8BDE394M0",
+    "variation_id": "default",
+    "csid": "1798041343604::butOPR9m34kH0sua7B0O",
+    "page_csid": "1798041343604::GfqBaNi5DJlSI9bSxWQ-",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 14700,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 1200
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 600
+       },
+       {
+        "id": 24,
+        "d": 0
+       },
+       {
+        "id": 6,
+        "d": 11200
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 11800
+       },
+       {
+        "id": 22,
+        "d": 500
+       },
+       {
+        "id": 3,
+        "d": 12500
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.38009.64823::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:56:48.428",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "558224355430197",
+  "event_id": "fcf4f50112ebea2ec1f6243c78cacd0b",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:48.433",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:48.445",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "CQ2N213C77U8BDE394M0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798041408657-6655043565153",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:56:48.657Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599"
+    },
+    "pixel": {
+     "code": "CQ2N213C77U8BDE394M0",
+     "runtime": "1",
+     "codes": "CQ2N213C77U8BDE394M0"
+    },
+    "page": {
+     "url": "https://www.ulta.com/shop/fragrance/all",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce::9kXkXFHqJXmFdPHbecOS",
+    "pageview_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce-AKo29.1.0::714ac5a0-fee9-11f1-9755-5e6520c744dd",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798041343604::butOPR9m34kH0sua7B0O",
+      "page_csid": "1798041343604::GfqBaNi5DJlSI9bSxWQ-",
+      "csct": 1,
+      "pixel_code": "CQ2N213C77U8BDE394M0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 800,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.38009.64823::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:title\":\"Shop All Fragrance - 3142 Products | Ulta Beauty\",\"og:description\":\"Shop all Fragrance products at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join ULTAmate Rewards To Earn Points.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.ulta.com/\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"name\":\"Fragrance\"}}]}]",
+     "meta": "{\"title\":\"Shop All Fragrance, Perfume & Cologne | Ulta Beauty\",\"meta:description\":\"Shop all Fragrance products at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join Ulta Beauty Rewards To Earn Points.\"}"
+    }
+   }
+  },
+  "time": "15:56:48.658",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2620892613526",
+  "event_id": "pin_view_1798041393412_554358155",
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "country",
+   "np",
+   "opt_out_type",
+   "pin_unauth",
+   "st"
+  ],
+  "click_id": null,
+  "params": {
+   "currency": "USD",
+   "event_id": "pin_view_1798041393412_554358155"
+  },
+  "flags": [],
+  "time": "15:56:49.238",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=PageVisit&ed=%7B%22currency%22%3A%22USD%22%2C%22event_id%22%3A%22pin_view_1798041393412_554358155%22%7D&tid=2620892613526&cb=1798041409237&dep=5%2CEVENT_TAGS_ABSENT&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "8463",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:50.872",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=8463&v=5.54.0&uat=0&p0=e%3Dce%26m%3D%255B%255D%26h%3Dsha256&p1=e%3Dexd%26ci%3Da242ad41-0048-454f-95e3-7fe7a7478832%26rvi%3De1f748ad-53a3-4321-9e85-724a703fa9a0&p2=",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/syncframe",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:50.880",
+  "status": 200,
+  "url": "https://gum.criteo.com/syncframe?topUrl=www.ulta.com&origin=onetag&ceid=048a10a0-0e51-477d-8ffa-636b14139709&page_view_id=4e4e86ca-3b55-4a38-8d76-2ff1a601e511",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:51.246",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:54.090",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?merchant_id=11312&cookie_sync=1&upv=3.0.0&ref=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:54.093",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?merchant_id=11312&cookie_sync=1&upv=3.0.0&ref=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:54.094",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=e3cqrn3&cookie_sync=1&upv=3.0.0&upid=4eia3k7&ref=https%3A%2F%2Fwww.ulta.com%2Fshop%2Ffragrance%2Fall",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/google/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:56.998",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/google/cookiematch.aspx?id=&CriteoUserId=k-DWsUgB2VvbMxDhZwoHPm6coqGjJJnqXeY5vI4g&google_error=15",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:59.017",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=vxsrv3i&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/appnexus/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:59.662",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/appnexus/cookiematch.aspx?appnxsid=2986691823548743437",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "8463",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:57:20.873",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=8463&rt=gif&v=5.54.0&p0=e%3Dsts%26et%3D30001%26cet%3D1798041440871&session_id=4a7b91d5-7e76-49f7-b613-bd1fe217e070&bundle=_d7woF9YV2puYll3UVJxVjllQ2lhbjJpeEdYUE5QR",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ }
+]

@@ -1,0 +1,488 @@
+[
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:15.001",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:24.027",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&auid=500570236.1797955619&dt=Your%20Shopping%20Cart%20%7C%20Fashion%20Nova&tid=AW-964745028&en=page_view&dl=https%3A%2F%2Fwww.fashionnova.com%2Fca",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "935181608215333",
+  "event_id": "UGFnZVZpZXc=-bf4e76aa-3318-4d07-b291-36e2c7cbf3c5-9001.5000",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[app]": "Blotout"
+  },
+  "flags": [],
+  "time": "16:10:24.061",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:24.234",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "UGFnZVZpZXc=-bf4e76aa-3318-4d07-b291-36e2c7cbf3c5-9001.5000",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955637306",
+  "params": {},
+  "flags": [],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "UGFnZVZpZXc=-bf4e76aa-3318-4d07-b291-36e2c7cbf3c5-9001.5000",
+   "message_id": "messageId-1797955825518-6863997970552-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:10:25.518Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955637306",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF83M1WEGK984D63PJDBE85_.tt.1.1797955637308",
+     "external_id": "b36f4daf-630e-48aa-b643-2dc4097bc58c-1797955602339"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/cart",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "bbd857d9-fe21-11f1-8517-f68e8727edab::lePdSlDz1L5kwGoTiVcB-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "bbd857d9-fe21-11f1-8517-f68e8727edab-ID_Gg.2.0::33c567ec-fe22-11f1-b9ab-ce97b6549960-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1797955655843::LgU841QJxZXK631ViPIn",
+    "page_csid": "1797955655843::flT4_MOS1iedyN9eczbK",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797955637309",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 6100,
+      "f": [
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 2,
+        "d": 1600
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 1200
+       },
+       {
+        "id": 6,
+        "d": 100
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 1000
+       },
+       {
+        "id": 22,
+        "d": 0
+       },
+       {
+        "id": 3,
+        "d": 2000
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "d": 100
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:10:25.519",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:25.834",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:30.270",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&ae=g&auid=500570236.1797955619&dt=Your%20Shopping%20Cart%20%7C%20Fashion%20Nova&en=page_view&dl=https%3A%2F%2Fwww.fashionnova.com%2Fcart&scrsrc=w",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "optimizely-decision-fs",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:48.206",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6ch0h2v870064405z876036396za20mzb76036396zd76036396xf4&_p=1797955822947&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "optimizely-decision-fs",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:48.209",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6ch0h2v870064405z876036396za20mzb76036396zd76036396xf4&_p=1797955822947&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": "view_cart",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:48.212",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6ch0h2v870064405z876036396za20mzb76036396zd76036396xf4&_p=1797955822947&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:48.221",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6ch0h2v870064405z876036396za20mzb76036396zd76036396xf4&_p=1797955822947&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.082",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/964745028/?random=877340072&fst=1797955850658&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20mzb76036396zd76036396",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.082",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17897115191/?random=463284763&fst=1797955850659&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20mzb76036396zd760363",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.083",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/964745028/?random=877340072&fst=1797955850658&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z9922793",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.083",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17897115191/?random=463284763&fst=1797955850659&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.539",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17897115191/?random=463284763&fst=1797955200000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20mzb76036396z",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:10:52.566",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/964745028/?random=877340072&fst=1797955200000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20mzb76036396zd7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "187124120",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:10:53.754",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=187124120&tm=gtm002&Ver=2&mid=e7da5ebf-634c-4f62-b120-e9cd44efc37a&bo=1&pi=918639831&lg=zh-CN&sw=1470&sh=956&sc=30&nwd=1&tl=Your%20Shopping%20Cart%20%7C%20Fashion%20No",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ }
+]

@@ -1,0 +1,3 @@
+[agent-browser] launched browser
+✓ Supercell
+  https://supercell.com/en/

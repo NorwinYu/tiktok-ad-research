@@ -1,0 +1,33 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/capitalone.com/r2-s2-deeper.har  entries=208  landing=https://www.capitalone.com/credit-cards/  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:54:13.001 google_ads gtag.config                  590247899              200 None                        | {"data": "event=gtag.config"}
+16:54:13.007 google_ads page_view                    AW-590247899           200 None                        | 
+16:54:16.215 google_ads page_view                    DC-4338092             200 None                        | 
+16:54:16.248 google_ads page_view                    DC-806653              200 None                        | 
+16:54:16.275 floodlight None/None                    None                     0 None                        | 
+16:54:16.280 google_ads page_view                    DC-8591251             200 None                        | 
+16:54:16.326 ga4        page_view                    G-QM8K5J3858           204 None                        | 
+16:54:16.332 ga4        ui_interaction               G-QM8K5J3858           204 None                        | 
+16:54:16.375 google_ads gtag.config                  1069433200             200 None                        | {"data": "event=gtag.config;pageName=Belle"}
+16:54:16.377 google_ads page_view                    1069433200             200 None                        | {"label": "JHhiCLinpswZEPCC-f0D", "data": "event=gtag.config;pageName=Belle"}
+16:54:16.381 google_ads page_view                    AW-1069433200          200 None                        | 
+16:54:16.412 google_ads page_view                    DC-6361220             200 None                        | 
+16:54:16.466 google_ads page_view                    DC-8295944             200 None                        | 
+16:54:16.533 google_ads page_view                    DC-9710467             200 None                        | 
+16:54:16.613 google_ads page_view                    DC-10150889            200 None                        | 
+16:54:16.642 google_ads page_view                    DC-6415190             200 None                        | 
+16:54:17.261 meta       PageView                     694517367577219        200 759f87dc70dd676f66d33363d6…  | 
+16:54:17.304 google_ads page_view                    DC-14564336            200 None                        | 
+16:54:17.334 google_ads page_view                    DC-12615026            200 None                        | 
+16:54:17.366 google_ads page_view                    DC-11227807            200 None                        | 
+16:54:21.338 ga4        scroll_tracking              G-QM8K5J3858           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 22, 'floodlight': 3, 'ga4': 3, 'meta': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/capitalone.com/r2-s2-deeper.events.json

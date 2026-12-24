@@ -1,0 +1,5 @@
+URL   https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123
+TITLE Crocs | age 27 s
+cookies {}
+ttq {"type": "undefined", "isArray": false, "pixelIds": null, "partner": null}
+globals {"fbq": "undefined", "pintrk": "undefined", "snaptr": "undefined", "rdt": "undefined", "twq": "undefined", "uetq": "undefined", "satellite": "undefined", "utag": "object"} tealium_event view

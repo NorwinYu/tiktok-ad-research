@@ -1,0 +1,994 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857992431",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:35.033",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/857992431/?random=1797954995024&cv=11&fst=1797954995024&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2z8d_AW-857992431",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857992431",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:35.034",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/857992431/?random=1797954995024&cv=11&fst=1797954995024&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2z8d_AW-857992431za20czb874401003zd874401003xe",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-857992431",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:35.036",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&auid=1093915829.1797954995&dt=Makeup%2C%20Skincare%2C%20Fragrance%2C%20Hair%20%26%20Beauty%20Products%20%7C%20Sephora&tid=AW-857992431&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "876588114",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:35.843",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/876588114/?random=1797954995834&cv=11&fst=1797954995834&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1h1v9289778116za20c",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "876588114",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:35.844",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/876588114/?random=1797954995834&cv=11&fst=1797954995834&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1h1v9289778116za20czb874401003zd874401003xecxf4&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-876588114",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:35.847",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=1093915829.1797954995&dt=Makeup%2C%20Skincare%2C%20Fragrance%2C%20Hair%20%26%20Beauty%20Products%20%7C%20Sephora&tid=AW-876588114&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1072439557",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:36.396",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1072439557/?random=1797954996388&cv=11&fst=1797954996388&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9289777957za20cz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1072439557",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:36.397",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1072439557/?random=1797954996388&cv=11&fst=1797954996388&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9289777957za20czb874401003zd874401003xecxf4&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1072439557",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:36.401",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=1093915829.1797954995&dt=Makeup%2C%20Skincare%2C%20Fragrance%2C%20Hair%20%26%20Beauty%20Products%20%7C%20Sephora&tid=AW-1072439557&en=page_v",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:36.986",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=1797954996973&cv=11&fst=1797954996973&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v868578856za20czb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:36.987",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/969432509/?random=1797954996973&cv=11&fst=1797954996973&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v868578856za20czb874401003zd874401003xecxf4&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_1107650158.1797954997",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:36.991",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/969432509/?random=1797954996988&cv=11&fst=1797954996988&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401003zd874401",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_1107650158.1797954997",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:37.096",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/969432509/?random=1797954996988&cv=11&fst=1797954996988&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401003zd874401",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:37.101",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1093915829.1797954995&dt=Makeup%2C%20Skincare%2C%20Fragrance%2C%20Hair%20%26%20Beauty%20Products%20%7C%20Sephora&tid=AW-969432509&en=page_vie",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-5878462",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:37.743",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=1093915829.1797954995&dt=Makeup%2C%20Skincare%2C%20Fragrance%2C%20Hair%20%26%20Beauty%20Products%20%7C%20Sephora&tid=DC-5878462&en=page_view",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_1107650158.1797954997",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:38.444",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=1028946565&cv=11&fst=1797954996988&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:38.501",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=1194945854&cv=11&fst=1797954996988&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:38.745",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:41.045",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_4kpt2xjk/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:42.881",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/969432509/?random=1194945854&cv=11&fst=1797954996988&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401003zd874401003xecxf4&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857992431",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:43.498",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/857992431/?random=1797954995024&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6ch0h2z8d_AW-857992431za20czb874401003zd8744",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:56:45.345",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "876588114",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:46.017",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/876588114/?random=1797954995834&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1h1v9289778116za20czb874401003zd874401003",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1072439557",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:56:46.018",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1072439557/?random=1797954996388&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45892e6cg1v9289777957za20czb874401003zd874401003x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_1107650158.1797954997",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=gtag.config",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "15:56:46.234",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/969432509/?random=1028946565&cv=11&fst=1797954996988&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za20czb874401003zd874401003xecxf4&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:57:07.059",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=5878462;type=produ0;cat=deskt0;rcb=19;ord=4698225849258;npa=0;auiddc=1093915829.1797954995;u1=home%20page%3Ahome%20page%3An%2Fa%3A*;u2=https%3A%2F%2Fwww.sephora",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:57:07.063",
+  "status": 0,
+  "url": "https://5878462.fls.doubleclick.net/activityi;src=5878462;type=produ0;cat=deskt0;rcb=19;ord=4698225849258;npa=0;auiddc=1093915829.1797954995;u1=home%20page%3Ahome%20page%3An%2Fa%3A*;u2=https%3A%2F%2Fw",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "4001230",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:57:08.777",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=4001230&Ver=2&mid=406e32ed-56c7-445f-84ae-0ad81c2acae8&bo=1&sid=57a0c4c0fe2011f1a168e3c0ab28b4a5&vid=57a0d1a0fe2011f1919989d63b7fdda0&vids=1&msclkid=N&clxid=N&pi=91863",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:57:10.381",
+  "status": 200,
+  "url": "https://5878462.fls.doubleclick.net/activityi;dc_pre=CODBk7iw55gDFZMfRAgdn1Qxgw;src=5878462;type=produ0;cat=deskt0;rcb=19;ord=4698225849258;npa=0;auiddc=1093915829.1797954995;u1=home%20page%3Ahome%20p",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_4kpt2xjk",
+  "event_id": "86cab3ac4d5fce163c6adfd14cd5be0d03b21bf7b7d0aba4bdaaa1373108fdbc",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "86cab3ac4d5fce163c6adfd14cd5be0d03b21bf7b7d0aba4bdaaa1373108fdbc"
+  },
+  "flags": [],
+  "time": "15:57:11.865",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_4kpt2xjk&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1797955032411-5751903041337-C4E2IGE9UAPKMTRVH0H0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:57:12.411Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT-C4E2IGE9UAPKMTRVH0H0",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.0::486b819c-fe20-11f1-84f2-7a40fe555015-C4E2IGE9UAPKMTRVH0H0",
+    "variation_id": "default",
+    "csid": "1797955032408::voh3W3ZR9JO47j1ukSfu",
+    "page_csid": "1797955032408::nSI4SNRjfrhIzy1XoCmQ",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797955007635",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:57:12.412",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "pageviewn35w7ywy99p179795499281376312",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {
+   "value": "0.00",
+   "content_type": "product"
+  },
+  "flags": [
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "pageviewn35w7ywy99p179795499281376312",
+   "message_id": "messageId-1797955032409-6264873424938-C4E2IGE9UAPKMTRVH0H0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:57:12.409Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT-C4E2IGE9UAPKMTRVH0H0",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.0::486b819c-fe20-11f1-84f2-7a40fe555015-C4E2IGE9UAPKMTRVH0H0",
+    "variation_id": "default",
+    "csid": "1797955032408::voh3W3ZR9JO47j1ukSfu",
+    "page_csid": "1797955032408::nSI4SNRjfrhIzy1XoCmQ",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797955007635",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 13700,
+      "f": [
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 4000
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 100
+       },
+       {
+        "id": 7,
+        "d": 200
+       },
+       {
+        "id": 6,
+        "d": 5400
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 200
+       },
+       {
+        "id": 4,
+        "d": 7400
+       },
+       {
+        "id": 22,
+        "d": 0
+       },
+       {
+        "id": 3,
+        "d": 7600
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 100
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 4,
+      "d": 800
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {
+    "value": "0.00",
+    "content_type": "product"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:57:12.413",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797955032620-6057937928731",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:57:12.620Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.0::486b819c-fe20-11f1-84f2-7a40fe555015",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797955032408::voh3W3ZR9JO47j1ukSfu",
+      "page_csid": "1797955032408::nSI4SNRjfrhIzy1XoCmQ",
+      "csct": 1,
+      "pixel_code": "C4E2IGE9UAPKMTRVH0H0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 4900
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:description\":\"Discover the latest in beauty at Sephora! Explore an unrivaled selection of makeup, skincare, hair, fragrance & more from classic & emerging brands.\",\"twitter:description\":\"Discover the latest in beauty at Sephora! Explore an unrivaled selection of makeup, skincare, hair, fragrance & more from classic & emerging brands.\",\"og:title\":\"Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephora\",\"twitter:title\":\"Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephora\",\"og:type\":\"website\",\"og:url\":\"https://www.sephora.com/\",\"twitter:card\":\"summary_large_image\",\"twitter:image\":\"/images/Sephora_logo.jpg\",\"og:image\":\"/images/Sephora_logo.jpg\",\"og:site_name\":\"Sephora\",\"twitter:site\":\"@Sephora\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://www.sephora.com/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.sephora.com/search?keyword={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"ItemList\",\"@context\":\"http://schema.org\",\"itemListElement\":[{\"url\":\"https://www.sephora.com/shop/makeup-cosmetics\",\"name\":\"Makeup\",\"@type\":\"SiteNavigationElement\",\"position\":1,\"description\":\"Shop the best makeup now at Sephora and earn points with every purchase! Not yet a Beauty Insider? Join now for FREE!\"},{\"url\":\"https://www.sephora.com/shop/skincare \",\"name\":\"Skincare\",\"@type\":\"SiteNavigationElement\",\"position\":2,\"description\":\"Shop skincare products at Sephora. Find top-rated products from leading skincare brands to help target specific skin concerns and revitalize your look.\"},{\"url\":\"https://www.sephora.com/shop/hair-products\",\"name\":\"Hair\",\"@type\":\"SiteNavigationElement\",\"position\":3,\"description\":\"Explore our top-rated hair care products at Sephora. Browse an unrivaled selection of shampoos, conditioners, styling products, hair color and more from top brands.\"},{\"url\":\"https://www.sephora.com/shop/fragrance\",\"name\":\"Fragrance\",\"@type\":\"SiteNavigationElement\",\"position\":4,\"description\":\"Shop fragrances for women and men at Sephora. Find your favorite perfume or cologne or accentuate your style with a new scent.\"},{\"url\":\"https://www.sephora.com/shop/makeup-tools\",\"name\":\"Tools & Brushes\",\"@type\":\"SiteNavigationElement\",\"position\":5,\"description\":\"Shop beauty tools and accessories at Sephora. Find top-rated makeup tools, brushes, applicators, spa tools and more from leading brands.\"},{\"url\":\"https://www.sephora.com/shop/bath-body\",\"name\":\"Bath & Body\",\"@type\":\"SiteNavigationElement\",\"position\":6,\"description\":\"Shop bath & body products at Sephora. Find an unrivaled selection of the top moisturizers, cleansers, lotions, exfoliants, scrubs and more from top brands.\"},{\"url\":\"https://www.sephora.com/sale\",\"name\":\"Sale\",\"@type\":\"SiteNavigationElement\",\"position\":7,\"description\":\"Makeup sales are always on at Sephora. Shop discounted makeup, skincare, fragrance and hair care products at Sephora today. Free shipping and samples available.\"}]},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.sephora.com/\",\"logo\":\"https://www.sephora.com/img/ufe/logo.svg\",\"name\":\"Sephora\",\"sameAs\":[\"https://www.instagram.com/sephora/\",\"https://www.facebook.com/sephora\",\"https://twitter.com/sephora\",\"https://www.youtube.com/user/sephora/tutorials\",\"https://www.pinterest.com/sephora/\",\"https://www.snapchat.com/add/sephora\",\"https://www.tiktok.com/@sephora\",\"https://en.wikipedia.org/wiki/Sephora\",\"https://www.linkedin.com/company/sephora/\"],\"address\":{\"@type\":\"PostalAddress\"},\"founder\":[{\"@type\":\"Person\"}],\"legalName\":\"SEPHORA\",\"contactPoint\":{\"@type\":\"ContactPoint\",\"email\":\"customerservice@sephora.com\",\"telephone\":\"+877-737-4672\",\"contactType\":\"customer support\"},\"foundingDate\":\"1969\",\"parentOrganization\":\"LVMH\",\"loyaltyProgram\":{\"@type\":\"LoyaltyProgram\",\"name\":\"Beauty Insider\",\"description\":\"Sephora's free loyalty program with Insider, VIB, and Rouge tiers offering exclusive rewards.\",\"url\":\"https://www.sephora.com/BeautyInsider\",\"membershipPoints\":{\"@type\":\"LoyaltyProgramMembershipPoints\",\"name\":\"Beauty Insider Points\",\"pointsEarned\":{\"@type\":\"QuantitativeValue\",\"value\":\"1\",\"unitText\":\"point per $1 spent\"},\"pointsRedeemed\":{\"@type\":\"QuantitativeValue\",\"value\":\"500\",\"unitText\":\"points = $10 Beauty Insider Cash\"}},\"membershipTier\":[{\"@type\":\"LoyaltyProgramMembershipTier\",\"name\":\"Insider\",\"eligibilityRequirement\":\"Free to join\",\"benefits\":[\"Free Birthday Gift Set (with $25+ online purchase)\",\"Free Shipping (no minimum)\",\"Earn at least 1 point per $1 spent\",\"$10 Beauty Insider Cash (redeem 500 points)\",\"Exclusive Savings: 10% off during Savings Event\",\"Point Multiplier Events: 2X\",\"Same-day Unlimited Delivery Subscription ($49/year)\",\"Access the Rewards Bazaar\",\"Gift with Purchase Sample Bags\"]},{\"@type\":\"LoyaltyProgramMembershipTier\",\"name\":\"VIB\",\"eligibilityRequirement\":\"Spend $350 per year\",\"benefits\":[\"All Insider benefits\",\"Exclusive Savings: 15% off during Savings Event\",\"Point Multiplier Events: 3X\",\"VIB Exclusive Gifts\"]},{\"@type\":\"LoyaltyProgramMembershipTier\",\"name\":\"Rouge\",\"eligibilityRequirement\":\"Spend $1,000 per year\",\"benefits\":[\"All Insider and VIB benefits\",\"Exclusive Savings: 20% off during Savings Event\",\"Point Multiplier Events: 4X\",\"Rouge Exclusive—$20 Beauty Insider Cash (redeem 1,000 points)\",\"Rouge Exclusive—$100 Rouge Reward (redeem 2,500 points)\",\"Rouge Exclusive—Rouge Celebration Offers\",\"Rouge Exclusive—First Access to Product\"]}]}}]",
+     "meta": "{\"title\":\"Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephora\",\"meta:description\":\"Discover the latest in beauty at Sephora! Explore an unrivaled selection of makeup, skincare, hair, fragrance & more from classic & emerging brands.\"}"
+    }
+   }
+  },
+  "time": "15:57:12.621",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "354147298086799",
+  "event_id": "pagevisit-n35w7ywy99p179795499281376312",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[origin]": "Adobe Launch - Facebook_PageView"
+  },
+  "flags": [],
+  "time": "15:57:13.911",
+  "status": 0,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2614387214694",
+  "event_id": "pagevisit-n35w7ywy99p179795499281376312",
+  "user_keys": [
+   "event_id",
+   "external_id"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": "pagevisit-n35w7ywy99p179795499281376312"
+  },
+  "flags": [],
+  "time": "15:57:14.354",
+  "status": 0,
+  "url": "https://ct.pinterest.com/user/?event=PageVisit&ed=%7B%22event_id%22%3A%22pagevisit-n35w7ywy99p179795499281376312%22%7D&tid=2614387214694&pd=%7B%22external_id%22%3A%5B%5D%2C%22event_id%22%3A%220.179795",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2614387214694",
+  "event_id": "pagevisit-n35w7ywy99p179795499281376312",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": "pagevisit-n35w7ywy99p179795499281376312"
+  },
+  "flags": [],
+  "time": "15:57:14.354",
+  "status": 0,
+  "url": "https://ct.pinterest.com/user/?event=PageVisit&ed=%7B%22event_id%22%3A%22pagevisit-n35w7ywy99p179795499281376312%22%7D&tid=2614387214694&cb=1797955034354&dep=5%2CEVENT_TAGS_ABSENT",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

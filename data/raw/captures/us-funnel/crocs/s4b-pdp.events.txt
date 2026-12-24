@@ -1,0 +1,24 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/crocs/s4b-pdp.har  entries=307  landing=https://www.crocs.com/p/classic-clog/10001.html?cid=001  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 0)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+12:40:51.610 ga4        page_view                    G-X7RQFKSCL7           204 None                        | 
+12:40:51.610 ga4        None                         G-X7RQFKSCL7             0 None                        | 
+12:40:51.616 microsoft  consent                      4031574                  0 None                        | 
+12:40:51.618 microsoft  pageLoad                     4031574                  0 None                        | 
+12:40:51.618 microsoft  custom                       4031574                  0 None                        | {"pagetype": "product", "prodid": "10001"}
+12:40:53.397 snap       None                         None                     0 None                       ["u_scsid"] | 
+12:40:53.735 reddit     None                         None                   200 None                        | 
+12:40:53.738 reddit     PageVisit                    t2_e2wn7j2r            200 96369ca5-72c0-4406-a241-7a…  | 
+12:40:53.739 reddit     ViewContent                  t2_e2wn7j2r            200 96369ca5-72c0-4406-a241-7a…  | {"m.products": "[{\"id\":\"10001\"}]"}
+12:40:56.614 ga4        view_item                    G-X7RQFKSCL7           204 None                        | 
+12:41:00.060 meta       ViewContent                  283061001901751        200 f8678e477d870a3fb01f387e9e… ["ud[external_id]"] | {"cd[content_ids]": "10001001", "cd[content_name]": "Classic Clog", "cd[content_type]": "product", "cd[currenc…
+12:41:00.061 meta       PageView                     283061001901751        200 ff3288348b99c30425cb891d26… ["ud[external_id]"] | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'amazon_ads': 12, 'ttd': 1, 'ga4': 3, 'microsoft': 3, 'linkedin': 1, 'snap': 2, 'reddit': 3, 'meta': 2}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/crocs/s4b-pdp.events.json

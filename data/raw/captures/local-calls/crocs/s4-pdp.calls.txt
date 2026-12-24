@@ -1,0 +1,41 @@
+URL   https://www.crocs.com/p/classic-clog/10001.html?cid=001
+TITLE Classic Clog - Crocs | age 36 s
+cookies {"_fbp": "fb.1.1797949877305.528039989154846672.Bg"}
+ttq {"type": "object", "isArray": true, "pixelIds": ["C0UJFC6F998V43B9CQH0"], "partner": "Tealium"}
+globals {"fbq": "function", "pintrk": "function", "snaptr": "function", "rdt": "function", "twq": "undefined", "uetq": "array", "satellite": "undefined", "utag": "object"} tealium_event view
+dataLayer gtag:view_item,gtag:page_view,gtag:page_view,gtag:conversion,gtag:page_view
+
+[ttq] 3 calls
+    ["identify", {}]
+    ["identify", {}]
+    ["identify", {}]
+
+[ttq:C0UJFC6F998V43B9CQH0] 2 calls
+    ["track", "ViewContent", {"content_id": "10001001", "content_type": "product", "content_name": "Classic Clog", "content_category": "clogs", "price": 49.99, "value": 49.99, "currency": "USD"}, {"event_id": "56c6ea7b77df5c746bc6e6b00ef681f4"}]
+    ["track", "Pageview", {}, {"event_id": "7f8745bdae6f2e3a8c8bd8f08ce81f1b"}]
+
+[fbq] 3 calls
+    ["init", "283061001901751", {"external_id": "6bffe3f3-8e86-429f-a59a-e22ccf997529"}]
+    ["track", "ViewContent", {"content_ids": "10001001", "content_name": "Classic Clog", "content_type": "product", "currency": "USD", "value": 49.99}, {"eventID": "f33ea3899b1a0b47bca3ec0ad4b64d5d"}]
+    ["track", "PageView", {}, {"eventID": "947bec96cb746098778f4b57529b5d06"}]
+
+[pintrk] 3 calls
+    ["load", "2617926121790"]
+    ["page"]
+    ["track", "PageVisit", {"em": "", "currency": "USD", "line_items": [{"product_name": "Classic Clog", "product_id": "10001", "product_price": "49.99", "product_category": "clogs"}], "event_name": "page_visit", "event_id": "page_view-3fc0a92b-7ed6-4d12-88bc-a0308c8cb878", "event_time": 1797949877}]
+
+[snaptr] 3 calls
+    ["init", "8048892f-b34d-42c8-953f-bb93dcee042b", {}]
+    ["track", "8048892f-b34d-42c8-953f-bb93dcee042b", "VIEW_CONTENT", {"currency": "USD", "item_category": "clogs", "item_ids": "10001001", "number_items": 0, "client_dedup_id": "view_content-3347f95b-40af-48c6-97b6-b058596f34b3"}]
+    ["track", "8048892f-b34d-42c8-953f-bb93dcee042b", "PAGE_VIEW", {"client_dedup_id": "view_content-3347f95b-40af-48c6-97b6-b058596f34b3"}]
+
+[rdt] 2 calls
+    ["init", "t2_e2wn7j2r", {"externalId": "6bffe3f3-8e86-429f-a59a-e22ccf997529"}]
+    ["track", "PageVisit", null]
+
+[uetq] 5 calls
+    ["set"]
+    [{"pid": {"em": "", "ph": ""}}]
+    ["consent"]
+    ["default"]
+    [{"ad_storage": "granted"}]

@@ -1,0 +1,12 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-s8-contact-info.har  entries=1  landing=https://cdn.shopify.com/s/files/1/0156/6146/files/SkandiaSN-Book.woff2?v=1786955162  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/gymshark/r2-s8-contact-info.events.json

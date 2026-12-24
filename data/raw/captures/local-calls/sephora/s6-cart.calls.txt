@@ -1,0 +1,33 @@
+URL   https://www.sephora.com/basket
+TITLE Basket | Sephora | age 80 s
+cookies {"ttclid": "E.C.P.TESTCLICKID123", "_scid": "bxybB_Nw2-dUUlseZc6SrYEhV5GezJGC", "_rdt_uuid": "1797949111898.8c6802b4-d2ff-4988-b4f3-404081551e69", "_gcl_au": "1.1.1901895485.1797949112.33300674.1797949112.1797949324", "_uetsid": "92bb5040fe1211f1bcf517437f2d2e2d|48psp3|2|gc7|0|2547"}
+ttq {"type": "object", "isArray": true, "pixelIds": ["C4E2IGE9UAPKMTRVH0H0"], "partner": null}
+globals {"fbq": "function", "pintrk": "function", "snaptr": "function", "rdt": "function", "twq": "undefined", "uetq": "object", "satellite": "object", "utag": "undefined"} tealium_event None
+dataLayer gtm.dom,gtm.load,gtag:conversion,gtag:conversion,gtag:view_item,gtag:page_view,gtm.click-v2,gtag:add_to_cart,gtag:link_click,gtm.historyChange-v2,gtag:view_cart,gtag:conversion,gtag:page_view,gtag:conversion
+
+[ttq] 4 calls
+    ["track", "Pageview", {"value": 74, "content_type": "product"}, {"event_id": "pageview57a6zdy9dpx179794926987823987"}]
+    ["identify", {"external_id": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}]
+    ["identify", {"external_id": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}]
+    ["track", "Pageview", {"value": "0.00", "content_type": "product"}, {"event_id": "pageview2emzulcdvju179794932392969661"}]
+
+[ttq:C4E2IGE9UAPKMTRVH0H0] 2 calls
+    ["track", "ViewContent", {"quantity": 1, "price": 74, "value": 74, "currency": "USD", "content_id": "2785434", "content_name": "The Dewy Skin Cream Hydrating & Firming Refillable Moisturizer", "content_type": "product", "brand": "Tatcha", "content_category": "Face Creams"}, {"event_id": "viewcontent57a6zdy9dpx179794926987823987"}]
+    ["track", "AddToCart", {"quantity": 1, "price": 74, "value": 74, "content_id": "2785434", "content_name": "The Dewy Skin Cream Hydrating & Firming Refillable Moisturizer", "content_type": "product", "brand": "Tatcha", "content_category": "Face Creams"}, {"event_id": "addtocart57a6zdy9dpx179794926987850055"}]
+
+[fbq] 7 calls
+    ["init", "354147298086799", {}]
+    ["dataProcessingOptions", ["LDU"], 0, 0]
+    ["track", "ViewContent", {"contents": [{"id": "2785434", "quantity": 1, "brand": "Tatcha", "product_type": "skincare", "customer_type": "not logged in", "content_local": "us-en", "origin": "Adobe Launch - Facebook_productPageView"}], "content_type": "product", "value": 74, "currency": "USD"}, {"eventID": "viewcontent-57a6zdy9dpx179794926987823987"}]
+    ["trackSingle", "354147298086799", "PageView", {"origin": "Adobe Launch - Facebook_PageView"}, {"eventID": "pagevisit-57a6zdy9dpx179794926987823987"}]
+    ["track", "AddToCart", {"contents": [{"id": "2785434", "quantity": 1, "brand": "Tatcha", "customer_type": "not logged in", "content_local": "US-EN", "product_type": "skincare", "item_price": "74.00", "origin": "Adobe Launch - facebook_addToCartEvent"}], "content_type": "product", "content_local": "US-EN", "content_ids": "2785434", "value": "74.00"}, {"eventID": "addtocart-57a6zdy9dpx179794926987850055"}]
+    ["trackCustom", "ViewCart", {"content_ids": "[\"2785434\"]", "customer_type": "not logged in", "content_local": "us-en", "content_type": "product"}, {"eventID": "viewcart-2emzulcdvju179794932392969661"}]
+    ["trackSingle", "354147298086799", "PageView", {"origin": "Adobe Launch - Facebook_PageView"}, {"eventID": "pagevisit-2emzulcdvju179794932392969661"}]
+
+[pintrk] 6 calls
+    ["load", "2614387214694", {"external_id": "", "event_id": "0.1797949270887"}]
+    ["track", "PageVisit", {"event_id": "pagevisit-57a6zdy9dpx179794926987823987"}]
+    ["track", "PageVisit", {"value": "74.00", "currency": "USD", "line_items": [{"product_id": "2785434"}], "event_id": "viewcontent-57a6zdy9dpx179794926987823987", "external_id": ""}]
+    ["track", "AddToCart", {"value": 74, "order_quantity": "1", "currency": "USD", "line_items": [{"product_name": "The Dewy Skin Cream Hydrating & Firming Refillable Moisturizer", "product_id": "2785434", "product_price": "74.00", "product_quantity": "1"}], "event_id": "addtocart-57a6zdy9dpx179794926987850055", "external_id": ""}]
+    ["load", "2614387214694", {"external_id": "", "event_id": "0.1797949324740"}]
+    ["track", "PageVisit", {"event_id": "pagevisit-2emzulcdvju179794932392969661"}]

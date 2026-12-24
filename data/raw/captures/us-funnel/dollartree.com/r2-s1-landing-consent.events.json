@@ -1,0 +1,18 @@
+[
+ {
+  "vendor": "ga4",
+  "event": "trackOptanonEvent",
+  "account": "G-B224PK6JGF",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:45:21.166",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-B224PK6JGF&gtm=45je6cg1v894275494za200zd894275494xf1&_p=1797957841867&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYWJhMj.dYmQxMT&_eu=AAAAAGQC&cid=1435527",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ }
+]

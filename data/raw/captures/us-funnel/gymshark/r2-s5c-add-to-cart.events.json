@@ -1,0 +1,1171 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Direct",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953986839-1424216901930",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:39:46.839Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 11,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "ppf": [
+     {
+      "id": 10,
+      "d": 3200
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 1100
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 900
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 1000
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 3600
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 2400
+     },
+     {
+      "id": 12,
+      "d": 100
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::870943.3.867.965::709604.3.318"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Direct",
+   "auto_collected_properties": {
+    "page_trigger": "tts-lr-page-first-click",
+    "trigger_element": {
+     "tag": "SPAN",
+     "attributes": {
+      "class": "button_success-overlay__LdNSQ"
+     },
+     "inner_text": "",
+     "xpath": "/HTML/body[1]/div[1]/main[1]/div[1]/div[2]/div[5]/button[1]/span[2]",
+     "num_child_buttons": 0,
+     "timestamp": "2026-12-22T15:39:46.833Z",
+     "position": {
+      "x": 695,
+      "y": 620.5078125
+     }
+    }
+   }
+  },
+  "time": "15:39:46.839",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Click",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953986840-4453072872443",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:39:46.840Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 11,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::870943.3.867.965::709604.3.318"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Click",
+   "auto_collected_properties": {
+    "page_trigger": "Click",
+    "trigger_element": {
+     "tag": "SPAN",
+     "attributes": {
+      "class": "button_success-overlay__LdNSQ"
+     },
+     "inner_text": "",
+     "xpath": "/HTML/body[1]/div[1]/main[1]/div[1]/div[2]/div[5]/button[1]/span[2]",
+     "num_child_buttons": 0,
+     "timestamp": "2026-12-22T15:39:46.833Z",
+     "position": {
+      "x": 695,
+      "y": 620.5078125
+     }
+    }
+   }
+  },
+  "time": "15:39:46.842",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"button_button__MdKDI button_button--primary-pdp-test__l5Btq button_button--full-width__EoVni\",\"destination\":\"\",\"id\":\"\",\"imageUrl\":\"\",\"innerText\":\"Add to bag\",\"numChildButtons\":2,\"tag\":\"button\",\"type\":\"button\",\"name\":\"\",\"value\":\"\"}",
+   "cd[buttonText]": "Add to bag",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Gymshark Training Straight Leg Regular Leggings - Black | Gymshark\"}"
+  },
+  "flags": [],
+  "time": "15:39:46.900",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"button_button__MdKDI button_button--primary-pdp-test__l5Btq button_button--full-width__EoVni\",\"destination\":\"\",\"id\":\"\",\"imageUrl\":\"\",\"innerText\":\"Add to bag\",\"numChildButtons\":2,\"tag\":\"button\",\"type\":\"button\",\"name\":\"\",\"value\":\"\"}",
+   "cd[buttonText]": "Add to bag",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Gymshark Training Straight Leg Regular Leggings - Black | Gymshark\"}"
+  },
+  "flags": [],
+  "time": "15:39:46.901",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:46.996",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953987238-1564222357322",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:39:47.238Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 11
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::870943.3.867.965::709604.3.318"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 1,
+     "st": 0
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 1,
+     "st": 0
+    }
+   }
+  },
+  "time": "15:39:47.238",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "AddToShoppingCart",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:49.351",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=AddToShoppingCart&value=42.00&currencyCode=USD&unitsSold=1&category=womens_apparel_leggings_full_length&brand=Gymshark&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "42.00",
+   "data": "event=add_to_cart;ads_data_redaction=false;id=6806366224586"
+  },
+  "flags": [],
+  "time": "15:39:49.367",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797953989363&cv=11&fst=1797953989363&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "42.00",
+   "data": "event=add_to_cart;ads_data_redaction=false;id=6806366224586"
+  },
+  "flags": [],
+  "time": "15:39:49.367",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797953989363&cv=11&fst=1797953989363&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "reddit",
+  "event": "AddToCart",
+  "account": "t2_av89e34j",
+  "event_id": "4f60af466709b819c5d22b100cf113147811e6d50bbef7cfbb1da7757e9431ba",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.itemCount": "1",
+   "m.valueDecimal": "42",
+   "m.currency": "USD",
+   "m.products": "[{\"id\":\"6806366224586\",\"name\":\"training straight leg regular leggings\",\"category\":\"womens>apparel>leggings>full_length\"}]",
+   "m.conversionId": "4f60af466709b819c5d22b100cf113147811e6d50bbef7cfbb1da7757e9431ba"
+  },
+  "flags": [],
+  "time": "15:39:49.397",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp.gif?ts=1797953989348&id=t2_av89e34j&event=AddToCart&m.itemCount=1&m.valueDecimal=42&m.currency=USD&m.products=%5B%7B%22id%22%3A%226806366224586%22%2C%22name%22%3A%22training%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "add_to_cart",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:49.398",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Training%20Straight%20Leg%20Regular%20Leggings%20-%20Black%20%7C%20Gymshark&tid=AW-11110630210&en=a",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "AddToCart",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {
+   "content_id": 39795637977290,
+   "content_type": "product",
+   "content_name": "training straight leg regular leggings",
+   "quantity": 1,
+   "price": "42.00",
+   "value": "42.00",
+   "currency": "USD"
+  },
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "AddToCart",
+   "event_id": "",
+   "message_id": "messageId-1797953989399-8501928555023-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:39:49.399Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 1600
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 1,
+      "d": 600
+     },
+     {
+      "id": 4,
+      "d": 900
+     },
+     {
+      "id": 2,
+      "d": 1400
+     },
+     {
+      "id": 3,
+      "d": 300
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::870943.3.867.965::709604.3.318"
+   },
+   "properties": {
+    "content_id": 39795637977290,
+    "content_type": "product",
+    "content_name": "training straight leg regular leggings",
+    "quantity": 1,
+    "price": "42.00",
+    "value": "42.00",
+    "currency": "USD"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:39:49.400",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EnrichAM",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "EnrichAM",
+   "event_id": "",
+   "message_id": "messageId-1797953989400-4676303792623-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:39:49.400Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-0LeEc.11.0::7a785eca-fe1d-11f1-90d3-d651935cf97e-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 6,
+      "d": 1100,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.672445.681345::870943.3.867.965::709604.3.318"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:39:49.400",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "addtocart",
+  "account": "2618098611272",
+  "event_id": 642014217,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": "B4B7Y-BB2J-M",
+   "event_id": 642014217,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "order_quantity": "1",
+   "value": 42,
+   "currency": "USD",
+   "line_items": [
+    {
+     "product_id": 39795637977290,
+     "product_category": "womens>apparel>leggings>full_length"
+    }
+   ],
+   "aem_product_id": [
+    "6806366224586"
+   ]
+  },
+  "flags": [],
+  "time": "15:39:49.468",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=addtocart&ed=%7B%22sku%22%3A%22B4B7Y-BB2J-M%22%2C%22event_id%22%3A642014217%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22order_quantity%22%3A%221",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "AddToCart",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "training straight leg regular leggings",
+   "cd[content_category]": "womens>apparel>leggings>full_length",
+   "cd[content_ids]": "[39795637977290]",
+   "cd[content_type]": "product",
+   "cd[value]": "42.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:39:49.471",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "AddToCart",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "training straight leg regular leggings",
+   "cd[content_category]": "womens>apparel>leggings>full_length",
+   "cd[content_ids]": "[39795637977290]",
+   "cd[content_type]": "product",
+   "cd[value]": "42.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:39:49.472",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "AddToCart",
+  "account": "1263319854288554",
+  "event_id": "79fa367f-8b0d-49af-091e-4314ffad913c",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[cart_id]": "no cart id",
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - AddToCart",
+   "cd[content_ids]": "[\"6806366224586\"]",
+   "cd[contents]": "[{\"id\":\"6806366224586\",\"quantity\":1,\"name\":\"Training Straight Leg Regular Leggings\",\"brand\":\"Gymshark\",\"category\":\"Womens>Apparel>Leggings>full_length\",\"variant\":\"39795637977290\",\"item_price\":42}]",
+   "cd[value]": "42"
+  },
+  "flags": [],
+  "time": "15:39:49.473",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "AddToCart",
+  "account": "293240424340622",
+  "event_id": "79fa367f-8b0d-49af-091e-4314ffad913c",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[cart_id]": "no cart id",
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - AddToCart",
+   "cd[content_ids]": "[\"6806366224586\"]",
+   "cd[contents]": "[{\"id\":\"6806366224586\",\"quantity\":1,\"name\":\"Training Straight Leg Regular Leggings\",\"brand\":\"Gymshark\",\"category\":\"Womens>Apparel>Leggings>full_length\",\"variant\":\"39795637977290\",\"item_price\":42}]",
+   "cd[value]": "42"
+  },
+  "flags": [],
+  "time": "15:39:49.477",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:49.480",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "addtocart",
+  "account": "2618098611272",
+  "event_id": 642014217,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": "B4B7Y-BB2J-M",
+   "event_id": 642014217,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "order_quantity": "1",
+   "value": 42,
+   "currency": "USD",
+   "line_items": [
+    {
+     "product_id": 39795637977290,
+     "product_category": "womens>apparel>leggings>full_length"
+    }
+   ],
+   "aem_product_id": [
+    "6806366224586"
+   ]
+  },
+  "flags": [],
+  "time": "15:39:49.490",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=addtocart&ed=%7B%22sku%22%3A%22B4B7Y-BB2J-M%22%2C%22event_id%22%3A642014217%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22order_quantity%22%3A%221%2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "42.00",
+   "data": "event=add_to_cart;ads_data_redaction=false;id=6806366224586"
+  },
+  "flags": [],
+  "time": "15:39:51.395",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797953989363&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

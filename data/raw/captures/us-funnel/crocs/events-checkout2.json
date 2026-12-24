@@ -1,0 +1,98 @@
+[
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:38:56.063Z",
+    "event": "LandingPageView",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:38:56.064Z",
+    "event": "ViewContent",
+    "event_id": "584d9dd6685ff3208a4a494eed70e99e",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "content_id": "10001001",
+      "content_type": "product",
+      "content_name": "Classic Clog",
+      "content_category": "clogs",
+      "price": 49.99,
+      "value": 49.99,
+      "currency": "USD"
+    }
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:38:56.064Z",
+    "event": "Pageview",
+    "event_id": "1ab52460f4a0948f71e9bcb28210fe6b",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:38:56.297Z",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:39:07.756Z",
+    "event": "EngagedSession",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "lpv_trigger_type": "second_jump"
+    }
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:39:07.756Z",
+    "event": "Pageview",
+    "event_id": "e6203a0cc7e76b1dc58166b74ce3e966",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:39:07.959Z",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s7-checkout",
+    "t": "2026-12-22T12:39:34.636Z",
+    "event": "Download",
+    "event_id": "5faeaa2155a43e878e820669210056a1",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  }
+]

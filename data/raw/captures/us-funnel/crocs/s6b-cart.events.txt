@@ -1,0 +1,21 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/crocs/s6b-cart.har  entries=233  landing=https://www.crocs.com/cart  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 0)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+12:46:39.087 ga4        page_view                    G-X7RQFKSCL7           204 None                        | 
+12:46:39.088 ga4        None                         G-X7RQFKSCL7             0 None                        | 
+12:46:39.796 microsoft  consent                      4031574                  0 None                        | 
+12:46:39.798 microsoft  pageLoad                     4031574                  0 None                        | 
+12:46:39.798 microsoft  custom                       4031574                  0 None                        | 
+12:46:39.917 snap       None                         None                     0 None                       ["u_scsid"] | 
+12:46:40.542 reddit     None                         None                   200 None                        | 
+12:46:40.544 reddit     PageVisit                    t2_e2wn7j2r            200 abee0292-c7aa-428e-86ac-3d…  | 
+12:46:44.093 ga4        view_cart                    G-X7RQFKSCL7           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'amazon_ads': 10, 'ttd': 1, 'ga4': 3, 'microsoft': 3, 'snap': 2, 'reddit': 2, 'linkedin': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/crocs/s6b-cart.events.json

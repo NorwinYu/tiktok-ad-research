@@ -1,0 +1,50 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out-r3/nike/r3-rep1-1-home.har  entries=528  landing=https://www.nike.com/  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics-ipv6.tiktokw.us', 'analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 0), ('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:35:32.079 google_ads page_view                    None                   200 None                        | 
+15:35:41.820 google_ads page_view                    DC-4171764             200 None                        | 
+15:35:42.168 ga4        page_view                    G-QTVTHYLBQS           200 None                        | 
+15:35:42.173 ga4        misc_payload_emea            G-QTVTHYLBQS           200 None                        | 
+15:35:42.175 ga4        misc_payload_apac            G-QTVTHYLBQS           200 None                        | 
+15:35:42.176 ga4        misc_payload_na              G-QTVTHYLBQS           200 None                        | 
+15:35:42.179 ga4        misc_payload_global          G-QTVTHYLBQS           200 None                        | 
+15:35:43.866 snap       PAGE_VIEW                    33a360ef-51f9-46b3-93f… 200 60ab5bc5-2dee-41d3-abe2-38… ["u_c1", "u_hem", "u_sclid", "u_scsid"] | {"e_tid": "", "e_ni": "0", "e_pr": "0", "e_iids": "", "e_cur": "USD", "e_ic": ""}
+15:35:44.043 google_ads remarketing                  947143981              200 None                        | 
+15:35:44.044 google_ads remarketing                  1019013699             200 None                        | {"label": "jwGxCMWNm1sQw9Tz5QM", "data": "ecomm_prodid=;ecomm_totalvalue=0"}
+15:35:44.044 floodlight None/None                    None                     0 None                        | 
+15:35:45.150 reddit     None                         None                   200 None                        | 
+15:35:45.153 reddit     PageVisit                    t2_1rfhkf4r            200 a83a9af580d5daf2baba86c168…  | {"m.conversionId": "a83a9af580d5daf2baba86c16846f9cf992e1dda44f1aedde02e5ad697d32083"}
+15:35:49.065 snap       None                         None                   200 None                       ["u_scsid"] | 
+15:35:50.107 meta       PageView                     753367016113185        200 60ab5bc5-2dee-41d3-abe2-38…  | 
+15:35:50.133 pinterest  None                         2616816324064          200 None                       ["gtm_version", "np"] | 
+15:35:50.134 pinterest  pagevisit                    2616816324064          200 60ab5bc5-2dee-41d3-abe2-38…  | {"event_id": "60ab5bc5-2dee-41d3-abe2-38f11f770099", "np": "gtm", "gtm_version": "legacy", "line_items": [{"pr…
+15:35:50.135 pinterest  init                         2616816324064          200 None                       ["gtm_version", "np"] | 
+15:35:50.536 tiktok     LandingPageView              CCUOCJ3C77UDPV42FEH0   200                            ["anonymous_id"] | 
+15:35:50.536 tiktok     Pageview                     CCUOCJ3C77UDPV42FEH0   200                            ["anonymous_id"] | 
+15:35:53.984 microsoft  consent                      175017889              204 None                        | 
+15:35:53.991 microsoft  pageLoad                     175017889              204 None                        | 
+15:35:53.991 microsoft  custom                       175017889              204 None                        | {"pagetype": "home"}
+15:36:00.540 tiktok     EngagedSession               CCUOCJ3C77UDPV42FEH0   200                            ["anonymous_id"] | {"lpv_trigger_type": "duration_10s"}
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'amazon_ads': 7, 'ttd': 5, 'google_ads': 7, 'ga4': 6, 'snap': 3, 'floodlight': 1, 'reddit': 2, 'meta': 1, 'pinterest': 4, 'tiktok': 3, 'microsoft': 3}
+
+TikTok events: 3
+  LandingPageView        pixel=CCUOCJ3C77UDPV42FEH0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "LandingPageView", "event_id": "", "message_id": "messageId-1798040150535-9743864999965-CCUOCJ3C77UDPV42FEH0", "is_onsite": false, "timestamp": "2026-12-23T15:35:50.535Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530"}, "pixel": {"code": "CCUOCJ3C77UDPV42FEH0", "runtime": "1"}, "page": {"url": "https://www.nike.com/", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "837a4e47-fee6-11f1-9e4a-2a771a005429::Q5CFc4bSjObSOHp-wWwI-CCUOCJ3C77UDPV42FEH0", "pageview_id": "837a4e47-fee6-11f1-9e4a-2a771a005429-JN98F.0.0::837a2d3d-fee6-11f1-9e4a-2a771a005429-CCUOCJ3C77UDPV42FEH0", "variation_id": "default", "csid": "1798040150531::Ivr5lx-lqrXiGkruUxfj", "page_csid": "1798040150532::SEXsXoJ6R19boi1oN82O", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"trigger_source": "pixel_self", "ppf": [], "vids": "76936273,77502531,77537398"}, "properties": {}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+  Pageview               pixel=CCUOCJ3C77UDPV42FEH0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "Pageview", "event_id": "", "message_id": "messageId-1798040150533-4734531858301-CCUOCJ3C77UDPV42FEH0", "is_onsite": false, "timestamp": "2026-12-23T15:35:50.533Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530"}, "pixel": {"code": "CCUOCJ3C77UDPV42FEH0", "runtime": "1"}, "page": {"url": "https://www.nike.com/", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "837a4e47-fee6-11f1-9e4a-2a771a005429::Q5CFc4bSjObSOHp-wWwI-CCUOCJ3C77UDPV42FEH0", "pageview_id": "837a4e47-fee6-11f1-9e4a-2a771a005429-JN98F.0.0::837a2d3d-fee6-11f1-9e4a-2a771a005429-CCUOCJ3C77UDPV42FEH0", "variation_id": "default", "csid": "1798040150531::Ivr5lx-lqrXiGkruUxfj", "page_csid": "1798040150532::SEXsXoJ6R19boi1oN82O", "csct": 1, "css": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"ppf": [{"id": 7, "d": 9600, "f": [{"id": 19, "d": 0}, {"id": 1, "d": 400}, {"id": 19, "d": 0}, {"id": 2, "d": 4200}, {"id": 18, "d": 100}, {"id": 15, "d": 0}, {"id": 6, "d": 200}, {"id": 8, "d": 0}, {"id": 9, "d": 0}, {"id": 11, "d": 0}, {"id": 4, "d": 1700}, {"id": 22, "d": 1000}, {"id": 3, "d": 2900}, {"id": 19, "d": 0}, {"id": 16, "d": 0}, {"id": 17, "d": 100}]}], "vids": "76936273,77502531,77537398"}, "properties": {}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+  EngagedSession         pixel=CCUOCJ3C77UDPV42FEH0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "EngagedSession", "event_id": "", "message_id": "messageId-1798040160540-2345911281654-CCUOCJ3C77UDPV42FEH0", "is_onsite": false, "timestamp": "2026-12-23T15:36:00.540Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530"}, "pixel": {"code": "CCUOCJ3C77UDPV42FEH0", "runtime": "1"}, "page": {"url": "https://www.nike.com/", "referrer": "", "load_progress": "2"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "837a4e47-fee6-11f1-9e4a-2a771a005429::Q5CFc4bSjObSOHp-wWwI-CCUOCJ3C77UDPV42FEH0", "pageview_id": "837a4e47-fee6-11f1-9e4a-2a771a005429-JN98F.0.0::837a2d3d-fee6-11f1-9e4a-2a771a005429-CCUOCJ3C77UDPV42FEH0", "variation_id": "default", "csid": "1798040150531::Ivr5lx-lqrXiGkruUxfj", "page_csid": "1798040150532::SEXsXoJ6R19boi1oN82O", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"trigger_source": "pixel_self", "ppf": [{"id": 6, "d": 3600}, {"id": 5, "d": 0}], "vids": "76936273,77502531,77537398"}, "properties": {"lpv_trigger_type": "duration_10s"}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+wrote /Users/binghong/tiktok-ad-research/toolkit/out-r3/nike/r3-rep1-1-home.events.json

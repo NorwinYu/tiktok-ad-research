@@ -1,0 +1,14 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/dollartree.com/r2-s0-landing.har  entries=289  landing=https://www.dollartree.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLIC  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:44:12.955 ga4        page_view                    G-B224PK6JGF           204 None                        | 
+16:44:12.955 ga4        None                         G-B224PK6JGF           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'ga4': 2}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/dollartree.com/r2-s0-landing.events.json

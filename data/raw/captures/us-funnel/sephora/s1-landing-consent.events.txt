@@ -1,0 +1,26 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/sephora/s1-landing-consent.har  entries=312  landing=https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWNmOTJiZGY5MQ.js', 200), ('/i18n/pixel/static/identify_14b81ed9.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+11:43:08.082 google_ads gtag.config                  876588114              200 None                        | {"data": "event=gtag.config"}
+11:43:08.085 google_ads page_view                    AW-876588114           200 None                        | 
+11:43:08.235 google_ads gtag.config                  857992431              200 None                        | {"data": "event=gtag.config"}
+11:43:08.238 google_ads page_view                    AW-857992431           200 None                        | 
+11:43:08.910 google_ads gtag.config                  1072439557             200 None                        | {"data": "event=gtag.config"}
+11:43:08.913 google_ads page_view                    AW-1072439557          200 None                        | 
+11:43:09.612 google_ads gtag.config                  969432509              200 None                        | {"data": "event=gtag.config"}
+11:43:09.615 google_ads page_view                    969432509              200 GG_1457444927.1797939790    | {"label": "h9mNCNCpiuoZEL27oc4D", "data": "event=gtag.config", "ecsid": "388547819.1797939790"}
+11:43:09.718 google_ads page_view                    AW-969432509           200 None                        | 
+11:43:10.068 google_ads page_view                    DC-5878462             200 None                        | 
+11:43:11.324 google_ads page_view                    969432509                0 None                        | {"label": "h9mNCNCpiuoZEL27oc4D", "data": "event=gtag.config", "ecsid": "388547819.1797939790"}
+11:43:11.719 reddit     None                         None                   200 None                        | 
+11:43:12.916 snap       None                         None                   200 None                       ["u_scsid"] | 
+11:43:24.347 floodlight None/None                    None                     0 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 22, 'reddit': 1, 'snap': 2, 'floodlight': 3}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/sephora/s1-landing-consent.events.json

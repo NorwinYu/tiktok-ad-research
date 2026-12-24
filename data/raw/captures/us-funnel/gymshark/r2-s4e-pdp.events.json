@@ -1,0 +1,1730 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "0afe21dc-714b-4c22-41ff-40bcf3476444",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806737977546\"]",
+   "cd[contents]": "[{\"id\":\"6806737977546\",\"quantity\":1,\"name\":\"Storm Seamless Leggings\",\"brand\":\"Gymshark\",\"category\":\"Womens>Apparel>Leggings>full_length\",\"item_price\":60}]",
+   "cd[value]": "60"
+  },
+  "flags": [],
+  "time": "15:33:00.977",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.073",
+  "status": 304,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.074",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.099",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&en=page_view&dl=https%3A%2F%2",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.238",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&en=page_view&dl=https%3A%2F%2",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:01.244",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/823557903/?random=1797953581242&cv=11&fst=1797953581242&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:01.245",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/823557903/?random=1797953581242&cv=11&fst=1797953581242&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.247",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&tid=AW-823557903&dl=https%3A%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:01.252",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/933026149/?random=1797953581250&cv=11&fst=1797953581250&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:01.252",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/933026149/?random=1797953581250&cv=11&fst=1797953581250&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.254",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&tid=AW-933026149&dl=https%3A%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806794666186,6806741582026,6806737813706,6806297247946,6806288531658,6806233350346,6806005416138,6805281210570,6806618964170,6806814130378"
+  },
+  "flags": [],
+  "time": "15:33:01.262",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797953581259&cv=11&fst=1797953581259&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806794666186,6806741582026,6806737813706,6806297247946,6806288531658,6806233350346,6806005416138,6805281210570,6806618964170,6806814130378"
+  },
+  "flags": [],
+  "time": "15:33:01.262",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797953581259&cv=11&fst=1797953581259&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "60.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806737977546"
+  },
+  "flags": [],
+  "time": "15:33:01.265",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797953581263&cv=11&fst=1797953581263&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "60.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806737977546"
+  },
+  "flags": [],
+  "time": "15:33:01.265",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797953581263&cv=11&fst=1797953581263&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item_list",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.266",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&tid=AW-11110630210&en=view_it",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.266",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Storm%20Seamless%20Leggings%20-%20Black%2FDark%20Grey%20%7C%20Gymshark&tid=AW-11110630210&en=view_it",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.267",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 2122610928,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 2122610928,
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.268",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A2122610928%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=1797953581268&dep=5%2CEVENT_TAGS_ABSE",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 1774888689,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 1774888689,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.268",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22event_id%22%3A1774888689%2C%22order_quantity%22%3A%221%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 619789061,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798341173450,
+     "inStock": true,
+     "inventoryQuantity": 162,
+     "price": 60,
+     "size": "xxs",
+     "sku": "B5B8O-BB3K-XXS",
+     "barcode": "5063699536279"
+    },
+    {
+     "id": 39798391505098,
+     "inStock": true,
+     "inventoryQuantity": 891,
+     "price": 60,
+     "size": "xs",
+     "sku": "B5B8O-BB3K-XS",
+     "barcode": "5063699535623"
+    },
+    {
+     "id": 39798364635338,
+     "inStock": true,
+     "inventoryQuantity": 2505,
+     "price": 60,
+     "size": "s",
+     "sku": "B5B8O-BB3K-S",
+     "barcode": "5063699545912"
+    },
+    {
+     "id": 39798376661194,
+     "inStock": true,
+     "inventoryQuantity": 2437,
+     "price": 60,
+     "size": "m",
+     "sku": "B5B8O-BB3K-M",
+     "barcode": "5063699536286"
+    },
+    {
+     "id": 39798297034954,
+     "inStock": true,
+     "inventoryQuantity": 1127,
+     "price": 60,
+     "size": "l",
+     "sku": "B5B8O-BB3K-L",
+     "barcode": "5063699535708"
+    },
+    {
+     "id": 39798302081226,
+     "inStock": true,
+     "inventoryQuantity": 365,
+     "price": 60,
+     "size": "xl",
+     "sku": "B5B8O-BB3K-XL",
+     "barcode": "5063699537887"
+    },
+    {
+     "id": 39798299525322,
+     "inStock": true,
+     "inventoryQuantity": 143,
+     "price": 60,
+     "size": "xxl",
+     "sku": "B5B8O-BB3K-XXL",
+     "barcode": "5063699536910"
+    }
+   ],
+   "event_id": 619789061,
+   "currency": "USD",
+   "value": 60,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.269",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22sku%22%3A%5B%7B%22id%22%3A39798341173450%2C%22inStock%22%3Atrue%2C%22inventoryQuantity%22%3A162%2C%22price%22%3A60%2C%22size%22%3A%22xxs%22%2C",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.271",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.272",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "storm seamless leggings",
+   "cd[content_category]": "womens>apparel>leggings>full_length",
+   "cd[content_ids]": "[6806737977546]",
+   "cd[content_type]": "product",
+   "cd[value]": "60.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:33:01.272",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "storm seamless leggings",
+   "cd[content_category]": "womens>apparel>leggings>full_length",
+   "cd[content_ids]": "[6806737977546]",
+   "cd[content_type]": "product",
+   "cd[value]": "60.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:33:01.273",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.315",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T0R",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.316",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=c059f6d9-8418-43e0-a81c-784ad3b92e5e&bo=2&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.316",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=c059f6d9-8418-43e0-a81c-784ad3b92e5e&bo=3&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.318",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=c059f6d9-8418-43e0-a81c-784ad3b92e5e&bo=4&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "view_item",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {
+   "gc": "USD",
+   "pagetype": "product",
+   "prodid": "6806737977546"
+  },
+  "flags": [],
+  "time": "15:33:01.318",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=c059f6d9-8418-43e0-a81c-784ad3b92e5e&bo=5&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:01.490",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 1774888689,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1774888689,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.664",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=viewcontent&ed=%7B%22event_id%22%3A1774888689%2C%22order_quantity%22%3A%221%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=1797",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 2122610928,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 2122610928,
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.664",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A2122610928%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=1797953581664&dep=5%2CEVENT_TAGS_ABSENT",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 619789061,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798341173450,
+     "inStock": true,
+     "inventoryQuantity": 162,
+     "price": 60,
+     "size": "xxs",
+     "sku": "B5B8O-BB3K-XXS",
+     "barcode": "5063699536279"
+    },
+    {
+     "id": 39798391505098,
+     "inStock": true,
+     "inventoryQuantity": 891,
+     "price": 60,
+     "size": "xs",
+     "sku": "B5B8O-BB3K-XS",
+     "barcode": "5063699535623"
+    },
+    {
+     "id": 39798364635338,
+     "inStock": true,
+     "inventoryQuantity": 2505,
+     "price": 60,
+     "size": "s",
+     "sku": "B5B8O-BB3K-S",
+     "barcode": "5063699545912"
+    },
+    {
+     "id": 39798376661194,
+     "inStock": true,
+     "inventoryQuantity": 2437,
+     "price": 60,
+     "size": "m",
+     "sku": "B5B8O-BB3K-M",
+     "barcode": "5063699536286"
+    },
+    {
+     "id": 39798297034954,
+     "inStock": true,
+     "inventoryQuantity": 1127,
+     "price": 60,
+     "size": "l",
+     "sku": "B5B8O-BB3K-L",
+     "barcode": "5063699535708"
+    },
+    {
+     "id": 39798302081226,
+     "inStock": true,
+     "inventoryQuantity": 365,
+     "price": 60,
+     "size": "xl",
+     "sku": "B5B8O-BB3K-XL",
+     "barcode": "5063699537887"
+    },
+    {
+     "id": 39798299525322,
+     "inStock": true,
+     "inventoryQuantity": 143,
+     "price": 60,
+     "size": "xxl",
+     "sku": "B5B8O-BB3K-XXL",
+     "barcode": "5063699536910"
+    }
+   ],
+   "event_id": 619789061,
+   "currency": "USD",
+   "value": 60,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:33:01.664",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:06.490",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797953592410-4564008252985-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:33:12.410Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-kbopC.5.0::005c1683-fe1d-11f1-97e5-36980176c3e5-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 7000,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 600
+       },
+       {
+        "id": 24,
+        "d": 300
+       },
+       {
+        "id": 6,
+        "d": 3100
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 3800
+       },
+       {
+        "id": 23,
+        "d": 300
+       },
+       {
+        "id": 22,
+        "d": 800
+       },
+       {
+        "id": 3,
+        "d": 5000
+       },
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 16,
+        "d": 100
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "d": 1600
+     },
+     {
+      "id": 3,
+      "d": 300
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.460972.476514::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:33:12.410",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "ViewContent",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {
+   "content_id": 6806737977546,
+   "content_type": "product_group",
+   "content_name": "storm seamless leggings",
+   "quantity": 1,
+   "price": "60.00",
+   "value": "60.00",
+   "currency": "USD"
+  },
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "ViewContent",
+   "event_id": "",
+   "message_id": "messageId-1797953592410-8087703746475-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:33:12.410Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-kbopC.5.0::005c1683-fe1d-11f1-97e5-36980176c3e5-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 6,
+      "d": 700,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.460972.476514::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "content_id": 6806737977546,
+    "content_type": "product_group",
+    "content_name": "storm seamless leggings",
+    "quantity": 1,
+    "price": "60.00",
+    "value": "60.00",
+    "currency": "USD"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:33:12.411",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EnrichAM",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "EnrichAM",
+   "event_id": "",
+   "message_id": "messageId-1797953592411-9519280060986-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:33:12.411Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-kbopC.5.0::005c1683-fe1d-11f1-97e5-36980176c3e5-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 6,
+      "d": 500,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.460972.476514::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:33:12.411",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953592617-2274381575172",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:33:12.617Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885",
+     "external_id": "GA1.1.494467307.1797953057",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-kbopC.5.0::005c1683-fe1d-11f1-97e5-36980176c3e5",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 5,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "ppf": [
+     {
+      "id": 6,
+      "d": 300,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.460972.476514::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Storm Seamless Leggings - Black/Dark Grey\",\"og:description\":\"Shop the Storm Seamless Leggings in black/dark grey. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Storm Seamless Leggings - Black/Dark Grey\",\"twitter:description\":\"Shop the Storm Seamless Leggings in black/dark grey. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$60\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806737977546\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":4.2,\"reviewCount\":69,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-21T23:42:11.000+00:00\",\"description\":\"I was very excited to purchase these pants and they did not disappoint. I do think that they’re overall a little bit more compressive than other items that I have of the same size but I just think that gymshark is a little inconsistent with their sizing.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-16T01:10:33.000+00:00\",\"description\":\"Love it . Good fit to body ! Makes your waist smaller . Good material\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"leggings\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"xxs\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-XXS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699536279\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"xs\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699535623\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"s\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699545912\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"m\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699536286\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"l\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699535708\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"xl\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699537887\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Storm Seamless Leggings\",\"description\":\"ENTER YOUR VILLAIN ERAStorm. The lifting collection designed to make you feel strong, sculpted and unstoppable. It’s time to lock in and get to work.\\nSculpting fit accentuates your shape\\nBreathable mesh ventilation keeps you cool while you’re working\\nPhysique-enhancing seams &amp;amp; contouring boost your glutes\\nLightning jacquard design makes you look and feel like a baddie\\nSquat-proof so you can go all out on leg day\\nSIZE &amp;amp; FIT\\nHigh-waisted\\nRegular length\\nModel is  5&apos;10&quot; and wears size S\\nMATERIALS &amp;amp; CARE63% Polyester, 23% Nylon, 14% ElastaneSKU: B5B8O-BB3K\",\"size\":\"xxl\",\"sku\":\"B5B8O-BB3K\",\"mpn\":\"B5B8O-BB3K-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Storm_Seamless_Leggings_GS_Black_GS_Dark_Grey_B5B8O_BB3K_01.jpg?v=1795015535\",\"url\":\"https://www.gymshark.com/products/gymshark-storm-seamless-leggings-leggings-black-aw26?utm_medium=paid_social&amp;utm_source=meta&amp;utm_campaign=DR_USA_PBA_CON_Catalogue_BAU_Female_Broad_Dec26&amp;utm_content=120250205448040477&amp;utm_term=120250205453870477&amp;utm_ID=DR_USA_Female_Broad_BlackStaples&amp;media_type=image&amp;fbclid=PAYW9leAWXc7tleHRuA2FlbQEwAHBkb2YCYWRpZAGrOEU2Ain9c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGntANVFZYQuPn_5ZhsptmennwMPQemhnRhVFn8hEKSPlx9VWUo7D-8V_DDZSc_aem_R9WdtBcR0cWrtTTdZS8ouQ&amp;campaign_id=120250205444600477&amp;ad_id=120250205453870477&amp;utm_id=120250205444600477\",\"gtin\":\"5063699536910\",\"additionalProperty\":[{\"@type\":\"PropertyValue\",\"name\":\"SOFT, STRETCHY FABRIC\",\"value\":\"With sculpting compression\"},{\"@type\":\"PropertyValue\",\"name\":\"PHYSIQUE-ENHANCING SEAMS\",\"value\":\"To boost your glutes\"},{\"@type\":\"PropertyValue\",\"name\":\"BREATHABLE MESH\",\"value\":\"Keeps you cool while you’re working\"}],\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Storm Seamless Leggings - Black/Dark Grey | Gymshark\",\"meta:description\":\"Shop the Storm Seamless Leggings in black/dark grey. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:33:12.618",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.221",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.416",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.417",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797953581074&eventSource=amzn.js&uuid=16a6f3d0-eb44-4d0f-8a07-c4020c0b019d&asi=amzn1.1.1797953115000.d97ae",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.417",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.428",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_av89e34j/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_av89e34j",
+  "event_id": "c91e0a46-6038-4d9a-9924-4c0c20e166a6",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:13.429",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_av89e34j",
+  "event_id": "692e35111746cd83a17988a2fca99dfb473b11d3e87b38e88e32d47c8b9a025d",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "692e35111746cd83a17988a2fca99dfb473b11d3e87b38e88e32d47c8b9a025d"
+  },
+  "flags": [],
+  "time": "15:33:13.429",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_av89e34j",
+  "event_id": "05aaf869edb07407def467c550996460b0179061dc05e1b115406d1b5e347810",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.products": "[{\"id\":\"6806737977546\",\"name\":\"storm seamless leggings\",\"category\":\"womens>apparel>leggings>full_length\"}]",
+   "m.conversionId": "05aaf869edb07407def467c550996460b0179061dc05e1b115406d1b5e347810"
+  },
+  "flags": [],
+  "time": "15:33:13.430",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:13.556",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/823557903/?random=1797953581242&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:14.610",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:33:15.760",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/933026149/?random=1797953581250&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "60.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806737977546"
+  },
+  "flags": [],
+  "time": "15:33:15.761",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797953581263&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806794666186,6806741582026,6806737813706,6806297247946,6806288531658,6806233350346,6806005416138,6805281210570,6806618964170,6806814130378"
+  },
+  "flags": [],
+  "time": "15:33:15.958",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797953581259&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:16.689",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:33:17.695",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-storm-seamless-leggings-leggings-black-aw26",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ }
+]

@@ -1,0 +1,534 @@
+{
+ "deep.sizing": {
+  "intro": [
+   "没有任何账户的花费或投放数据，AdCurrent 的榜单只给排名不给金额。所以这里不给出单个账户的金额，只给三样东西：每 1000 万美元受影响花费对应的量级、一个需要相信什么才成立的情景表、按顺序排列的账户清单。所有数字是情景算术，不是预测。",
+   "There is no spend or delivery data for any account, and AdCurrent's list gives ranks without amounts. So no per-account dollar figure is given here. Three things are: the magnitude per $10 million of affected spend, a what-you-need-to-believe scenario table, and an ordered account list. Every number is scenario arithmetic, not a forecast."
+  ],
+  "pcols": [
+   [
+    "问题类型",
+    "Problem type"
+   ],
+   [
+    "样本中的账户",
+    "Accounts in the sample"
+   ],
+   [
+    "转化成本的情景区间",
+    "Scenario range for cost per conversion"
+   ],
+   [
+    "每 1000 万美元受影响花费",
+    "Per $10M of affected spend"
+   ],
+   [
+    "用哪个内部数字替换假设",
+    "Internal number that replaces the assumption"
+   ]
+  ],
+  "prows": [
+   [
+    [
+     "标识值无效（R1）",
+     "Invalid identifier values (R1)"
+    ],
+    "Sephora, Gymshark, Crocs",
+    [
+     "改善 0.5% 到 8%",
+     "0.5% to 8% better"
+    ],
+    [
+     "5 万到 80 万美元",
+     "$50K to $800K"
+    ],
+    [
+     "各匹配键的有效率；修复前后的匹配率",
+     "Validity rate per match key; match rate before and after the fix"
+    ]
+   ],
+   [
+    [
+     "两条通道无法去重、服务端事件质量（R4、R11）",
+     "No dedup across paths; server event quality (R4, R11)"
+    ],
+    "Gymshark, Samsung, State Farm, Ulta",
+    [
+     "改善 0 到 4%",
+     "0 to 4% better"
+    ],
+    [
+     "0 到 40 万美元",
+     "$0 to $400K"
+    ],
+    [
+     "按来源拆分的事件数、去重率、服务端事件带 ttclid 或 _ttp 的比例",
+     "Events by source, dedup rate, share of server events with ttclid or _ttp"
+    ]
+   ],
+   [
+    [
+     "事件比 Meta 少（R5）",
+     "Fewer events than Meta (R5)"
+    ],
+    "Sephora, Samsung, State Farm, Ulta",
+    [
+     "改善 0 到 2%",
+     "0 to 2% better"
+    ],
+    [
+     "0 到 20 万美元",
+     "$0 to $200K"
+    ],
+    [
+     "各标准事件的日均量，与 Meta 同名事件对比",
+     "Daily volume per standard event against Meta's equivalents"
+    ]
+   ],
+   [
+    [
+     "只有像素，没有服务端通道（R15）",
+     "Pixel only, no server path (R15)"
+    ],
+    [
+     "Ulta；Sephora、Nike、State Farm 待核实",
+     "Ulta; Sephora, Nike, State Farm to verify"
+    ],
+    [
+     "平台公布的平均值：改善 15%",
+     "Platform-published average: 15% better"
+    ],
+    [
+     "约 150 万美元",
+     "About $1.5M"
+    ],
+    [
+     "只用像素的账户占比和花费占比",
+     "Share of accounts and of spend that is pixel-only"
+    ]
+   ],
+   [
+    [
+     "完全没有网页信号（R7、R12）",
+     "No web signal at all (R7, R12)"
+    ],
+    [
+     "AT&T、Verizon、Liberty Mutual、Capital One；Lego 待核实",
+     "AT&T, Verizon, Liberty Mutual, Capital One; Lego to verify"
+    ],
+    [
+     "不适用。先要确认是否已有服务端回传",
+     "Not applicable until server-side reporting is confirmed or ruled out"
+    ],
+    [
+     "无法估算",
+     "Cannot be estimated"
+    ],
+    [
+     "这些账户的花费中转化目标的占比；是否已有 Events API 事件",
+     "Share of these accounts' spend on conversion objectives; whether Events API events exist"
+    ]
+   ],
+   [
+    [
+     "隐私信号没有给 TikTok（R10、R14）",
+     "Privacy signals not sent to TikTok (R10, R14)"
+    ],
+    "Sephora, Samsung, State Farm, AT&T",
+    [
+     "不作用于转化成本。价值在于不被移除",
+     "No effect on cost per conversion. The value is not being removed"
+    ],
+    [
+     "对应这些账户的全部网页信号",
+     "All web signal from these accounts"
+    ],
+    [
+     "带 LDU 的事件占比；因合规要求下线像素的账户数",
+     "Share of events with LDU; accounts that removed the pixel for compliance reasons"
+    ]
+   ]
+  ],
+  "assump": [
+   [
+    "换算方式：转化成本改善 x%，等于同样的转化量少花 x% 的预算，所以量级等于受影响花费乘以 x%。这是广告主一侧的效率价值，不是 TikTok 的收入。",
+    "Conversion: a cost per conversion x% better means the same conversions for x% less budget, so the magnitude is affected spend times x%. This is efficiency value on the advertiser's side, not TikTok revenue."
+   ],
+   [
+    "单个账户的参照：MediaRadar 称 2024 年美国前 10 大 TikTok 广告主每家至少花费 4500 万美元。假设其中 30% 是以网页转化为目标的花费（1350 万美元），标识修复对应约 7 万到 108 万美元一年，从只用像素转为双通道对应约 200 万美元。30% 是假设。",
+    "Per-account reference: MediaRadar reports each of the top 10 US TikTok advertisers spent at least $45 million in 2024. If 30% of that optimises to web conversions ($13.5 million), the identifier fix corresponds to about $70K to $1.08M a year, and moving from pixel-only to both paths to about $2M. The 30% is an assumption."
+   ]
+  ],
+  "gcols": [
+   [
+    "情景",
+    "Scenario"
+   ],
+   [
+    "以网页转化为目标的花费占比",
+    "Share of spend optimising to web conversions"
+   ],
+   [
+    "其中标识有问题的占比",
+    "Of which with identifier defects"
+   ],
+   [
+    "转化成本改善",
+    "Cost-per-conversion gain"
+   ],
+   [
+    "对应的效率价值",
+    "Efficiency value"
+   ]
+  ],
+  "grows": [
+   [
+    [
+     "低",
+     "Low"
+    ],
+    "20%",
+    "10%",
+    "0.5%",
+    [
+     "约 170 万美元",
+     "About $1.7M"
+    ]
+   ],
+   [
+    [
+     "中",
+     "Base"
+    ],
+    "30%",
+    "25%",
+    "3%",
+    [
+     "约 3800 万美元",
+     "About $38M"
+    ]
+   ],
+   [
+    [
+     "高",
+     "High"
+    ],
+    "40%",
+    "50%",
+    "8%",
+    [
+     "约 2.7 亿美元",
+     "About $272M"
+    ]
+   ]
+  ],
+  "gnote": [
+   "基数为 eMarketer 预测的 2026 年 TikTok 美国广告收入 170 亿美元。三列比例全部是假设，没有公开数据支持。高低相差 160 倍，说明在拿到内部数据之前这个数字不能用来做决策。能把区间收窄的两个内部数字是：网页转化目标的花费占比，以及标识有效率低于某个阈值的账户的花费占比。",
+   "The base is eMarketer's forecast of $17 billion in TikTok US ad revenue for 2026. All three ratios are assumptions with no public data behind them. Low and high differ by a factor of 160, which means the figure cannot support a decision before internal data is available. Two internal numbers would narrow it: the share of spend optimising to web conversions, and the share of spend on accounts whose identifier validity is below a set threshold."
+  ],
+  "acols": [
+   [
+    "顺序",
+    "Order"
+   ],
+   [
+    "账户",
+    "Account"
+   ],
+   [
+    "现状",
+    "Status"
+   ],
+   [
+    "主要问题",
+    "Main problem"
+   ],
+   [
+    "为什么排在这里",
+    "Why here"
+   ],
+   [
+    "第一步",
+    "First step"
+   ]
+  ],
+  "arows": [
+   [
+    "1",
+    "Gymshark",
+    [
+     "像素加服务端（强）",
+     "Pixel plus server path (strong)"
+    ],
+    [
+     "占位邮箱、去重 id 为空、同意时序丢事件",
+     "Placeholder email, empty dedup id, events lost to consent timing"
+    ],
+    [
+     "缺陷已测到，修复量小，最适合做对照实验",
+     "Defects measured, fixes small, best suited to a controlled test"
+    ],
+    [
+     "导出两条通道的事件数和去重率；去掉占位邮箱，补去重 id",
+     "Export events and dedup rate by path; drop the placeholder email and add a dedup id"
+    ]
+   ],
+   [
+    "2",
+    "Sephora",
+    [
+     "像素",
+     "Pixel"
+    ],
+    [
+     "空值哈希、搜索和购物车没有事件、没有 LDU",
+     "Empty-value hash, no search or cart events, no LDU"
+    ],
+    [
+     "缺陷已测到；2022 年有过 GPC 处罚，合规动机强",
+     "Defects measured; a 2022 GPC penalty gives a strong compliance motive"
+    ],
+    [
+     "修正 identify 调用；补事件；LDU 与 Meta 对齐",
+     "Fix the identify call; add events; align LDU with Meta"
+    ]
+   ],
+   [
+    "3",
+    "Crocs",
+    [
+     "像素加 Tealium（较可能）",
+     "Pixel plus Tealium (likely)"
+    ],
+    [
+     "标识为空对象；SDK 读取数据层",
+     "Identifier is an empty object; SDK reads the data layer"
+    ],
+    [
+     "TikTok Shop 头部卖家；修复可复制到其他 Tealium 客户",
+     "A top TikTok Shop seller; the fix carries over to other Tealium customers"
+    ],
+    [
+     "把已给 Meta 的 uuid 传给 TikTok；核对 Tealium 连接器",
+     "Pass TikTok the uuid already given to Meta; check the Tealium connector"
+    ]
+   ],
+   [
+    "4",
+    "Samsung (#23)",
+    [
+     "同意后才有像素，加 Tealium",
+     "Pixel after consent, plus Tealium"
+    ],
+    [
+     "浏览器端只有 Pageview，没有去重 id；规则 12 月 31 日到期",
+     "Pageview only in the browser, no dedup id; rule expires on 31 December"
+    ],
+    [
+     "前 25 名中已有像素的账户",
+     "A top-25 account that already has the pixel"
+    ],
+    [
+     "确认规则续期；核对服务端事件和去重",
+     "Confirm the rule is renewed; check server events and dedup"
+    ]
+   ],
+   [
+    "5",
+    "State Farm (#20)",
+    [
+     "像素",
+     "Pixel"
+    ],
+    [
+     "只有 Pageview；LDU 只给了 Meta",
+     "Pageview only; LDU sent to Meta only"
+    ],
+    [
+     "金融保险类唯一有像素的头部账户，可做受监管行业的样板",
+     "The only top finance and insurance account with the pixel; a template for regulated sectors"
+    ],
+    [
+     "报价流程事件、手动匹配、LDU",
+     "Quote-flow events, manual matching, LDU"
+    ]
+   ],
+   [
+    "6",
+    "Ulta Beauty (#12)",
+    [
+     "像素",
+     "Pixel"
+    ],
+    [
+     "只见 Pageview，没有去重 id",
+     "Pageview only seen, no dedup id"
+    ],
+    [
+     "漏斗没有测过",
+     "Funnel not tested"
+    ],
+    [
+     "补测商品页到结账",
+     "Test product page through checkout"
+    ]
+   ],
+   [
+    "7",
+    "Adobe (#5)",
+    [
+     "仅第三方扫描见到",
+     "Third-party scans only"
+    ],
+    [
+     "状态待核实",
+     "Status to verify"
+    ],
+    [
+     "前 5 名；19% 的公开扫描有 TikTok",
+     "Top 5; 19% of public scans show TikTok"
+    ],
+    [
+     "在账户内确认像素和事件",
+     "Confirm pixel and events in the account"
+    ]
+   ],
+   [
+    "8",
+    "AT&T (#10)",
+    [
+     "无像素；自有端点有 ttclid 字段",
+     "No pixel; own endpoint has a ttclid field"
+    ],
+    [
+     "没有网页信号，或纯服务端",
+     "No web signal, or server-only"
+    ],
+    [
+     "对 Meta 的隐私和标识配置成熟，说明不是能力问题",
+     "Its privacy and identity setup for Meta is mature, so capability is not the issue"
+    ],
+    [
+     "确认是否有 Events API；提供受监管行业方案",
+     "Confirm whether the Events API is used; offer the regulated-sector setup"
+    ]
+   ],
+   [
+    "9",
+    [
+     "Liberty Mutual (#3)、Verizon (#17)、Capital One (#18)",
+     "Liberty Mutual (#3), Verizon (#17), Capital One (#18)"
+    ],
+    [
+     "无像素，所有被扫描页面都是 0",
+     "No pixel; zero on every scanned page"
+    ],
+    [
+     "没有网页信号",
+     "No web signal"
+    ],
+    [
+     "行业合规顾虑，周期长",
+     "Sector compliance concerns; a long cycle"
+    ],
+    [
+     "给法务的书面说明；以 State Farm 为参照",
+     "A written brief for legal; State Farm as the reference"
+    ]
+   ],
+   [
+    "10",
+    [
+     "DoorDash (#25)、Uber",
+     "DoorDash (#25), Uber"
+    ],
+    [
+     "像素在商家招募页和登录流程",
+     "Pixel on merchant-acquisition and sign-in pages"
+    ],
+    [
+     "以应用为主",
+     "App-first"
+    ],
+    [
+     "网页像素只覆盖一小部分业务",
+     "The web pixel covers a small part of the business"
+    ],
+    [
+     "核对应用事件即可",
+     "Check app events only"
+    ]
+   ],
+   [
+    "11",
+    [
+     "Amazon (#1)、Walmart (#2)、Target (#4)",
+     "Amazon (#1), Walmart (#2), Target (#4)"
+    ],
+    [
+     "无像素；Amazon 用自有标签归因",
+     "No pixel; Amazon attributes with its own tags"
+    ],
+    [
+     "自有闭环",
+     "Closed loop"
+    ],
+    [
+     "不会装第三方像素",
+     "Will not install a third-party pixel"
+    ],
+    [
+     "不作为像素工作的对象",
+     "Not a target for pixel work"
+    ]
+   ]
+  ],
+  "notes": [
+   [
+    "排序依据是证据强度和修复难度，不是花费。前三个账户不在前 25 名，但缺陷已经测到，最快能拿到对照结果。",
+    "The order reflects strength of evidence and ease of fix, not spend. The first three accounts are outside the top 25, but their defects are measured and they give the fastest controlled result."
+   ]
+  ]
+ },
+ "deep.pilot": [
+  {
+   "t": [
+    "第 0 到 2 周：核对内部数据",
+    "Weeks 0 to 2: check internal data"
+   ],
+   "d": [
+    "12 个账户：按来源拆分的事件数、去重率、各匹配键的覆盖率和有效率、匹配质量评分、带 LDU 的事件占比。",
+    "Twelve accounts: events by source, dedup rate, coverage and validity per match key, match-quality score, share of events with LDU."
+   ]
+  },
+  {
+   "t": [
+    "第 2 到 4 周：3 个试点账户完成修复",
+    "Weeks 2 to 4: fixes on three pilot accounts"
+   ],
+   "d": [
+    "候选：Gymshark、Sephora、Crocs。修标识、补去重 id、加隐私字段。",
+    "Candidates: Gymshark, Sephora, Crocs. Fix identifiers, add the dedup id, add privacy fields."
+   ]
+  },
+  {
+   "t": [
+    "第 4 到 8 周：前后对比和拆分测试",
+    "Weeks 4 to 8: before-and-after comparison and split test"
+   ],
+   "d": [
+    "主指标：匹配率、去重率、归因转化数，修复后几天内可见。次要指标：转化成本；日均转化量不够时合并三个账户或延长。",
+    "Primary metrics: match rate, dedup rate and attributed conversions, visible within days of a fix. Secondary: cost per conversion; pool the three accounts or extend where daily conversions are too few."
+   ]
+  },
+  {
+   "t": [
+    "第 8 到 10 周：复盘并决定是否产品化",
+    "Weeks 8 to 10: readout and product decision"
+   ],
+   "d": [
+    "决定是否把修复做进合作伙伴模板和诊断规则，并用实测值替换本报告的情景区间。",
+    "Decide whether to build the fixes into partner templates and diagnostic rules, and replace this report's scenario ranges with measured values."
+   ]
+  }
+ ]
+}

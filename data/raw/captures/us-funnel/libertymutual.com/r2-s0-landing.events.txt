@@ -1,0 +1,22 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/libertymutual.com/r2-s0-landing.har  entries=149  landing=https://www.libertymutual.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTC  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:39:58.134 snap       None                         None                   200 None                       ["u_scsid"] | 
+16:39:59.130 meta       PageView                     1441372226170327       200 04f014d3416f3b7aa47b36f3dd…  | 
+16:40:01.050 google_ads gtag.config                  1034635325             200 None                        | {"data": "event=gtag.config;enable_event_matching_conversions=false"}
+16:40:01.054 google_ads page_view                    1034635325             200 GG_496863124.1797957601    ["em"] | {"label": "Ama2COOqneMDEL2Qre0D", "data": "event=gtag.config;enable_event_matching_conversions=false", "em": "…
+16:40:01.056 google_ads page_view                    AW-1034635325          200 None                        | 
+16:40:02.291 google_ads page_view                    1034635325               0 None                       ["em"] | {"label": "Ama2COOqneMDEL2Qre0D", "data": "event=gtag.config;enable_event_matching_conversions=false", "em": "…
+16:40:04.208 meta       PageView                     1393258665121793       200 97baebb52af58910b30bad607c…  | 
+16:40:04.475 ga4        page_view                    G-RKQSGSRYLS           204 None                        | 
+16:40:04.475 ga4        None                         G-RKQSGSRYLS           204 None                        | 
+16:40:09.481 ga4        first-paint                  G-RKQSGSRYLS           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'amazon_ads': 2, 'ttd': 4, 'snap': 2, 'meta': 2, 'google_ads': 7, 'ga4': 3}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/libertymutual.com/r2-s0-landing.events.json

@@ -1,0 +1,63 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out-r3/statefarm/r3-rep1-2-deep.har  entries=250  landing=https://www.statefarm.com/insurance/auto  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MA.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:45:37.401 snap       None                         None                   200 None                       ["u_scsid"] | 
+15:45:45.348 google_ads page_view                    None                   200 None                        | 
+15:45:45.363 google_ads gtag.config                  1054996086             200 None                        | {"data": "event=gtag.config"}
+15:45:45.365 google_ads page_view                    AW-1054996086          200 None                        | 
+15:45:45.381 google_ads gtag.config                  16704690769            200 None                        | {"data": "event=gtag.config"}
+15:45:45.383 google_ads page_view                    AW-16704690769         200 None                        | 
+15:45:45.398 google_ads gtag.config                  473928795              200 None                        | {"data": "event=gtag.config"}
+15:45:45.399 google_ads page_view                    AW-473928795           200 None                        | 
+15:45:45.414 google_ads gtag.config                  863397898              200 None                        | {"data": "event=gtag.config"}
+15:45:45.416 google_ads page_view                    AW-863397898           200 None                        | 
+15:45:45.430 google_ads gtag.config                  10985678050            200 None                        | {"data": "event=gtag.config"}
+15:45:45.432 google_ads page_view                    AW-10985678050         200 None                        | 
+15:45:45.447 google_ads gtag.config                  978444974              200 None                        | {"data": "event=gtag.config"}
+15:45:45.448 google_ads page_view                    AW-978444974           200 None                        | 
+15:45:45.460 google_ads page_view                    DC-4520290             200 None                        | 
+15:45:45.473 google_ads gtag.config                  1042761797             200 None                        | {"data": "event=gtag.config"}
+15:45:45.475 google_ads page_view                    AW-1042761797          200 None                        | 
+15:45:45.486 google_ads page_view                    DC-11227412            200 None                        | 
+15:45:45.499 google_ads gtag.config                  1026860104             200 None                        | {"data": "event=gtag.config"}
+15:45:45.501 google_ads page_view                    AW-1026860104          200 None                        | 
+15:45:45.514 google_ads gtag.config                  11248472729            200 None                        | {"data": "event=gtag.config"}
+15:45:45.516 google_ads page_view                    AW-11248472729         200 None                        | 
+15:45:45.529 google_ads gtag.config                  11220053904            200 None                        | {"data": "event=gtag.config"}
+15:45:45.532 google_ads gtag.config                  16907958140            200 None                        | {"data": "event=gtag.config"}
+15:45:45.534 google_ads page_view                    AW-11220053904         200 None                        | 
+15:45:45.548 google_ads gtag.config                  897895752              200 None                        | {"data": "event=gtag.config"}
+15:45:45.551 google_ads page_view                    AW-897895752           200 None                        | 
+15:45:45.565 google_ads gtag.config                  1038041437             200 None                        | {"data": "event=gtag.config"}
+15:45:45.567 google_ads page_view                    AW-1038041437          200 None                        | 
+15:45:45.583 ga4        Auto_LP_Stand_Organic        G-3WRNTYXP84           200 None                        | 
+15:45:45.587 ga4        page_view                    G-3WRNTYXP84           200 None                        | 
+15:45:45.603 google_ads page_view                    DC-11264551            200 None                        | 
+15:45:45.625 reddit     PageVisit                    t2_36kqcuu7            200 fe47637cbd06bcf5b370fa3925…  | {"m.conversionId": "fe47637cbd06bcf5b370fa3925eb246d899a90a55c0f713cba814f635a67c089"}
+15:45:45.639 google_ads conversion                   473928795              200 GG_1748286990.1798040746   ["em"] | {"label": "s_cJCK33iqMZENuo_uEB", "value": "0", "em": "tv.1", "ecsid": "153858894.1798040746"}
+15:45:45.642 floodlight None/None                    None                     0 None                        | 
+15:45:45.645 snap       PAGE_VIEW                    2f0ca4be-e310-4347-a68… 200 @-6cafdc63-687f-498b-bc2f-… ["u_c1", "u_sclid", "u_scsid"] | 
+15:45:45.658 meta       PageView                     1936962093151750       200 None                        | 
+15:45:45.676 meta       PageView                     528857779805042        200 4299025552470.396           | 
+15:45:45.838 tiktok     Pageview                     D71VDJJC77U0RAFV66Q0   200                            ["anonymous_id"] | 
+15:45:46.054 tiktok     Metadata                     D71VDJJC77U0RAFV66Q0   200                            ["anonymous_id"] | 
+15:45:47.302 google_ads conversion                   473928795                0 None                       ["em"] | {"label": "s_cJCK33iqMZENuo_uEB", "value": "0", "em": "tv.1", "ecsid": "153858894.1798040746"}
+15:45:50.763 microsoft  pageLoad                     5477625                204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'snap': 3, 'amazon_ads': 8, 'ttd': 3, 'google_ads': 56, 'ga4': 2, 'reddit': 1, 'floodlight': 3, 'meta': 2, 'tiktok': 2, 'microsoft': 1}
+
+TikTok events: 2
+  Pageview               pixel=D71VDJJC77U0RAFV66Q0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "Pageview", "event_id": "", "message_id": "messageId-1798040745837-9088195203124-D71VDJJC77U0RAFV66Q0", "is_onsite": false, "timestamp": "2026-12-23T15:45:45.837Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHS7FH44J3TBZW8X5D8540B_.tt.1.1798040698404"}, "pixel": {"code": "D71VDJJC77U0RAFV66Q0", "runtime": "1"}, "page": {"url": "https://www.statefarm.com/insurance/auto", "referrer": "", "load_progress": "2"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "cc1031aa-fee7-11f1-afd2-02001718151b::QdG7ZeZ-TPIZ3rtAyT62-D71VDJJC77U0RAFV66Q0", "pageview_id": "cc1031aa-fee7-11f1-afd2-02001718151b-dQi16.1.0::eaeaf411-fee7-11f1-8ec2-cae9b9cdeb35-D71VDJJC77U0RAFV66Q0", "variation_id": "default", "csid": "1798040698407::GiLEsGCy55h9JJ7R0Vge", "page_csid": "1798040698407::WDgFCEwJweusF66IAUjm", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"ppf": [{"id": 7, "d": 5400, "f": [{"id": 19, "d": 0}, {"id": 1, "d": 0}, {"id": 19, "d": 0}, {"id": 2, "d": 1300}, {"id": 18, "d": 0}, {"id": 15, "d": 500}, {"id": 6, "d": 1700}, {"id": 8, "d": 0}, {"id": 9, "d": 0}, {"id": 11, "d": 0}, {"id": 4, "d": 2300}, {"id": 22, "d": 600}, {"id": 3, "d": 3000}, {"id": 19, "d": 0}, {"id": 16, "d": 100}, {"id": 17, "d": 0}]}], "vids": "76936273,77502531,77537398", "inter_id": "1.38994.47429::0.0.0.0::0.0.0"}, "properties": {}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+  Metadata               pixel=D71VDJJC77U0RAFV66Q0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event_id": "", "message_id": "messageId-1798040746052-5174864562093", "is_onsite": false, "timestamp": "2026-12-23T15:45:46.052Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHS7FH44J3TBZW8X5D8540B_.tt.1.1798040698404"}, "pixel": {"code": "D71VDJJC77U0RAFV66Q0", "runtime": "1", "codes": "D71VDJJC77U0RAFV66Q0"}, "page": {"url": "https://www.statefarm.com/insurance/auto", "referrer": "", "load_progress": "2"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "cc1031aa-fee7-11f1-afd2-02001718151b::QdG7ZeZ-TPIZ3rtAyT62", "pageview_id": "cc1031aa-fee7-11f1-afd2-02001718151b-dQi16.1.0::eaeaf411-fee7-11f1-8ec2-cae9b9cdeb35", "variation_id": "default", "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36", "index": 1, "sessions": [{"csid": "1798040698407::GiLEsGCy55h9JJ7R0Vge", "page_csid": "1798040698407::WDgFCEwJweusF66IAUjm", "csct": 1, "pixel_code": "D71VDJJC77U0RAFV66Q0"}]}, "_inspection": {"ppf": [{"id": 6, "d": 1100}], "vids": "76936273,77502531,77537398", "inter_id": "1.38994.47429::0.0.0.0::0.0.0"}, "properties": {}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}, "action": "Metadata", "auto_collected_properties": {"page_trigger": "PageView", "content_data": {"open_graph": "{\"og:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/sf-logo-for-rich-links.jpg\",\"og:title\":\"Car Insurance | Free Auto Insurance Quote\",\"og:site_name\":\"State Farm\",\"og:type\":\"website\",\"og:description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"twitter:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/SF_Logo_Red_Standard_Horzintal.png\",\"twitter:card\":\"summary_large_image\",\"twitter:title\":\"Car Insurance | Free Auto Insurance Quote\",\"twitter:description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"twitter:site\":\"@@StateFarm\"}", "microdata": "[{\"dimensions\":{\"h\":24,\"w\":1139},\"properties\":{},\"subscopes\":[{\"dimensions\":{\"h\":24,\"w\":84},\"properties\":{\"item\":\"/insurance\",\"name\":\"Insurance\",\"position\":\"1\"},\"subscopes\":[],\"type\":\"https://schema.org/ListItem\"},{\"dimensions\":{\"h\":24,\"w\":93},\"properties\":{\"item\":\"\",\"name\":\"Auto Insurance\",\"position\":\"2\"},\"subscopes\":[],\"type\":\"https://schema.org
+wrote /Users/binghong/tiktok-ad-research/toolkit/out-r3/statefarm/r3-rep1-2-deep.events.json

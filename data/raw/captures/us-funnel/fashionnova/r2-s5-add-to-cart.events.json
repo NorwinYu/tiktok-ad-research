@@ -1,0 +1,202 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "AddToCart",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "QWRkVG9DYXJ0-72fc98ce-95ae-4878-8b63-53b3f5016f19-114465.3000",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955637306",
+  "params": {
+   "value": 15,
+   "currency": "USD",
+   "content_type": "product",
+   "price": 15,
+   "quantity": 1,
+   "content_id": "6543598878844",
+   "content_name": "Erin Contrast Ruched Maxi Dress - Black/White - M",
+   "content_category": "Dresses"
+  },
+  "flags": [],
+  "raw": {
+   "event": "AddToCart",
+   "event_id": "QWRkVG9DYXJ0-72fc98ce-95ae-4878-8b63-53b3f5016f19-114465.3000",
+   "message_id": "messageId-1797955764135-3946218428905-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:09:24.135Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955637306",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF83M1WEGK984D63PJDBE85_.tt.1.1797955637308",
+     "external_id": "b36f4daf-630e-48aa-b643-2dc4097bc58c-1797955602339"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white&variant=39294390337660",
+     "referrer": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "bbd857d9-fe21-11f1-8517-f68e8727edab::lePdSlDz1L5kwGoTiVcB-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "bbd857d9-fe21-11f1-8517-f68e8727edab-dvlmA.1.1::ce82026f-fe21-11f1-8969-2a23f8996fd2-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1797955655843::LgU841QJxZXK631ViPIn",
+    "page_csid": "1797955655843::flT4_MOS1iedyN9eczbK",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797955637309",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {
+    "value": 15,
+    "currency": "USD",
+    "content_type": "product",
+    "price": 15,
+    "quantity": 1,
+    "content_id": "6543598878844",
+    "content_name": "Erin Contrast Ruched Maxi Dress - Black/White - M",
+    "content_category": "Dresses"
+   },
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:09:24.136",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "935181608215333",
+  "event_id": "ob3_plugin-set_6192d600c4273245a3ce494271310092acc25ac8012839945697f7857f9b7f17",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"relative btn-primary btn-large\",\"destination\":\"\",\"id\":\"\",\"imageUrl\":\"\",\"innerText\":\"Add to Bag\",\"numChildButtons\":0,\"tag\":\"button\",\"type\":\"button\",\"name\":\"\",\"value\":\"\"}",
+   "cd[buttonText]": "Add to Bag",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Erin Contrast Ruched Maxi Dress | Fashion Nova\"}"
+  },
+  "flags": [],
+  "time": "16:09:24.175",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "AddToCart",
+  "account": "935181608215333",
+  "event_id": "QWRkVG9DYXJ0-72fc98ce-95ae-4878-8b63-53b3f5016f19-114465.3000",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[app]": "Blotout",
+   "cd[value]": "15",
+   "cd[currency]": "USD",
+   "cd[contents]": "[{\"id\":\"39294390337660\",\"quantity\":1,\"item_price\":15,\"category\":\"Dresses\",\"title\":\"Erin Contrast Ruched Maxi Dress - Black/White - M\"}]",
+   "cd[num_items]": "1"
+  },
+  "flags": [],
+  "time": "16:09:24.177",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:09:24.191",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

@@ -1,0 +1,921 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4171764",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:08.792",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&auid=89157651.1798040132&dt=Air%20Jordan%204%20Retro%20%22Pink%20Thunder%22%20Women%27s%20Shoes.%20Nike.com&tid=DC-4171764&en=page_view&dl=https%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.293",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.308",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.312",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&ae=g&auid=89157651.1798040132&dt=Air%20Jordan%204%20Retro%20%22Pink%20Thunder%22%20Women%27s%20Shoes.%20Nike.com&en=page_view&dl=https%3A%2F%2Fww",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.325",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126za20szb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=324470152&_eu=AA",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.328",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126za20szb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=324470152&_eu=AA",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": "view_item",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.330",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=32447",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_emea",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.331",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=32447",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_apac",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.333",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=32447",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_na",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.334",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=32447",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_global",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.336",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040228750&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=32447",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2616816324064",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.366",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2616816324064&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU1tUXpZamxrTUdNdE16RTVZaTAwWXpCakxUZ3pPV0V0WTJFMVpUTTRNemxoW",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2616816324064",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": [
+      "1015989094"
+     ],
+     "product_category": "FOOTWEAR"
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:37:11.368",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A%2288c686f7-43b8-488b-a8e0-23f28604bf4f%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": "PAGE_VIEW",
+  "account": "33a360ef-51f9-46b3-93f1-3859a357fd3f",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": [
+   "u_c1",
+   "u_hem",
+   "u_sclid",
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {
+   "e_tid": "",
+   "e_ni": "1",
+   "e_pr": "0",
+   "e_iids": "1015989094",
+   "e_cur": "USD",
+   "e_ic": "FOOTWEAR"
+  },
+  "flags": [],
+  "time": "15:37:11.370",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p?pid=33a360ef-51f9-46b3-93f1-3859a357fd3f&ev=PAGE_VIEW&intg=gtm&e_tid=&u_hem=&e_ni=1&cdid=88c686f7-43b8-488b-a8e0-23f28604bf4f&e_pr=0&e_iids=1015989094&e_cur=USD&pids=33a360ef",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "753367016113185",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[currency]": "usd",
+   "cd[content_ids]": "[\"1015989094\"]",
+   "cd[content_type]": "product",
+   "cd[value]": "220",
+   "cd[source]": "marketingClient"
+  },
+  "flags": [],
+  "time": "15:37:11.383",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=753367016113185&ev=ViewContent&dl=https%3A%2F%2Fwww.nike.com%2Ft%2Fair-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt%2FHV0823-001&rl=&if=false&ts=1798040231381&iw=f",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "753367016113185",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.383",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=753367016113185&ev=PageView&dl=https%3A%2F%2Fwww.nike.com%2Ft%2Fair-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt%2FHV0823-001&rl=&if=false&ts=1798040231382&iw=fals",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2616816324064",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.392",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2616816324064&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU1tUXpZamxrTUdNdE16RTVZaTAwWXpCakxUZ3pPV0V0WTJFMVpUTTRNemxoWW1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.395",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=175017889&Ver=2&mid=d2399717-608b-4050-8c1b-c571d6d0bc4e&bo=2&sid=8a346680fee611f1b47e8ba0c68d228c&vid=8a347f10fee611f1847ea36a76a0a1a5&vids=0&msclkid=N&clxid=N&evt=c",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:37:11.396",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=175017889&Ver=2&mid=d2399717-608b-4050-8c1b-c571d6d0bc4e&bo=3&sid=8a346680fee611f1b47e8ba0c68d228c&vid=8a347f10fee611f1847ea36a76a0a1a5&vids=0&msclkid=N&clxid=N&pi=918",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "custom",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {
+   "pagetype": "product",
+   "prodid": "HV0823"
+  },
+  "flags": [],
+  "time": "15:37:11.396",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=175017889&Ver=2&mid=d2399717-608b-4050-8c1b-c571d6d0bc4e&bo=4&sid=8a346680fee611f1b47e8ba0c68d228c&vid=8a347f10fee611f1847ea36a76a0a1a5&vids=0&msclkid=N&clxid=N&prodid",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2616816324064",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": [
+      "1015989094"
+     ],
+     "product_category": "FOOTWEAR"
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:37:11.641",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A%2288c686f7-43b8-488b-a8e0-23f28604bf4f%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22p",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "947143981",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:12.030",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/947143981/?random=581966831&fst=1798040231688&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z99258402944za20kzb831367757zd831367",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "1019013699",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "jwGxCMWNm1sQw9Tz5QM",
+   "data": "ecomm_prodid=1015989094;ecomm_totalvalue=220"
+  },
+  "flags": [],
+  "time": "15:37:12.030",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1019013699/?random=1573126184&fst=1798040231689&cv=10&fmt=8&label=jwGxCMWNm1sQw9Tz5QM&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z9925840",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "947143981",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:12.031",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/947143981/?random=581966831&fst=1798040231688&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z992584",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "1019013699",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "jwGxCMWNm1sQw9Tz5QM",
+   "data": "ecomm_prodid=1015989094;ecomm_totalvalue=220"
+  },
+  "flags": [],
+  "time": "15:37:12.031",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1019013699/?random=1573126184&fst=1798040231689&cv=10&fmt=3&label=jwGxCMWNm1sQw9Tz5QM&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:12.031",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=4171764;type=category;cat=pdppages;qty=1;gtm=45g91e6cg1v885602126z8831367757z99258402944za20kzb831367757zd831367757xf4;dc_pre=1;u1=us;u2=en-US;u3=pdp;u4=%2Ft%2F",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.572",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.601",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.737",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_1rfhkf4r/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_1rfhkf4r",
+  "event_id": "756d26ec12589fb4c67ffc13bd8b0fac4932793afd9f0b9236c26d52c465a5ab",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.products": "[{\"id\":\"1015989094\",\"name\":\"WMNS AIR JORDAN 4 RETRO\",\"category\":\"FOOTWEAR\"}]",
+   "m.conversionId": "756d26ec12589fb4c67ffc13bd8b0fac4932793afd9f0b9236c26d52c465a5ab"
+  },
+  "flags": [],
+  "time": "15:37:15.740",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_1rfhkf4r&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.814",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "d46fa717-eb5b-4686-bc57-24b0221fde95",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.816",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=d46fa717-eb5b-4686-bc57-24b0221fde95&event=PageView&content_type=product_group&contents=%5B%7B%22content_id%22%3A%221015989094%22%2C%22quantity%22%3A1%2C%22descri",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:15.816",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CCUOCJ3C77UDPV42FEH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798040236339-9859329435151-CCUOCJ3C77UDPV42FEH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:37:16.339Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530"
+    },
+    "pixel": {
+     "code": "CCUOCJ3C77UDPV42FEH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "837a4e47-fee6-11f1-9e4a-2a771a005429::Q5CFc4bSjObSOHp-wWwI-CCUOCJ3C77UDPV42FEH0",
+    "pageview_id": "837a4e47-fee6-11f1-9e4a-2a771a005429-W7GR4.1.0::bab6918b-fee6-11f1-b06a-020017377ebe-CCUOCJ3C77UDPV42FEH0",
+    "variation_id": "default",
+    "csid": "1798040150531::Ivr5lx-lqrXiGkruUxfj",
+    "page_csid": "1798040150532::SEXsXoJ6R19boi1oN82O",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 6000,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 1800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 900
+       },
+       {
+        "id": 6,
+        "d": 100
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 900
+       },
+       {
+        "id": 23,
+        "d": 500
+       },
+       {
+        "id": 22,
+        "d": 1700
+       },
+       {
+        "id": 3,
+        "d": 2600
+       },
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 16,
+        "d": 100
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:37:16.340",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "ViewContent",
+  "account": "CCUOCJ3C77UDPV42FEH0",
+  "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {
+   "content_id": "1015989094",
+   "content_merch_id": "f7ec53fb-5460-52f4-a9c3-25016a45f49d",
+   "content_type": "product",
+   "content_name": "WMNS AIR JORDAN 4 RETRO",
+   "quantity": 1,
+   "currency": "USD",
+   "value": 220
+  },
+  "flags": [
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "ViewContent",
+   "event_id": "88c686f7-43b8-488b-a8e0-23f28604bf4f",
+   "message_id": "messageId-1798040236340-9016348393902-CCUOCJ3C77UDPV42FEH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:37:16.340Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530"
+    },
+    "pixel": {
+     "code": "CCUOCJ3C77UDPV42FEH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "837a4e47-fee6-11f1-9e4a-2a771a005429::Q5CFc4bSjObSOHp-wWwI-CCUOCJ3C77UDPV42FEH0",
+    "pageview_id": "837a4e47-fee6-11f1-9e4a-2a771a005429-W7GR4.1.0::bab6918b-fee6-11f1-b06a-020017377ebe-CCUOCJ3C77UDPV42FEH0",
+    "variation_id": "default",
+    "csid": "1798040150531::Ivr5lx-lqrXiGkruUxfj",
+    "page_csid": "1798040150532::SEXsXoJ6R19boi1oN82O",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 1500
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {
+    "content_id": "1015989094",
+    "content_merch_id": "f7ec53fb-5460-52f4-a9c3-25016a45f49d",
+    "content_type": "product",
+    "content_name": "WMNS AIR JORDAN 4 RETRO",
+    "quantity": 1,
+    "currency": "USD",
+    "value": 220
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:37:16.341",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:20.837",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=fcx45do&cookie_sync=1&upv=3.0.0&upid=sseyzi1&ref=https%3A%2F%2Fwww.nike.com%2Ft%2Fair-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt%2FHV0823-001",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:37:22.816",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

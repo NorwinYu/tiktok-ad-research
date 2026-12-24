@@ -1,0 +1,20 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out-r3/ulta/r3-rej-2a-open.har  entries=96  landing=https://14666520.fls.doubleclick.net/activityi;dc_pre=CM680Jzq6ZgDFVkHvAEdPgsXpw;src=14666520;type=ultasale;cat=13127728  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:21:02.974 floodlight None/None                    None                   200 None                        | 
+15:21:03.581 tiktok     Pf                           CQ2N213C77U8BDE394M0   200                            ["anonymous_id"] | 
+15:21:03.688 ga4        scroll                       G-LKM7RC8LP8           204 None                        | 
+15:21:08.691 ga4        component_impression         G-LKM7RC8LP8           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'floodlight': 15, 'tiktok': 1, 'ga4': 2}
+
+TikTok events: 1
+  Pf                     pixel=CQ2N213C77U8BDE394M0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event_id": "", "message_id": "messageId-1798039263580-1777162695692", "is_onsite": false, "timestamp": "2026-12-23T15:21:03.580Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572"}, "pixel": {"code": "CQ2N213C77U8BDE394M0", "runtime": "1", "codes": "CQ2N213C77U8BDE394M0"}, "page": {"url": "https://www.ulta.com/", "referrer": "", "load_progress": "2"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "592e643e-fee4-11f1-a239-3eb6fc54ff4a::oHqILUoQf_SiWwB0zPmD", "pageview_id": "592e643e-fee4-11f1-a239-3eb6fc54ff4a-7vVrG.0.0::592e4556-fee4-11f1-a239-3eb6fc54ff4a", "variation_id": "default", "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36", "index": 0}, "_inspection": {"vids": "76936273,77502531,77537398", "inter_id": "1.-69058.0::0.0.0.0::39377.1.6901"}, "properties": {}, "partner": "Tealium", "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}, "action": "Pf", "auto_collected_properties": {"action_event": "twt", "inter": {"ct": 0, "st": 1}, "page_inter": {"metrics_type": "ct|st", "ct": 0, "st": 1}}}
+wrote /Users/binghong/tiktok-ad-research/toolkit/out-r3/ulta/r3-rej-2a-open.events.json

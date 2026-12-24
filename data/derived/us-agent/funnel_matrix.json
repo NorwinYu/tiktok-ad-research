@@ -1,0 +1,1766 @@
+{
+  "crocs": {
+    "site_url": null,
+    "pixel_ids": [
+      "C0UJFC6F998V43B9CQH0"
+    ],
+    "steps": {
+      "r2-s0-landing": {
+        "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/crocs/r2-s0-landing.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "42b13313eea7211d5bce8060ba3e47c3",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "duration_10s"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "reddit": [
+            "PageVisit"
+          ],
+          "ga4": [
+            "page_view"
+          ],
+          "amazon_ads": [
+            "Pageview"
+          ],
+          "pinterest": [
+            "PageVisit"
+          ],
+          "meta": [
+            "PageView"
+          ],
+          "google_ads": [
+            "gtag.config",
+            "page_view",
+            "conversion"
+          ]
+        }
+      },
+      "r2-s2-category": {
+        "url": "https://www.crocs.com/c/women/footwear",
+        "evidence": "toolkit/out/crocs/r2-s2-category.events.txt",
+        "tiktok": [
+          {
+            "event": "Pageview",
+            "event_id": "4c6cdc274598eb84c949057aa81ed0f2",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Download",
+            "event_id": "49d8f07f616c50912aa966a8061deaf9",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "reddit": [
+            "PageVisit",
+            "Custom"
+          ],
+          "ga4": [
+            "page_view",
+            "view_item_list"
+          ],
+          "pinterest": [
+            "PageVisit",
+            "ViewCategory",
+            "Custom"
+          ],
+          "meta": [
+            "PageView",
+            "Quality Site Visit"
+          ],
+          "google_ads": [
+            "gtag.config",
+            "page_view",
+            "conversion"
+          ],
+          "amazon_ads": [
+            "Pageview"
+          ]
+        }
+      },
+      "r2-s4-pdp": {
+        "url": "https://www.crocs.com/p/classic-clog/10001.html?cid=001",
+        "evidence": "toolkit/out/crocs/r2-s4-pdp.events.txt",
+        "tiktok": [
+          {
+            "event": "ViewContent",
+            "event_id": "a3ad7dd3a4ba205693cfdfb90cafb354",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "content_id": "10001001",
+              "content_type": "product",
+              "content_name": "Classic Clog",
+              "content_category": "clogs",
+              "price": 49.99,
+              "value": 49.99,
+              "currency": "USD"
+            },
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "ecfb38dfb5fdcdb89769968ee37d712e",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "ga4": [
+            "page_view",
+            "view_item"
+          ],
+          "pinterest": [
+            "PageVisit"
+          ],
+          "meta": [
+            "ViewContent",
+            "PageView"
+          ],
+          "google_ads": [
+            "gtag.config",
+            "page_view",
+            "conversion"
+          ],
+          "reddit": [
+            "PageVisit",
+            "ViewContent"
+          ],
+          "amazon_ads": [
+            "Pageview"
+          ]
+        }
+      }
+    },
+    "hypotheses": {
+      "CRO-1": {
+        "result": "confirmed",
+        "evidence": "out/crocs/r2-*: context.user 只有 anonymous_id"
+      },
+      "CRO-2": {
+        "result": "partial",
+        "note": "广告主事件 32 位 md5 event_id；SDK 自动事件（LandingPageView/Metadata/EngagedSession）event_id 空"
+      },
+      "CRO-3": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/crocs/s3-search.events.txt: Search",
+        "note": "query=black，25 contents，currency USD，value null（v2）"
+      },
+      "CRO-4": {
+        "result": "partial",
+        "note": "ViewContent content_id=10001001（商品10001+颜色001）；AddToCart 未测（站点拒绝加购）"
+      },
+      "CRO-5": {
+        "result": "confirmed",
+        "note": "Download 带 md5 event_id（49d8f07f…）；进入第二页 60s 内出现（qualityTraffic，按停留时长）"
+      },
+      "CRO-6": {
+        "result": "not tested"
+      },
+      "CRO-7": {
+        "result": "not tested"
+      },
+      "CRO-8": {
+        "result": "not tested"
+      },
+      "CRO-9": {
+        "result": "partial",
+        "note": "tealm utag*.js 加载；未见 Collect POST 带 tiktok_event_id"
+      }
+    }
+  },
+  "gymshark": {
+    "site_url": null,
+    "pixel_ids": [
+      "C8PM4U59481U83L7JFP0"
+    ],
+    "steps": {
+      "r2-s4-pdp-landing-a": {
+        "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/gymshark/r2-s4-pdp-landing-a.events.txt",
+        "tiktok": [],
+        "others": {
+          "meta": [
+            "ViewContent"
+          ]
+        }
+      },
+      "r2-s4-pdp-landing-b": {
+        "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/gymshark/r2-s4-pdp-landing-b.events.txt",
+        "tiktok": [],
+        "others": {
+          "meta": [
+            "ViewContent"
+          ]
+        }
+      },
+      "r2-s4b-pdp-spa": {
+        "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+        "evidence": "toolkit/out/gymshark/r2-s4b-pdp-spa.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "second_jump"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "ViewContent",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "content_id": 6806738796746,
+              "content_type": "product_group",
+              "content_name": "cosy luxe cuffed joggers",
+              "quantity": 1,
+              "price": "56.00",
+              "value": "56.00",
+              "currency": "USD"
+            },
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EnrichAM",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "/api/v2/pixel",
+            "event_id": null,
+            "user_keys": [],
+            "ttclid": false,
+            "properties": {},
+            "flags": []
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "/api/v2/pixel/act",
+            "event_id": null,
+            "user_keys": [],
+            "ttclid": false,
+            "properties": {},
+            "flags": []
+          },
+          {
+            "event": "Pf",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          }
+        ],
+        "others": {
+          "pinterest": [
+            "pagevisit",
+            "viewcontent"
+          ],
+          "google_ads": [
+            "remarketing",
+            "view_item_list",
+            "view_item"
+          ],
+          "reddit": [
+            "PageVisit",
+            "ViewContent"
+          ],
+          "amazon_ads": [
+            "PageView"
+          ],
+          "microsoft": [
+            "view_item"
+          ],
+          "meta": [
+            "ViewContent"
+          ]
+        }
+      },
+      "r2-s0-landing-noconsent": {
+        "url": "https://www.gymshark.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/gymshark/r2-s0-landing-noconsent.events.txt",
+        "tiktok": [],
+        "others": {}
+      },
+      "r2-s1-landing-consent": {
+        "url": "https://www.gymshark.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/gymshark/r2-s1-landing-consent.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "duration_10s"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "remarketing",
+            "consent_update"
+          ],
+          "meta": [
+            "PageView"
+          ],
+          "reddit": [
+            "PageVisit"
+          ],
+          "pinterest": [
+            "pagevisit"
+          ],
+          "amazon_ads": [
+            "PageView"
+          ]
+        }
+      },
+      "r2-s5c-add-to-cart": {
+        "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+        "evidence": "toolkit/out/gymshark/r2-s5c-add-to-cart.events.txt",
+        "tiktok": [
+          {
+            "event": "Direct",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "Click",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "Pf",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "AddToCart",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "content_id": 39795637977290,
+              "content_type": "product",
+              "content_name": "training straight leg regular leggings",
+              "quantity": 1,
+              "price": "42.00",
+              "value": "42.00",
+              "currency": "USD"
+            },
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "EnrichAM",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          }
+        ],
+        "others": {
+          "amazon_ads": [
+            "AddToShoppingCart"
+          ],
+          "google_ads": [
+            "remarketing",
+            "add_to_cart"
+          ],
+          "reddit": [
+            "AddToCart"
+          ],
+          "pinterest": [
+            "addtocart"
+          ],
+          "meta": [
+            "AddToCart"
+          ]
+        }
+      },
+      "r2-s7-checkout-start": {
+        "url": "https://us.checkout.gymshark.com/checkouts/cn/hWNKaKHfcz6bLsltdJGkZDBY/en-us?_gl=1*1rlknjj*_gcl_au*MTMyNzU5ODI5NS4xNzk3OTUzMTEw*_ga*NDk0NDY3MzA3LjE3OTc5NTMwNTc.*_ga_PQJ0N2K1QF*czE3OTc5NTMwNTckbzEkZzEkdDE3OTc5NTM5OTAkajU2JGwwJGgwJGRyTC05dDRSX242d2VBT1NEeW9nWkZsdFdoQkdHQmE3U0V3&_r=AQAB4Ib-LgiljzgoSq2V",
+        "evidence": "toolkit/out/gymshark/r2-s7-checkout-start.events.txt",
+        "tiktok": [
+          {
+            "event": "Click",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "Pf",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "email",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          }
+        ],
+        "others": {
+          "meta": [
+            "PageView",
+            "InitiateCheckout"
+          ]
+        }
+      },
+      "r2-s8-contact-info": {
+        "url": "https://us.checkout.gymshark.com/checkouts/cn/hWNKaKHfcz6bLsltdJGkZDBY/en-us?_gl=1*1rlknjj*_gcl_au*MTMyNzU5ODI5NS4xNzk3OTUzMTEw*_ga*NDk0NDY3MzA3LjE3OTc5NTMwNTc.*_ga_PQJ0N2K1QF*czE3OTc5NTMwNTckbzEkZzEkdDE3OTc5NTM5OTAkajU2JGwwJGgwJGRyTC05dDRSX242d2VBT1NEeW9nWkZsdFdoQkdHQmE3U0V3&_r=AQAB4Ib-LgiljzgoSq2V",
+        "evidence": "toolkit/out/gymshark/r2-s8-contact-info.events.txt",
+        "tiktok": [],
+        "others": {}
+      }
+    },
+    "hypotheses": {
+      "GYM-1": {
+        "result": "confirmed",
+        "note": "所有 TikTok 事件 event_id 为空（含 ViewContent/AddToCart）"
+      },
+      "GYM-2": {
+        "result": "not tested"
+      },
+      "GYM-3": {
+        "result": "partial",
+        "note": "external_id = GA1.1.2056998887.1797952770（_ga 形态）；state 只存 cookieNames，未存 _ga 原值，无法逐字比对"
+      },
+      "GYM-4": {
+        "result": "not fully measured"
+      },
+      "GYM-5": {
+        "result": "confirmed",
+        "note": "ViewContent content_type product_group content_id 6806738796746；AddToCart content_type product content_id 39795637977290"
+      },
+      "GYM-6": {
+        "result": "not observed",
+        "note": "结账域 us.checkout.gymshark.com 无 ttq → 未观察到 InitiateCheckout；已到 shipping step"
+      },
+      "GYM-7": {
+        "result": "not tested"
+      },
+      "GYM-8": {
+        "result": "not tested"
+      }
+    }
+  },
+  "sephora": {
+    "site_url": null,
+    "pixel_ids": [
+      "C4E2IGE9UAPKMTRVH0H0"
+    ],
+    "steps": {
+      "r2-s0c-landing": {
+        "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/sephora/r2-s0c-landing.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "pageviewn35w7ywy99p179795499281376312",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "value": "0.00",
+              "content_type": "product"
+            },
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "gtag.config",
+            "page_view"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "reddit": [
+            "PageVisit"
+          ],
+          "meta": [
+            "PageView"
+          ],
+          "pinterest": [
+            "PageVisit"
+          ]
+        }
+      },
+      "r2-s2c-category": {
+        "url": "https://www.sephora.com/shop/skincare",
+        "evidence": "toolkit/out/sephora/r2-s2c-category.events.txt",
+        "tiktok": [
+          {
+            "event": "Direct",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Click",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Click",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pf",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "pageviewgncz9znoro91797955045878128924",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "value": "0.00",
+              "content_type": "product"
+            },
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Lead",
+            "event_id": "viewcategorygncz9znoro91797955045878128924",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "currency": "USD",
+              "quantity": 0,
+              "value": "0.00",
+              "content_category": "Skincare",
+              "content_type": "product_group",
+              "brand": ""
+            },
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "gtag.config"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "reddit": [
+            "PageVisit",
+            "Custom"
+          ],
+          "pinterest": [
+            "ViewCategory"
+          ],
+          "meta": [
+            "PageView",
+            "ViewCategory"
+          ]
+        }
+      },
+      "r2-s4d-pdp": {
+        "url": "https://www.sephora.com/product/glazing-milk-P519160?skuId=2898419&icid2=products%20grid:p519160:product",
+        "evidence": "toolkit/out/sephora/r2-s4d-pdp.events.txt",
+        "tiktok": [
+          {
+            "event": "Click",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pf",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view"
+          ]
+        }
+      }
+    },
+    "hypotheses": {
+      "SEP-1": {
+        "result": "not tested (network); observed-call (upstream)",
+        "evidence": "toolkit/out-local/sephora/; toolkit/out/sephora/r2-s0c-landing.events.txt",
+        "note": "首页 payload 无 external_id（只有 anonymous_id）；站内点击 PDP 后 SPA 未渲染、reload Access Denied → 网络层没拿到 PDP payload。上游本机商品页/加购调用层 ttq.identify({external_id:\"e3b0c442…b855\"})"
+      },
+      "SEP-2": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/sephora/r2-s0c-landing.events.txt: Pageview",
+        "note": "properties {\"value\":\"0.00\",\"content_type\":\"product\"}；PDP 未测"
+      },
+      "SEP-3": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/sephora/r2-s2c-category.events.txt: Lead",
+        "note": "事件名是 Lead（不是 SubmitForm）：content_type product_group, value \"0.00\", quantity 0, currency USD, content_category Skincare, event_id viewcategorygncz9znoro91797955045878128924"
+      },
+      "SEP-4": {
+        "result": "not tested",
+        "note": "PDP SPA 未渲染"
+      },
+      "SEP-5": {
+        "result": "not tested"
+      },
+      "SEP-6": {
+        "result": "not tested",
+        "note": "未到搜索/购物车"
+      },
+      "SEP-7": {
+        "result": "confirmed",
+        "evidence": "r2-s0c-landing → r2-s2c-category → r2-s4d-pdp: click_id 都是 E.C.P.TESTCLICKID123.1797955007632；ttclid cookie 每步都在"
+      },
+      "SEP-8": {
+        "result": "refuted",
+        "note": "LandingPageView/Metadata/Click/Pf 的 event_id 为空；Pageview/Lead 有 event_id"
+      },
+      "SEP-9": {
+        "result": "not tested"
+      }
+    }
+  },
+  "fashionnova": {
+    "site_url": null,
+    "pixel_ids": [
+      "CNAIAVBC77U398K7PQ10"
+    ],
+    "steps": {
+      "r2-s4-pdp": {
+        "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white",
+        "evidence": "toolkit/out/fashionnova/r2-s4-pdp.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "ViewContent",
+            "event_id": "Vmlld0NvbnRlbnQ=-c84d23f9-6274-4d36-93d6-6326aea0e735-3112.6000",
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "value": 15,
+              "currency": "USD",
+              "content_type": "product",
+              "price": 15,
+              "quantity": 1,
+              "content_id": "6543598878844",
+              "content_name": "Erin Contrast Ruched Maxi Dress - Black/White",
+              "content_category": "Dresses"
+            },
+            "flags": []
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "second_jump"
+            },
+            "flags": [
+              "no event_id"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": "UGFnZVZpZXc=-3df238de-6bd6-44a7-835f-4c9f1c250252-3113.8000",
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": []
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "remarketing"
+          ],
+          "meta": [
+            "ViewContent",
+            "PageView"
+          ],
+          "ga4": [
+            "optimizely-decision-fs",
+            "view_item",
+            "page_view"
+          ]
+        }
+      },
+      "r2-s5-add-to-cart": {
+        "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white&variant=39294390337660",
+        "evidence": "toolkit/out/fashionnova/r2-s5-add-to-cart.events.txt",
+        "tiktok": [
+          {
+            "event": "AddToCart",
+            "event_id": "QWRkVG9DYXJ0-72fc98ce-95ae-4878-8b63-53b3f5016f19-114465.3000",
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "value": 15,
+              "currency": "USD",
+              "content_type": "product",
+              "price": 15,
+              "quantity": 1,
+              "content_id": "6543598878844",
+              "content_name": "Erin Contrast Ruched Maxi Dress - Black/White - M",
+              "content_category": "Dresses"
+            },
+            "flags": []
+          }
+        ],
+        "others": {
+          "meta": [
+            "AddToCart"
+          ]
+        }
+      },
+      "r2-s6-cart": {
+        "url": "https://www.fashionnova.com/cart",
+        "evidence": "toolkit/out/fashionnova/r2-s6-cart.events.txt",
+        "tiktok": [
+          {
+            "event": "Pageview",
+            "event_id": "UGFnZVZpZXc=-bf4e76aa-3318-4d07-b291-36e2c7cbf3c5-9001.5000",
+            "user_keys": [
+              "anonymous_id",
+              "external_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": []
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "remarketing"
+          ],
+          "meta": [
+            "PageView"
+          ],
+          "ga4": [
+            "optimizely-decision-fs",
+            "view_cart",
+            "page_view"
+          ]
+        }
+      },
+      "r2-s7-checkout-start": {
+        "url": "https://www.fashionnova.com/checkouts/cn/hWNKaN0eFrgkvVz0EeOriVlw/en-us?_cs=3.AMPS&_r=AQAB7kufQy9IYiA2Ix2qFMRMJM2_sy2vmSiDH2SvQbIPBh50T36T&_s=c0c5b682-d965-4dbe-a41b-7ad1de1631c9&_y=148b1232-4829-4a7b-b35f-4b5ceb2c363f",
+        "evidence": "toolkit/out/fashionnova/r2-s7-checkout-start.events.txt",
+        "tiktok": [],
+        "others": {}
+      },
+      "r2-s8-contact-info": {
+        "url": "https://www.fashionnova.com/checkouts/cn/hWNKaN0eFrgkvVz0EeOriVlw/en-us?_cs=3.AMPS&_r=AQAB7kufQy9IYiA2Ix2qFMRMJM2_sy2vmSiDH2SvQbIPBh50T36T&_s=c0c5b682-d965-4dbe-a41b-7ad1de1631c9&_y=148b1232-4829-4a7b-b35f-4b5ceb2c363f",
+        "evidence": "toolkit/out/fashionnova/r2-s8-contact-info.events.txt",
+        "tiktok": [],
+        "others": {}
+      }
+    },
+    "hypotheses": {
+      "FAN-1": {
+        "result": "confirmed",
+        "note": "顶层 event_id 有值（base64(event)+uuid）"
+      },
+      "FAN-2": {
+        "result": "confirmed",
+        "evidence": "toolkit/out/fashionnova/r2-s4-pdp.har: ldpsh /tag body eventId",
+        "note": "eventId 与 pixel event_id 逐字一致；providerData 有 tiktok"
+      },
+      "FAN-3": {
+        "result": "confirmed",
+        "note": "external_id=b36f4daf-630e-48aa-b643-2dc4097bc58c-1797955602339 跨 PDP→AddToCart→cart→checkout 稳定"
+      },
+      "FAN-4": {
+        "result": "confirmed",
+        "note": "AddToCart 与 InitiateCheckout 都有，参数见 steps"
+      },
+      "FAN-5": {
+        "result": "not observed",
+        "note": "结账填 tt.research.qa@example.com 后 15s 内无新 TikTok 请求；context.user 仍 anonymous_id+external_id"
+      }
+    }
+  },
+  "samsung": {
+    "site_url": null,
+    "pixel_ids": [
+      "CG3RMEJC77UENQEJPDQ0"
+    ],
+    "steps": {
+      "r2-s0-landing": {
+        "url": "https://www.samsung.com/us/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/samsung/r2-s0-landing.events.txt",
+        "tiktok": [],
+        "others": {}
+      },
+      "r2-s1-landing-consent": {
+        "url": "https://www.samsung.com/us/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/samsung/r2-s1-landing-consent.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "duration_10s"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "gtag.config"
+          ],
+          "ga4": [
+            "page_view"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "meta": [
+            "PageView",
+            "Lead"
+          ]
+        }
+      },
+      "r2-s4-pdp": {
+        "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+        "evidence": "toolkit/out/samsung/r2-s4-pdp.events.txt",
+        "tiktok": [
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "ga4": [
+            "page_view"
+          ],
+          "google_ads": [
+            "page_view",
+            "gtag.config"
+          ],
+          "meta": [
+            "PageView",
+            "Lead",
+            "ViewContent"
+          ],
+          "floodlight": [
+            "None/None"
+          ]
+        }
+      }
+    },
+    "hypotheses": {
+      "SAM-1": {
+        "result": "confirmed",
+        "note": "浏览器 TikTok 只有 Pageview + SDK 自动事件（LandingPageView/Metadata/EngagedSession）；event_id 空；无 identify"
+      },
+      "SAM-2": {
+        "result": "confirmed",
+        "note": "Tealium Collect: 首页 es_qualified_landing；PDP es_view_item"
+      },
+      "SAM-3": {
+        "result": "confirmed",
+        "note": "Tealium data 有 ttclid 与 _ttp"
+      },
+      "SAM-4": {
+        "result": "not checked"
+      },
+      "SAM-5": {
+        "result": "not tested"
+      },
+      "SAM-6": {
+        "result": "not applicable"
+      }
+    }
+  },
+  "nike": {
+    "site_url": null,
+    "pixel_ids": [
+      "CCUOCJ3C77UDPV42FEH0"
+    ],
+    "steps": {
+      "r2-s0-landing": {
+        "url": "https://www.nike.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/nike/r2-s0-landing.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "duration_10s"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "remarketing"
+          ],
+          "reddit": [
+            "PageVisit"
+          ],
+          "snapchat": [
+            "PAGE_VIEW"
+          ],
+          "ga4": [
+            "page_view",
+            "misc_payload_emea",
+            "misc_payload_apac",
+            "misc_payload_na",
+            "misc_payload_global"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "amazon_ads": [
+            "PageView"
+          ],
+          "pinterest": [
+            "pagevisit"
+          ],
+          "meta": [
+            "PageView"
+          ]
+        }
+      },
+      "r2-s4-pdp": {
+        "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+        "evidence": "toolkit/out/nike/r2-s4-pdp.events.txt",
+        "tiktok": [
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "ViewContent",
+            "event_id": "820012c9-d7cd-4467-9e8c-66b0fd9b717c",
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "content_id": "1015989094",
+              "content_merch_id": "f7ec53fb-5460-52f4-a9c3-25016a45f49d",
+              "content_type": "product",
+              "content_name": "WMNS AIR JORDAN 4 RETRO",
+              "quantity": 1,
+              "currency": "USD",
+              "value": 220
+            },
+            "flags": [
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "remarketing"
+          ],
+          "ga4": [
+            "page_view",
+            "view_item",
+            "misc_payload_emea",
+            "misc_payload_apac",
+            "misc_payload_na",
+            "misc_payload_global"
+          ],
+          "pinterest": [
+            "pagevisit"
+          ],
+          "snapchat": [
+            "PAGE_VIEW"
+          ],
+          "meta": [
+            "ViewContent",
+            "PageView"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "amazon_ads": [
+            "PageView"
+          ],
+          "reddit": [
+            "ViewContent"
+          ]
+        }
+      }
+    },
+    "hypotheses": {}
+  },
+  "hellofresh": {
+    "site_url": null,
+    "pixel_ids": [],
+    "steps": {
+      "r2-s0-landing": {
+        "url": "https://www.hellofresh.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/hellofresh/r2-s0-landing.events.txt",
+        "tiktok": [],
+        "others": {}
+      }
+    },
+    "hypotheses": {}
+  },
+  "statefarm": {
+    "site_url": null,
+    "pixel_ids": [
+      "D71VDJJC77U0RAFV66Q0"
+    ],
+    "steps": {
+      "r2-s0-landing": {
+        "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+        "evidence": "toolkit/out/statefarm/r2-s0-landing.events.txt",
+        "tiktok": [
+          {
+            "event": "LandingPageView",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Direct",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "EngagedSession",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {
+              "lpv_trigger_type": "duration_10s"
+            },
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "gtag.config"
+          ],
+          "ga4": [
+            "Homepage_LP_Stand_Main",
+            "page_view"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "amazon_ads": [
+            "PageView",
+            "SFPageView",
+            "MainHomepage",
+            "SFMainHomepage"
+          ],
+          "snapchat": [
+            "PAGE_VIEW"
+          ],
+          "reddit": [
+            "PageVisit"
+          ],
+          "meta": [
+            "PageView"
+          ]
+        }
+      },
+      "r2-s2-category": {
+        "url": "https://www.statefarm.com/insurance/auto",
+        "evidence": "toolkit/out/statefarm/r2-s2-category.events.txt",
+        "tiktok": [
+          {
+            "event": "Pageview",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          },
+          {
+            "event": "Metadata",
+            "event_id": null,
+            "user_keys": [
+              "anonymous_id"
+            ],
+            "ttclid": true,
+            "properties": {},
+            "flags": [
+              "no event_id",
+              "no advanced-matching identifiers"
+            ]
+          }
+        ],
+        "others": {
+          "google_ads": [
+            "page_view",
+            "gtag.config",
+            "conversion"
+          ],
+          "ga4": [
+            "Auto_LP_Stand_Organic",
+            "page_view"
+          ],
+          "reddit": [
+            "PageVisit"
+          ],
+          "floodlight": [
+            "None/None"
+          ],
+          "snapchat": [
+            "PAGE_VIEW"
+          ],
+          "meta": [
+            "PageView"
+          ],
+          "amazon_ads": [
+            "PageView",
+            "SFPageView"
+          ]
+        }
+      }
+    },
+    "hypotheses": {}
+  }
+}

@@ -1,0 +1,1635 @@
+{
+ "recs": [
+  {
+   "id": "R1",
+   "pri": "P1",
+   "owners": [
+    "diag",
+    "account"
+   ],
+   "t": [
+    "校验标识参数的值，而不只是校验是否存在",
+    "Validate identifier values, not just their presence"
+   ],
+   "problem": [
+    "站点传了标识，但值没有匹配价值：空字符串的哈希、占位邮箱、未哈希的 cookie、非手机号的 phone_number、空对象。",
+    "Sites pass identifiers whose values cannot match anyone: the hash of an empty string, a placeholder email, an unhashed cookie, a non-phone phone_number, an empty object."
+   ],
+   "evidence": [
+    "Sephora、Gymshark、Crocs（5 个深度站点中的 3 个）。 TikTok SDK 自身的诊断标签把 Gymshark 的占位邮箱判为有效。",
+    "Sephora, Gymshark, Crocs (3 of 5 deep-dive sites). TikTok's own SDK diagnostic label rates Gymshark's placeholder email valid."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ],
+   "actions": [
+    [
+     "诊断：识别常量哈希值（如空字符串的 SHA-256）、常见占位邮箱、形如 GA1.1.x 的 external_id、不符合 E.164 的手机号，并在事件管理工具中告警。",
+     "Diagnostics: detect constant hashes (such as the SHA-256 of an empty string), common placeholder emails, external_id values shaped like GA1.1.x and non-E.164 phones, and alert in Events Manager."
+    ],
+    [
+     "诊断：SDK 已经在载荷里给每个标识打标签。把占位值和空值哈希加入判断，并把值的有效性计入事件匹配质量评分。Meta 的质量接口在 2026 年 9 月加入了占位邮箱和占位手机号检测。",
+     "Diagnostics: the SDK already labels each identifier in the payload. Add placeholder and empty-hash checks, and count validity in the Event Match Quality score. Meta's quality interface added placeholder email and phone detection in September 2026."
+    ],
+    [
+     "客户：Sephora 修正 profileID 取值并在为空时不调用 identify；Gymshark 去掉占位邮箱、修正 phone_number 映射；Crocs 把已传给 Meta 和 Reddit 的 uuid 同样传给 TikTok。",
+     "Accounts: Sephora to fix the profileID source and skip identify when empty; Gymshark to drop the placeholder email and fix the phone_number mapping; Crocs to pass TikTok the uuid it already gives Meta and Reddit."
+    ],
+    [
+     "诊断：先用已知无效值的哈希表在现有日志上做一次离线统计，得到涉及的花费占比，再决定开发优先级。",
+     "Diagnostics: first run a table of known invalid hashes over existing logs offline to get the share of spend affected, then set the build priority."
+    ]
+   ]
+  },
+  {
+   "id": "R2",
+   "pri": "P1",
+   "owners": [
+    "partner",
+    "diag",
+    "account"
+   ],
+   "t": [
+    "解决同意时序造成的事件丢失",
+    "Stop losing events to consent timing"
+   ],
+   "problem": [
+    "广告主在标签管理器里按同意状态拦截 TikTok 标签。事件早于同意状态就绪时被直接丢弃，不会补发。",
+    "Advertisers block TikTok tags in the tag manager on consent state. An event that fires before the consent state is ready is dropped and never replayed."
+   ],
+   "evidence": [
+    "Gymshark：整页加载商品页丢 ViewContent（美国 1/3，本地 3/3），Meta 不受影响；同意前 Meta 已发事件而 TikTok 为 0。 条件测试中又出现一次（移动端浏览器标识，整页加载商品页）。",
+    "Gymshark: ViewContent lost on full-load product pages (1/3 US, 3/3 local) while Meta is unaffected; before consent Meta already fires while TikTok sends nothing. Seen once more in the condition tests (mobile user agent, full load of a product page)."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ],
+   "actions": [
+    [
+     "集成：GTM 模板和 OneTrust、TrustArc 接入指引默认使用像素的同意模式（holdConsent 排队，grantConsent 后补发），替代在标签管理器里拦截标签的做法。",
+     "Integrations: make the GTM template and the OneTrust and TrustArc guides default to the pixel's consent mode (holdConsent queues, grantConsent releases) instead of blocking tags in the tag manager."
+    ],
+    [
+     "诊断：按 URL 类型监控“商品页 Pageview 多而 ViewContent 少”的比例，提示时序丢失。",
+     "Diagnostics: monitor the ratio of product-page Pageviews to ViewContent by URL type to flag timing loss."
+    ],
+    [
+     "客户：Gymshark 把 ViewContent 标签改为在同意就绪后触发或重放。",
+     "Accounts: Gymshark to fire or replay the ViewContent tag once consent is ready."
+    ]
+   ]
+  },
+  {
+   "id": "R3",
+   "pri": "P1",
+   "owners": [
+    "account",
+    "partner"
+   ],
+   "t": [
+    "核实 Shopify 结账域的事件由哪条通道发送",
+    "Verify which path sends events from the Shopify checkout domain"
+   ],
+   "problem": [
+    "主站的像素不会跟到 Shopify 结账页。结账起点、支付信息、购买这三个最接近转化的事件在浏览器端没有 TikTok。它们要么由服务端补发，要么完全缺失，浏览器端无法区分。",
+    "The storefront pixel does not follow the shopper to Shopify checkout. The three events closest to conversion (checkout start, payment info, purchase) have no TikTok presence in the browser. They are either sent server-side or missing altogether, and the browser cannot tell which."
+   ],
+   "evidence": [
+    "Gymshark 和 Fashion Nova 的结账页都没有 ttq；Gymshark 上 Meta 的 InitiateCheckout 正常触发。两站都有服务端通道（mParticle、EdgeTag）。结账页加载了多个 Shopify 网页像素，其内容没有抓到。",
+    "Neither Gymshark's nor Fashion Nova's checkout page has ttq; on Gymshark, Meta's InitiateCheckout fires. Both sites have a server path (mParticle, EdgeTag). The checkout pages load several Shopify web pixels whose contents were not captured."
+   ],
+   "ev": [
+    "N",
+    "I"
+   ],
+   "actions": [
+    [
+     "客户：在事件管理工具中按来源查看这两个账户的 InitiateCheckout 和 Purchase，并与 Shopify 订单数对比。",
+     "Accounts: in Events Manager, view InitiateCheckout and Purchase by source for both accounts and compare with Shopify order counts."
+    ],
+    [
+     "客户：没有覆盖的，通过 Shopify 的 Customer Events 或 TikTok 应用的增强数据共享补上。",
+     "Accounts: where not covered, add them through Shopify Customer Events or the TikTok app's Enhanced data sharing."
+    ],
+    [
+     "集成：对自建主站加 Shopify 结账的广告主，在接入检查中单列结账域一项。",
+     "Integrations: add a separate checkout-domain item to onboarding checks for advertisers running a custom storefront with Shopify checkout."
+    ]
+   ]
+  },
+  {
+   "id": "R4",
+   "pri": "P2",
+   "owners": [
+    "diag",
+    "partner"
+   ],
+   "t": [
+    "让 event_id 成为默认项，并在两条通道上保持一致",
+    "Make event_id the default and keep it identical on both paths"
+   ],
+   "problem": [
+    "自定义 HTML 方式接入的广告主常常不带 event_id。只要同时有服务端通道，两边都发的事件就无法去重。",
+    "Advertisers using custom-HTML tags often omit event_id. Once a server path exists, events sent on both paths cannot be deduplicated."
+   ],
+   "evidence": [
+    "Gymshark 浏览器事件的 event_id 全部为空，而 mParticle 默认用自己的消息 id 作为服务端事件的 event_id；Samsung 浏览器 Pageview 为空而服务端有同类事件。对照：Crocs（Tealium 模板）和 Fashion Nova 两边一致。 模板核对：去重 id 在 TikTok 和 Meta 的 GTM 网页模板里都是可选的手填字段，两家的服务端模板都会自动读取。Tealium 的 TikTok 模板有“生成去重 id”选项，mParticle 默认用消息 id。",
+    "Gymshark's browser events all have an empty event_id while mParticle defaults to its own message id as the server event_id; Samsung's browser Pageview is empty while the server side has the same event. Contrast: Crocs (Tealium template) and Fashion Nova keep both sides identical. Template check: the dedup id is an optional manual field in both TikTok's and Meta's GTM web templates, and both server templates read it automatically. Tealium's TikTok template has a Generate Event ID option and mParticle defaults to its message id."
+   ],
+   "ev": [
+    "N",
+    "F",
+    "T"
+   ],
+   "actions": [
+    [
+     "诊断：像素与 Events API 同时活跃，且同名事件的 event_id 重合率低时告警。",
+     "Diagnostics: alert when the pixel and Events API are both active and the event_id overlap for same-name events is low."
+    ],
+    [
+     "集成：GTM 模板默认生成 event_id 并写入数据层，供服务端容器和客户数据平台读取。",
+     "Integrations: have the GTM template generate event_id by default and write it to the data layer for server containers and customer data platforms to read."
+    ],
+    [
+     "集成：与 mParticle 核对其集成文档，写明网页端如何让浏览器像素与转发事件共用同一个 id。",
+     "Integrations: review mParticle's integration guide and document how a web setup makes the browser pixel and forwarded events share one id."
+    ]
+   ]
+  },
+  {
+   "id": "R5",
+   "pri": "P2",
+   "owners": [
+    "account",
+    "diag"
+   ],
+   "t": [
+    "按竞品对照补齐事件",
+    "Close event gaps against competitors"
+   ],
+   "problem": [
+    "同一个容器里，其他厂商有的事件 TikTok 没有。",
+    "In the same container, other vendors have events that TikTok lacks."
+   ],
+   "evidence": [
+    "Sephora：Search、ViewCart、InitiateCheckout、AddPaymentInfo、AddToWishlist；Samsung：浏览器端 ViewContent；Gymshark：Search。 Samsung 的缺口 4 次加载一致；State Farm 和 Ulta 在测到的页面上与 Meta 持平。",
+    "Sephora: Search, ViewCart, InitiateCheckout, AddPaymentInfo, AddToWishlist; Samsung: browser ViewContent; Gymshark: Search. Samsung's gap is the same in four loads; State Farm and Ulta are level with Meta on the pages tested."
+   ],
+   "ev": [
+    "C",
+    "F",
+    "N"
+   ],
+   "actions": [
+    [
+     "客户：接入验收时做“同容器厂商对照”，逐步列出 Meta 等已有而 TikTok 缺失的事件。",
+     "Accounts: add a same-container vendor comparison to onboarding reviews, listing step by step the events Meta and others have that TikTok lacks."
+    ],
+    [
+     "诊断：对 URL 像搜索页或购物车页但只有 Pageview 的情况给出补事件建议。",
+     "Diagnostics: suggest events when a URL looks like a search or cart page but only Pageview is sent."
+    ]
+   ]
+  },
+  {
+   "id": "R6",
+   "pri": "P2",
+   "owners": [
+    "diag",
+    "account"
+   ],
+   "t": [
+    "纠正事件语义和参数",
+    "Correct event semantics and parameters"
+   ],
+   "problem": [
+    "标准事件被用于别的含义，或参数缺失，会污染优化目标和商品匹配。",
+    "Standard events used for other meanings, or missing parameters, pollute optimisation goals and catalog matching."
+   ],
+   "evidence": [
+    "Sephora：品类浏览记为 Lead 且金额为 0，Pageview 带 value，AddToCart 缺 currency；Crocs：停留信号记为 Download；Gymshark：ViewContent 与 AddToCart 的 content_id 层级不同。",
+    "Sephora: category views recorded as Lead with zero value, Pageview with value, AddToCart without currency; Crocs: an engagement signal recorded as Download; Gymshark: different content_id levels on ViewContent and AddToCart."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ],
+   "actions": [
+    [
+     "诊断：对列表页 URL 上金额为 0 的 Lead、带 value 的 Pageview、有 value 无 currency 的事件告警；按事件展示商品匹配率。",
+     "Diagnostics: alert on zero-value Lead on listing URLs, Pageview with value, and events with value but no currency; show catalog match rate per event."
+    ],
+    [
+     "客户：推动 Sephora 把品类事件改为 ViewContent 或自定义事件。",
+     "Accounts: move Sephora's category event to ViewContent or a custom event."
+    ]
+   ]
+  },
+  {
+   "id": "R7",
+   "pri": "P2",
+   "owners": [
+    "account"
+   ],
+   "t": [
+    "核实头部广告主的测量接入状态",
+    "Verify measurement status of top spenders"
+   ],
+   "problem": [
+    "12 个可能以网页转化为目标的头部广告主里，5 个看不到 TikTok 像素，其中 3 个给 Meta 等其他社交平台装了标签。",
+    "Of 12 top spenders likely to optimise to web conversions, five show no TikTok pixel, and three of those tag for Meta and other social platforms."
+   ],
+   "evidence": [
+    "AT&T、Verizon、Liberty Mutual：有 Meta、Google、Snap 等 5 到 10 家，没有 TikTok。Target、Capital One 只有 Google。Walmart、Amazon、Apple 没有第三方社交像素。",
+    "AT&T, Verizon, Liberty Mutual: Meta, Google, Snap and others (5 to 10 vendors), no TikTok. Target and Capital One: Google only. Walmart, Amazon and Apple: no third-party social pixel."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "T"
+   ],
+   "actions": [
+    [
+     "客户：逐一确认这些账户是否通过 Events API、应用事件或其他方式回传；都没有的，列为接入优先对象。",
+     "Accounts: confirm for each whether it reports through the Events API, app events or another route; where none exists, prioritise onboarding."
+    ],
+    [
+     "客户：确认分组。看这 22 个账户按投放目标的花费占比；或在创意中心按品牌查广告的目标和落地页（需登录）。",
+     "Accounts: confirm the grouping. Read the spend split by objective for these 22 accounts, or look up each brand's ad objectives and landing pages in the Creative Center (login needed)."
+    ]
+   ]
+  },
+  {
+   "id": "R8",
+   "pri": "P3",
+   "owners": [
+    "account"
+   ],
+   "t": [
+    "提醒 Samsung 规则即将到期",
+    "Warn Samsung about the expiring rule"
+   ],
+   "problem": [
+    "Samsung US 加载 TikTok 基础像素的 Launch 规则，生效日期到 2026-12-31 截止。",
+    "The Launch rule that loads the TikTok base pixel on Samsung US has a date range ending on 2026-12-31."
+   ],
+   "evidence": [
+    "Adobe Launch 规则 LC-B2C-AD(TikTok)-CM-WL。",
+    "Adobe Launch rule LC-B2C-AD(TikTok)-CM-WL."
+   ],
+   "ev": [
+    "F"
+   ],
+   "actions": [
+    [
+     "客户：到期前与 Samsung 确认是否续期。",
+     "Accounts: confirm renewal with Samsung before the date."
+    ]
+   ]
+  },
+  {
+   "id": "R9",
+   "pri": "P3",
+   "owners": [
+    "diag"
+   ],
+   "t": [
+    "把这套审计方法固化并扩展到移动端",
+    "Make this audit repeatable and extend it to mobile"
+   ],
+   "problem": [
+    "漏斗抓包只用了桌面 Chrome 和一个加州出口。条件测试用 iPhone 浏览器标识重复了落地和跳转，点击 id 保持（52 个事件全部带）。真实的 Safari、应用内浏览器和住宅 IP 没有测。这些站点 41% 到 89% 的访问来自移动端，TikTok 流量主要在应用内浏览器。",
+    "The funnel captures used only desktop Chrome and one California exit. The condition tests repeated the landing and one step with an iPhone user agent, and the click id persists (all 52 events carry it). Real Safari, in-app browsers and residential IPs were not tested. Between 41% and 89% of visits to these sites are mobile, and TikTok traffic is mostly in-app browser."
+   ],
+   "evidence": [
+    "Semrush 2026 年 11 月设备占比。 美国 IP 条件测试（2026-12-23）。",
+    "Semrush device split, November 2026. US-IP condition tests (2026-12-23)."
+   ],
+   "ev": [
+    "T",
+    "N"
+   ],
+   "actions": [
+    [
+     "用住宅 IP 和应用内浏览器重复漏斗测试，并覆盖多个州的同意默认值。",
+     "Repeat the funnel tests with residential IPs and the in-app browser, covering consent defaults in several states."
+    ]
+   ]
+  },
+  {
+   "id": "R10",
+   "pri": "P2",
+   "owners": [
+    "partner",
+    "sdk",
+    "account"
+   ],
+   "t": [
+    "让隐私信号在 TikTok 上与 Meta 对齐",
+    "Bring privacy signalling to parity with Meta"
+   ],
+   "problem": [
+    "广告主为 Meta 配置了有限数据使用（LDU），却没有为 TikTok 配置。条件测试显示，这些站点处理退出的方式是整体不加载广告标签，TikTok 和 Meta 都收不到；LDU 是对所有访客的统一设置。所以这一条是合规上的对齐，不是找回信号。2027 年起浏览器端的退出信号会更普遍，监管也已明确服务端传输在范围内。",
+    "Advertisers configure Limited Data Use (LDU) for Meta but not for TikTok. The condition tests show that these sites handle an opt-out by not loading ad tags at all, so neither TikTok nor Meta receives anything; LDU is a blanket setting for every visitor. This recommendation is therefore about compliance parity, not about recovering signal. From 2027 browser opt-out signals become more common, and regulators have made clear that server-side transfers are in scope."
+   ],
+   "evidence": [
+    "Sephora（Adobe Launch）和 Crocs（Tealium）都对 Meta 设置了 LDU；5 个深度站点的容器里都没有 TikTok 的 LDU 或同意模式调用。 逐条核对请求：Meta 在 Sephora（9/9）、Samsung（10/10）、State Farm（2/4）收到 LDU，Crocs 的 13 个事件都没有。8 个站点的 TikTok 载荷都没有隐私字段。TikTok 已有同意模式和 LDU，问题在采用率。 模板核对：TikTok 的 GTM 网页模板、GTM 服务端模板和 mParticle 集成里没有 LDU 设置项；Meta 在同样的位置有。 开启 GPC 后 6 个站点的 TikTok 请求都是 0，Meta 只有 Gymshark 上的 1 个事件；Meta 的 LDU 在 Sephora 为 6/6、Samsung 40/40、State Farm 10/20，国家和州都填 0。Ulta 在页面上退出后，下一页仍加载 TikTok 和 Meta（单次测试）。",
+    "Sephora (Adobe Launch) and Crocs (Tealium) both set LDU for Meta; none of the five deep-dive containers contains a TikTok LDU or consent-mode call. Checked request by request: Meta receives LDU on Sephora (9/9), Samsung (10/10) and State Farm (2/4), and none of 13 events on Crocs. No TikTok payload on the eight sites carries a privacy field. TikTok already has a consent mode and LDU; the problem is adoption. Template check: TikTok's GTM web template, GTM server template and mParticle integration have no LDU setting; Meta has one in each of those places. With GPC on, TikTok requests are zero on six sites and Meta has one event, on Gymshark; Meta's LDU is 6/6 on Sephora, 40/40 on Samsung and 10/20 on State Farm, with country and state both 0. After the on-page opt-out on Ulta the next page still loaded TikTok and Meta (single test)."
+   ],
+   "ev": [
+    "F",
+    "N"
+   ],
+   "actions": [
+    [
+     "集成：在 Tealium、Adobe Launch、GTM 模板和 Shopify 应用中加入 LDU 设置，与 Meta 的同类设置并排，默认跟随站点的退出状态。",
+     "Integrations: add an LDU setting to the Tealium, Adobe Launch and GTM templates and the Shopify app, next to Meta's equivalent, following the site's opt-out state by default."
+    ],
+    [
+     "集成：服务端连接器（mParticle、Tealium EventStream、EdgeTag）同样透传 LDU。",
+     "Integrations: have server-side connectors (mParticle, Tealium EventStream, EdgeTag) pass LDU through as well."
+    ],
+    [
+     "诊断：在事件管理工具中展示带 LDU 的事件占比，以及来自开启 GPC 的浏览器却不带 LDU 的事件占比。",
+     "Diagnostics: show in Events Manager the share of events flagged LDU, and the share coming from GPC-enabled browsers without LDU."
+    ],
+    [
+     "客户：把 Ulta 的测试结果交给客户团队核实。在页面的隐私选项里退出后，下一页仍加载 TikTok 和其他广告标签（单次测试）。Sephora 在测试中识别了 GPC，不需要就此提醒。",
+     "Accounts: pass the Ulta test result to the account team to verify. After the on-page opt-out, the next page still loaded TikTok and other ad tags (single test). Sephora honoured GPC in the test, so no alert is needed there."
+    ],
+    [
+     "集成：在 TikTok 自己维护的两个 GTM 模板里加 LDU 和同意字段；请 mParticle 加 LDU 设置，请 Tealium 加同意映射。",
+     "Integrations: add LDU and consent fields to the two GTM templates TikTok maintains; ask mParticle for an LDU setting and Tealium for a consent mapping."
+    ]
+   ]
+  },
+  {
+   "id": "R11",
+   "pri": "P1",
+   "owners": [
+    "account",
+    "diag",
+    "partner"
+   ],
+   "t": [
+    "核实并修复服务端通道的事件质量",
+    "Verify and repair the quality of server-side events"
+   ],
+   "problem": [
+    "在有服务端通道的站点上，问题不在事件有没有，而在服务端事件能不能匹配、会不会与浏览器事件重复。这两点在浏览器端都看不到，前面多条结论是否成立取决于此。",
+    "On sites with a server path the question is not whether events exist but whether server events can be matched and whether they duplicate browser events. Neither is visible from the browser, and several earlier findings depend on the answer."
+   ],
+   "evidence": [
+    "Gymshark 的 mParticle 批次没有用户标识和 _ttp，ttclid 只在 71 个事件中的 22 个上。Samsung 的 Pageview 两条通道都发。AT&T 自有端点里的 ttclid 和 _ttp 字段为空。",
+    "Gymshark's mParticle batches carry no user identity and no _ttp, and ttclid on only 22 of 71 events. Samsung sends Pageview on both paths. The ttclid and _ttp fields in AT&T's first-party endpoint are empty."
+   ],
+   "ev": [
+    "N",
+    "I"
+   ],
+   "actions": [
+    [
+     "客户：对 Gymshark、Fashion Nova、Crocs、Samsung 四个账户，在事件管理工具中导出按来源拆分的事件数、去重率和各匹配键的覆盖率。",
+     "Accounts: for Gymshark, Fashion Nova, Crocs and Samsung, export from Events Manager the event counts by source, the dedup rate and the coverage of each match key."
+    ],
+    [
+     "诊断：把“服务端事件缺 ttclid 或 _ttp 的比例”和“同名事件两条通道都有但未去重的比例”做成默认诊断项。",
+     "Diagnostics: make two checks standard, the share of server events lacking ttclid or _ttp, and the share of same-name events present on both paths but not deduplicated."
+    ],
+    [
+     "集成：在各客户数据平台的接入文档中写明，网页端必须把 _ttp 和 ttclid 透传给服务端。",
+     "Integrations: state in each customer-data-platform guide that web setups must pass _ttp and ttclid through to the server."
+    ]
+   ]
+  },
+  {
+   "id": "R12",
+   "pri": "P2",
+   "owners": [
+    "partner",
+    "account"
+   ],
+   "t": [
+    "为受监管行业提供专门的接入方案",
+    "Offer a setup designed for regulated sectors"
+   ],
+   "problem": [
+    "保险、金融、电信、医药和儿童类广告主的法律风险集中在表单数据和敏感页面上。标准像素加自动高级匹配的方案对它们风险过高。",
+    "For insurance, finance, telecom, pharma and children's advertisers, legal risk concentrates on form data and sensitive pages. The standard pixel with Automatic Advanced Matching is too risky for them."
+   ],
+   "evidence": [
+    "14 个没有像素的头部广告主中，5 个属于这些行业。State Farm 是同类中有像素的一个。SelectQuote 因 Meta 和 TikTok 像素采集报价表单数据，以 825 万美元和解。",
+    "Five of the 14 top spenders without a pixel are in these sectors. State Farm is the one peer with a pixel. SelectQuote settled for $8.25M over Meta and TikTok pixels capturing quote-form data."
+   ],
+   "ev": [
+    "N",
+    "T"
+   ],
+   "actions": [
+    [
+     "集成：提供一套受监管行业配置：关闭自动高级匹配，只用手动匹配；事件白名单；排除敏感路径；默认开启同意模式和 LDU。",
+     "Integrations: provide a regulated-sector profile: Automatic Advanced Matching off and manual matching only; an event allow-list; sensitive paths excluded; consent mode and LDU on by default."
+    ],
+    [
+     "客户：准备一份给广告主法务的书面说明，回答数据由哪个实体接收、存放在哪里、与美国合资公司是什么关系。",
+     "Accounts: prepare a written note for advertisers' counsel answering which entity receives the data, where it is stored and how that relates to the US joint venture."
+    ],
+    [
+     "客户：以 State Farm 的做法为参照，接触 Liberty Mutual、Capital One、Allstate。",
+     "Accounts: approach Liberty Mutual, Capital One and Allstate using State Farm's setup as the reference."
+    ]
+   ]
+  },
+  {
+   "id": "R13",
+   "pri": "P3",
+   "owners": [
+    "account",
+    "diag"
+   ],
+   "t": [
+    "用好已有的互动会话信号",
+    "Put the existing Engaged Session signal to work"
+   ],
+   "problem": [
+    "浏览器端只有 Pageview 的广告主没有深层网页事件可供优化。TikTok 已有互动会话优化目标，像素也自动发送对应事件，但仍有广告主借用 Download、Lead 来表示互动。",
+    "Advertisers with Pageview only in the browser have no deeper web event to optimise for. TikTok already has an Engaged Session goal and the pixel sends the event automatically, yet some advertisers still borrow Download or Lead to stand for engagement."
+   ],
+   "evidence": [
+    "8 个站点的像素都自动发送 EngagedSession 和 LandingPageView。Crocs 把停留信号映射为 Download；Sephora 把品类浏览映射为 Lead（原因是推断）。State Farm、Ulta、Samsung 浏览器端只有 Pageview。",
+    "The pixel sends EngagedSession and LandingPageView automatically on all eight sites. Crocs maps an engagement signal to Download; Sephora maps category views to Lead (the reason is an inference). State Farm, Ulta and Samsung send Pageview only in the browser."
+   ],
+   "ev": [
+    "N",
+    "F",
+    "T",
+    "I"
+   ],
+   "actions": [
+    [
+     "客户：向只有 Pageview 的账户介绍互动会话目标，作为深层事件接入之前的过渡。",
+     "Accounts: introduce the Engaged Session goal to Pageview-only accounts as a bridge until deeper events are connected."
+    ],
+    [
+     "诊断：标出发生在没有下载、没有表单的页面上的 Download 和 Lead，并提示改用互动会话。",
+     "Diagnostics: flag Download and Lead fired on pages with no download or form, and suggest Engaged Session instead."
+    ],
+    [
+     "核实不依赖像素的互动会话版本在美国是否可用。公开报道称它只在部分地区提供。",
+     "Verify whether the Engaged Session variant that needs no pixel is available in the US. Press reports say it is offered in selected regions only."
+    ]
+   ]
+  },
+  {
+   "id": "R14",
+   "pri": "P2",
+   "owners": [
+    "sdk",
+    "partner",
+    "account"
+   ],
+   "t": [
+    "对受监管行业收紧自动采集的默认范围，并说明采集了什么",
+    "Narrow default automatic collection for regulated sectors, and disclose what is collected"
+   ],
+   "problem": [
+    "像素默认自动采集页面元数据、点击元素的文字和表单状态，并读取站点的 GTM 数据层。多数广告主不清楚这个范围。媒体和研究机构已就此点名报道，这会加重金融、医药、电信广告主的顾虑。",
+    "By default the pixel collects page metadata, the text of clicked elements and form state, and reads the site's GTM data layer. Most advertisers are unaware of this scope. Press and researchers have reported on it by name, which adds to the concerns of finance, pharma and telecom advertisers."
+   ],
+   "evidence": [
+    "Crocs 7 次加载都上报读到了数据层里的 transaction_id。Sephora、Gymshark 的点击事件带元素文字和路径。State Farm（保险）有表单检测。Disconnect 和 BBC 在 2026 年 2 月做了报道。TikTok 帮助中心建议受监管行业使用手动高级匹配。 点击退出控件时，TikTok 的自动点击事件上报了按钮文字（Ulta 的 Reject Non-Functional 和 Confirm My Choices，Sephora 的 Your Privacy Choices，State Farm 的 Do Not Sell or Share My Personal Information）。Sephora 上 Meta 也发了一个自动按钮点击事件；Ulta 上只有 TikTok。",
+    "All 7 Crocs loads report reading transaction_id from the data layer. Click events on Sephora and Gymshark carry element text and path. State Farm (insurance) shows form detection. Disconnect and the BBC reported on this in February 2026. TikTok's help centre recommends manual Advanced Matching for regulated industries. When the opt-out controls were clicked, TikTok's automatic Click events reported the button text (Reject Non-Functional and Confirm My Choices on Ulta, Your Privacy Choices on Sephora, Do Not Sell or Share My Personal Information on State Farm). On Sephora Meta also sent an automatic button-click event; on Ulta only TikTok did."
+   ],
+   "ev": [
+    "N",
+    "T"
+   ],
+   "actions": [
+    [
+     "产品：按行业设默认值。金融、医药、电信类账户默认关闭数据层读取、点击文字采集和自动高级匹配。",
+     "Product: set defaults by sector. For finance, pharma and telecom accounts, data-layer reading, click-text capture and automatic Advanced Matching are off by default."
+    ],
+    [
+     "产品：在事件管理工具里列出每个像素当前开启的自动采集项，可以逐项关闭。",
+     "Product: list in Events Manager which automatic collection items are on for each pixel, each with its own switch."
+    ],
+    [
+     "客户：把这份清单放进给广告主法务的说明材料（见 R12）。",
+     "Accounts: include that list in the brief for advertiser legal teams (see R12)."
+    ],
+    [
+     "SDK：自动点击采集排除同意横幅和隐私选项里的控件。",
+     "SDK: exclude controls in consent banners and privacy-choice panels from automatic click capture."
+    ]
+   ]
+  },
+  {
+   "id": "R15",
+   "pri": "P2",
+   "owners": [
+    "sdk",
+    "partner",
+    "diag"
+   ],
+   "t": [
+    "降低服务端接入的成本，并把质量数据开放给合作伙伴",
+    "Lower the cost of the server path and open quality data to partners"
+   ],
+   "problem": [
+    "Events API 网关需要广告主或合作伙伴自己托管。匹配质量评分只能在界面里按账户查看，没有确认到可供代理和合作伙伴批量读取的接口。Meta 在 2026 年推出了免托管的一键方案和可批量读取的质量接口，Google 提供以第一方域名加载标签的方案。",
+    "The Events API Gateway must be hosted by the advertiser or a partner. The match-quality score is viewed per account in the interface, and no interface for agencies and partners to read it in bulk was confirmed. In 2026 Meta shipped a one-click option with no hosting and a quality interface readable in bulk, and Google offers first-party tag serving."
+   ],
+   "evidence": [
+    "Samsung 在自有子域名上部署了 Meta 的转化 API 网关，没有看到 TikTok 的对应部署。Crocs、Ulta（Tealium）和 Fashion Nova（Blotout）的像素载荷带合作伙伴标记，说明可以按合作伙伴汇总质量。 mParticle 的质量看板读的就是 Meta 的这个接口。",
+    "Samsung runs Meta's Conversions API Gateway on its own subdomain; no TikTok equivalent was seen. Pixel payloads on Crocs and Ulta (Tealium) and Fashion Nova (Blotout) carry a partner marker, so quality can be aggregated by partner. mParticle's quality dashboard reads exactly this Meta interface."
+   ],
+   "ev": [
+    "N",
+    "T",
+    "I"
+   ],
+   "actions": [
+    [
+     "产品：评估由 TikTok 托管、广告主只做授权的服务端方案。",
+     "Product: assess a server path hosted by TikTok that the advertiser only authorises."
+    ],
+    [
+     "产品：提供按像素、按事件的质量接口（匹配键有效率、去重率、事件延迟），供代理和合作伙伴批量监控。",
+     "Product: provide a per-pixel, per-event quality interface (match-key validity, dedup rate, event delay) for agencies and partners to monitor in bulk."
+    ],
+    [
+     "集成：按合作伙伴标记统计接入质量，从 Tealium、Blotout、mParticle 的模板入手修复。",
+     "Integrations: aggregate integration quality by partner marker and fix it in the Tealium, Blotout and mParticle templates first."
+    ]
+   ]
+  }
+ ],
+ "prinote": [
+  "优先级是研究者的判断，依据是受影响站点数量，以及问题是让信号完全丢失还是质量下降。每条建议下的“预计影响”是情景估算，假设和换算方法见本节开头，不是测量值。",
+  "Priorities are the analyst's judgment, based on how many sites are affected and whether the problem removes the signal or degrades it. The expected impact under each recommendation is a scenario estimate; assumptions and the conversion method are at the start of this section. It is not a measurement."
+ ],
+ "impact": {
+  "intro": [
+   "以下是情景估算，不是测量结果。本研究看不到任何账户的投放数据，也没有测到购买事件。估算的作用是给出量级和排序，每一项都需要在事件管理工具或对照实验中验证。",
+   "These are scenario estimates, not measurements. This study has no access to any account's delivery data and observed no purchase event. The estimates indicate scale and order; each needs validation in Events Manager or a controlled test."
+  ],
+  "method": [
+   [
+    "基本关系：归因转化 = 真实转化 × 采集率 × 匹配率；报表转化 = 归因转化 ×（1 + 重复比例）。每条建议只改变其中一项。",
+    "Basic relation: attributed conversions = real conversions × capture rate × match rate; reported conversions = attributed × (1 + duplicate share). Each recommendation changes one of these terms."
+   ],
+   [
+    "换算为成本：TikTok 公布，同时使用像素和 Events API 的广告主平均多采集 19% 的事件，单次转化成本改善 15%。这相当于优化事件每增加 1%，成本下降约 0.8%。这是跨广告主的观察平均值，包含自选择偏差，而且大广告主早已越过学习期门槛。因此本报告使用 0.3 到 0.8 的区间。",
+    "Converting to cost: TikTok reports that advertisers using the pixel and Events API together capture 19% more events and see a 15% better cost per action on average. That implies about 0.8% lower cost per 1% more optimisation events. It is an observational average across advertisers, includes self-selection, and large advertisers are already past learning thresholds. This report therefore uses a band of 0.3 to 0.8."
+   ],
+   [
+    "这一换算只适用于广告组所优化的那个事件。浏览、加购等上层事件的增减不会改变按购买优化的成本，只影响受众规模和以这些事件为目标的广告组。",
+    "The conversion applies only to the event an ad group optimises for. Changes in upper-funnel events such as views and add-to-carts do not move the cost of purchase-optimised ad groups; they affect audience size and ad groups optimising to those events."
+   ],
+   [
+    "可信度：高 = 本研究测到了问题且机制有官方文档；中 = 机制有文档，影响范围是推断；低 = 影响范围在浏览器端不可见。",
+    "Confidence: high = the defect was measured here and the mechanism is documented; medium = the mechanism is documented but the exposure is inferred; low = the exposure cannot be seen from the browser."
+   ]
+  ],
+  "anchors": [
+   {
+    "m": [
+     "像素加 Events API，相对只用像素",
+     "Pixel plus Events API versus pixel only"
+    ],
+    "v": [
+     "事件多 19%，单次转化成本改善 15%",
+     "19% more events, 15% better cost per action"
+    ],
+    "src": [
+     "TikTok 官方博客（2022 年 11 月至 2023 年 2 月的分析）",
+     "TikTok official blog (analysis of November 2022 to February 2023)"
+    ]
+   },
+   {
+    "m": [
+     "开启高级匹配与未开启",
+     "Advanced Matching on versus off"
+    ],
+    "v": [
+     "转化成本低 37%，转化率高 103%",
+     "37% lower cost per action, 103% higher conversion rate"
+    ],
+    "src": [
+     "TikTok 官方博客。两群广告主的观察性对比",
+     "TikTok official blog. Observational comparison of two advertiser populations"
+    ]
+   },
+   {
+    "m": [
+     "Meta 像素加转化 API",
+     "Meta pixel plus Conversions API"
+    ],
+    "v": [
+     "单次转化成本改善 13%",
+     "13% better cost per action"
+    ],
+    "src": [
+     "Meta 官方",
+     "Meta, official"
+    ]
+   },
+   {
+    "m": [
+     "转化数据首次进入预估模型",
+     "Conversion data entering the prediction model for the first time"
+    ],
+    "v": [
+     "成本下降超过 10%（线上对照实验）",
+     "More than 10% lower cost (online A/B tests)"
+    ],
+    "src": [
+     "公开论文 arXiv 2505.14959",
+     "Public paper, arXiv 2505.14959"
+    ]
+   },
+   {
+    "m": [
+     "Google 增强转化",
+     "Google enhanced conversions"
+    ],
+    "v": [
+     "转化率中位数提高 5%（搜索）、17%（YouTube）",
+     "Median conversion rate up 5% on Search, 17% on YouTube"
+    ],
+    "src": [
+     "Google 官方",
+     "Google, official"
+    ]
+   },
+   {
+    "m": [
+     "学习期",
+     "Learning phase"
+    ],
+    "v": [
+     "约 25 个成效或 7 天；从业者常用每周 50 个",
+     "About 25 results or 7 days; practitioners use 50 a week"
+    ],
+    "src": [
+     "TikTok 帮助中心；从业者指南",
+     "TikTok help centre; practitioner guides"
+    ]
+   },
+   {
+    "m": [
+     "网页 VBO 门槛",
+     "Web VBO threshold"
+    ],
+    "v": [
+     "7 天内 20 个带 value 和 currency 的归因购买",
+     "20 attributed purchases with value and currency in 7 days"
+    ],
+    "src": [
+     "TikTok 帮助中心",
+     "TikTok help centre"
+    ]
+   },
+   {
+    "m": [
+     "默认归因窗口",
+     "Default attribution window"
+    ],
+    "v": [
+     "点击 7 天，曝光 1 天",
+     "7-day click, 1-day view"
+    ],
+    "src": [
+     "TikTok 帮助中心",
+     "TikTok help centre"
+    ]
+   },
+   {
+    "m": [
+     "美国站点的退出率",
+     "Opt-out rate on US sites"
+    ],
+    "v": [
+     "5.8%（加州 8.7%）",
+     "5.8% (California 8.7%)"
+    ],
+    "src": [
+     "Didomi 2025 年基准",
+     "Didomi 2025 benchmark"
+    ]
+   },
+   {
+    "m": [
+     "美国广告拦截器使用率",
+     "Ad-blocker use in the US"
+    ],
+    "v": [
+     "约 33% 的网民；桌面 27%，移动 22%",
+     "About 33% of internet users; 27% desktop, 22% mobile"
+    ],
+    "src": [
+     "GWI 2025；Blockthrough。应用内浏览器不受插件影响",
+     "GWI 2025; Blockthrough. Extensions do not run in in-app browsers"
+    ]
+   },
+   {
+    "m": [
+     "Safari 对脚本写入 cookie 的限制",
+     "Safari limit on script-set cookies"
+    ],
+    "v": [
+     "最长 7 天；带追踪参数的落地为 24 小时",
+     "7 days at most; 24 hours after a landing with tracking parameters"
+    ],
+    "src": [
+     "WebKit。iOS 应用内浏览器同样适用",
+     "WebKit. Applies to iOS in-app browsers too"
+    ]
+   },
+   {
+    "m": [
+     "有像素站点的移动端访问占比",
+     "Mobile share of visits on sites with the pixel"
+    ],
+    "v": [
+     "9 个站点中 7 个在 59% 以上",
+     "Above 59% on 7 of 9 sites"
+    ],
+    "src": [
+     "Semrush，2026 年 11 月",
+     "Semrush, November 2026"
+    ]
+   },
+   {
+    "m": [
+     "TikTok 美国广告规模",
+     "TikTok US ad scale"
+    ],
+    "v": [
+     "2026 年预计超过 170 亿美元；2024 年前 10 大广告主合计超过 6.9 亿美元",
+     "Forecast above $17B in 2026; top 10 advertisers above $690M in 2024"
+    ],
+    "src": [
+     "eMarketer；MediaRadar",
+     "eMarketer; MediaRadar"
+    ]
+   }
+  ],
+  "recs": {
+   "R1": {
+    "conf": "medium",
+    "mech": [
+     "匹配率。影响换浏览器、cookie 过期、曝光归因这三类转化能否归到广告上。",
+     "Match rate. Decides whether conversions after a browser switch or cookie expiry, and view-through conversions, can be credited to an ad."
+    ],
+    "exposure": [
+     "5 个深度站点中 3 个。Sephora 的商品页和加购、Gymshark 和 Crocs 的全部事件。",
+     "Three of five deep-dive sites: Sephora's product page and add-to-cart, and every event on Gymshark and Crocs."
+    ],
+    "est": [
+     "假设 5% 到 15% 的购买属于上述三类，正确的标识能找回其中三分之一到三分之二，则归因购买增加约 2% 到 10%，对应成本下降约 0.5% 到 8%。",
+     "Assuming 5% to 15% of purchases fall into those three groups and correct identifiers recover one third to two thirds of them, attributed purchases rise by about 2% to 10%, or about 0.5% to 8% lower cost."
+    ],
+    "validate": [
+     "修复前后对比事件管理工具中的匹配键覆盖率和匹配质量评分；先在一个市场修复作为对照。",
+     "Compare match-key coverage and match-quality score in Events Manager before and after; fix one market first as a control."
+    ]
+   },
+   "R2": {
+    "conf": "medium",
+    "mech": [
+     "采集率。影响商品浏览事件量和商品浏览受众。",
+     "Capture rate. Affects product-view volume and product-viewer audiences."
+    ],
+    "exposure": [
+     "Gymshark：6 次整页加载商品页丢了 4 次 ViewContent；同意前 TikTok 为 0。Samsung：同意前全部丢失。",
+     "Gymshark: ViewContent lost on 4 of 6 full-load product pages, and zero TikTok before consent. Samsung: everything before consent is lost."
+    ],
+    "est": [
+     "样本只有 6 次，丢失比例在 33% 到 100% 之间，无法给出点估计。若 mParticle 已在服务端补发，净丢失接近 0，问题转为去重。对按购买优化的成本没有直接影响。",
+     "With six loads the loss rate lies anywhere between 33% and 100%, so no point estimate is possible. If mParticle already forwards the event server-side, the net loss is near zero and the issue becomes deduplication. No direct effect on purchase-optimised cost."
+    ],
+    "validate": [
+     "事件管理工具中按来源对比商品页 Pageview 与 ViewContent 的比例；用脚本做 200 次加载测试。",
+     "Compare product-page Pageview to ViewContent by source in Events Manager; run a scripted 200-load test."
+    ]
+   },
+   "R3": {
+    "conf": "low",
+    "mech": [
+     "采集率。影响购买和结账事件，也就是优化的训练样本。",
+     "Capture rate on purchase and checkout events, the training labels."
+    ],
+    "exposure": [
+     "2 个 Shopify 结账站点在浏览器端都没有 TikTok。两站都有服务端通道。",
+     "Both Shopify-checkout sites show no TikTok in the browser. Both have a server path."
+    ],
+    "est": [
+     "情景 A（服务端已覆盖，可能性较大）：没有事件缺失，剩余收益来自服务端事件的匹配键，见 R11。情景 B（没有覆盖）：没有购买信号，无法按购买优化，无法使用 VBO，也没有 ROAS。这不是百分比的变化，而是能否使用这类广告产品的问题。",
+     "Scenario A (server path covers it, more likely): no events are missing and the remaining upside is match keys on server events, see R11. Scenario B (not covered): no purchase signal, hence no Purchase optimisation, no VBO and no ROAS. That is not a percentage change but a question of whether these ad products are usable at all."
+    ],
+    "validate": [
+     "事件管理工具中 InitiateCheckout 和 Purchase 的数量按来源拆分，并与 Shopify 订单数对比。",
+     "Split InitiateCheckout and Purchase counts by source in Events Manager and compare with Shopify order counts."
+    ]
+   },
+   "R4": {
+    "conf": "medium",
+    "mech": [
+     "重复比例。影响报表转化数和模型样本。",
+     "Duplicate share. Affects reported conversions and model labels."
+    ],
+    "exposure": [
+     "Gymshark 的 ViewContent 和 AddToCart 两条通道都发，没有共同的 id。Samsung 的 Pageview 同理。浏览器端没有看到 Purchase，所以购买是否重复无法判断。",
+     "Gymshark sends ViewContent and AddToCart on both paths with no common id. Samsung's Pageview is the same. No browser Purchase was seen, so duplication of purchases cannot be judged."
+    ],
+    "est": [
+     "两条通道都发且无法去重的事件，报表数量最多翻倍，该事件的报表成本最多偏低 50%。以加购为目标的广告组和漏斗转化率会失真。",
+     "An event sent on both paths without deduplication can be reported at up to double, making its reported cost up to 50% too low. Ad groups optimising to add-to-cart and funnel rates are distorted."
+    ],
+    "validate": [
+     "事件管理工具的去重诊断；把加购事件数与 Shopify 的加购数对比。",
+     "Events Manager dedup diagnostics; compare add-to-cart counts with Shopify's."
+    ]
+   },
+   "R5": {
+    "conf": "medium",
+    "mech": [
+     "事件覆盖。影响受众和替代优化目标。",
+     "Event coverage. Affects audiences and fallback optimisation goals."
+    ],
+    "exposure": [
+     "Sephora 比 Meta 少 5 个事件；Samsung 浏览器端缺 ViewContent；Gymshark 缺 Search。",
+     "Sephora has five fewer events than Meta; Samsung lacks a browser ViewContent; Gymshark lacks Search."
+    ],
+    "est": [
+     "对购买量充足的大广告主，成本影响接近 0（0 到 2%）。实际收益是能建立购物车和结账放弃者受众，以及在小广告组里用中层事件作为替代目标。",
+     "For large advertisers with ample purchase volume the cost effect is near zero (0 to 2%). The practical gain is cart and checkout abandoner audiences, and mid-funnel fallback goals for small ad groups."
+    ],
+    "validate": [
+     "补事件后查看对应受众的规模。",
+     "Check the size of the new audiences after adding the events."
+    ]
+   },
+   "R6": {
+    "conf": "low",
+    "mech": [
+     "事件语义。影响优化目标是否对应真实行为。",
+     "Event semantics. Decides whether the optimisation goal reflects real behaviour."
+    ],
+    "exposure": [
+     "Sephora 每次品类浏览都发一个金额为 0 的 Lead；Crocs 在停留达标时发 Download。",
+     "Sephora sends a zero-value Lead on every category view; Crocs sends Download on engaged visits."
+    ],
+    "est": [
+     "取决于投放设置，二选一：如果有广告组以该事件为目标，训练样本几乎全是假样本；如果没有，影响限于报表和受众。Crocs 的做法看起来是有意的：自定义事件不能作为优化目标，所以借用了一个标准事件。",
+     "It depends on campaign settings, one of two outcomes: if any ad group optimises to that event, its labels are almost all false; if none does, the effect is limited to reporting and audiences. Crocs's mapping looks deliberate: custom events cannot be optimisation goals, so a standard event was borrowed."
+    ],
+    "validate": [
+     "查看账户中是否有以 Lead 或 Download 为优化目标的广告组。",
+     "Check whether any ad group in the account optimises to Lead or Download."
+    ]
+   },
+   "R7": {
+    "conf": "low",
+    "mech": [
+     "是否有任何网页转化信号。",
+     "Whether any web conversion signal exists at all."
+    ],
+    "exposure": [
+     "12 个可能以网页转化为目标的头部广告主中，5 个没有像素，1 个未知。",
+     "Of 12 top spenders likely to optimise to web conversions, 5 show no pixel and 1 is unknown."
+    ],
+    "est": [
+     "无法估算单个账户。仅作算术示意：每 1 亿美元以网页转化为目标的年花费，成本改善 5% 到 15% 相当于同样预算多获得价值 500 万到 1500 万美元的转化。以触达或应用安装为目标的花费不受网页像素影响。",
+     "No per-account estimate is possible. As arithmetic only: for every $100M of yearly spend optimised to web conversions, a 5% to 15% cost improvement equals $5M to $15M more conversion value at the same budget. Spend optimised to reach or app installs is unaffected by a web pixel."
+    ],
+    "validate": [
+     "客户团队逐一确认测量方式和优化目标。",
+     "Account teams to confirm each account's measurement route and optimisation goal."
+    ]
+   },
+   "R8": {
+    "conf": "medium",
+    "mech": [
+     "采集率和匹配键。",
+     "Capture rate and match keys."
+    ],
+    "exposure": [
+     "Samsung US 加载基础像素的规则在 2026-12-31 到期。",
+     "The rule loading the base pixel on Samsung US ends on 2026-12-31."
+    ],
+    "est": [
+     "如果不续期：浏览器端 Pageview 停止，_ttp 不再写入，基于网页浏览的受众停止更新。服务端事件继续，但少一个匹配键。机制确定，是否发生取决于 Samsung 是否续期。",
+     "If not renewed: browser Pageview stops, _ttp is no longer written and page-view audiences stop updating. Server events continue with one match key fewer. The mechanism is certain; whether it happens depends on Samsung renewing."
+    ],
+    "validate": [
+     "2027-01-01 之后重新扫描。 重测脚本已备好，1 月 2 日之后运行。",
+     "Rescan after 2027-01-01. The re-scan script is ready, to run after 2 January."
+    ]
+   },
+   "R9": {
+    "conf": "medium",
+    "mech": [
+     "方法。降低本报告的不确定性。",
+     "Method. Reduces the uncertainty of this report."
+    ],
+    "exposure": [
+     "有像素站点的访问多数来自移动端。移动端浏览器标识下点击 id 保持；真机没有测。",
+     "Most visits to sites with the pixel are mobile. The click id persists under a mobile user agent; real devices were not tested."
+    ],
+    "est": [
+     "没有直接的投放影响。应用内浏览器和 iOS 的 cookie 限制只有在移动端测试中才能量化。",
+     "No direct delivery effect. In-app browser behaviour and iOS cookie limits can be quantified only in mobile tests."
+    ],
+    "validate": [
+     "不适用。",
+     "Not applicable."
+    ]
+   },
+   "R10": {
+    "conf": "medium",
+    "mech": [
+     "合规。让发给 TikTok 的事件带上与 Meta 相同的限制标记。它不会找回退出用户的事件：条件测试中，退出信号生效后站点对两家都不发送。",
+     "Compliance. Gives events sent to TikTok the same restriction flag Meta gets. It does not recover events from opted-out users: in the condition tests, once an opt-out signal applies the sites send to neither platform."
+    ],
+    "exposure": [
+     "8 个站点的 TikTok 载荷都没有隐私字段（条件测试的 152 个事件）。Meta 在 Sephora、Samsung、State Farm 对所有访客带 LDU。",
+     "No TikTok payload on the eight sites carries a privacy field (152 events in the condition tests). Meta gets LDU for every visitor on Sephora, Samsung and State Farm."
+    ],
+    "est": [
+     "没有直接的投放收益。开启退出信号的访客（目前约占美国用户的 6%，加州约 9%，2027 年后会上升）在测到的站点上对 TikTok 和 Meta 同样不可见，加 LDU 设置不会改变这一点。收益是降低广告主的法律风险，并让原本可能移除像素的广告主保留像素。",
+     "No direct delivery gain. Visitors with an opt-out signal (about 6% of US users today, about 9% in California, rising after 2027) are equally invisible to TikTok and Meta on the sites tested, and an LDU setting does not change that. The benefit is lower legal exposure for advertisers and keeping the pixel installed where the alternative is removal."
+    ],
+    "validate": [
+     "已测：6 个站点开启 GPC，TikTok 请求为 0。未做：Sephora、State Farm、Crocs 的页面退出流程；Ulta 的退出重复一次。",
+     "Tested: GPC on at six sites, zero TikTok requests. Not done: the on-page opt-out on Sephora, State Farm and Crocs; one repeat of the Ulta opt-out."
+    ]
+   },
+   "R11": {
+    "conf": "low",
+    "mech": [
+     "匹配率和重复比例，针对服务端事件。",
+     "Match rate and duplicate share, on server events."
+    ],
+    "exposure": [
+     "Gymshark、Fashion Nova、Crocs、Samsung 四个站点有服务端通道。Gymshark 的服务端批次没有用户标识，ttclid 覆盖 22/71。",
+     "Four sites have a server path: Gymshark, Fashion Nova, Crocs, Samsung. Gymshark's server batches carry no user identity and ttclid on 22 of 71 events."
+    ],
+    "est": [
+     "服务端事件补齐 ttclid、_ttp 和邮箱后，归因购买增加约 0% 到 5%，对应成本下降 0% 到 4%。同时消除 R4 的重复计数。",
+     "Adding ttclid, _ttp and email to server events lifts attributed purchases by about 0% to 5%, or 0% to 4% lower cost. It also removes the double counting in R4."
+    ],
+    "validate": [
+     "事件管理工具中服务端事件的匹配键覆盖率和去重率。",
+     "Match-key coverage and dedup rate of server events in Events Manager."
+    ]
+   },
+   "R12": {
+    "conf": "low",
+    "mech": [
+     "覆盖率。影响受监管行业是否愿意接入。",
+     "Coverage. Affects whether regulated sectors connect at all."
+    ],
+    "exposure": [
+     "14 个没有像素的头部广告主中，5 个属于保险、金融、电信、医药（Liberty Mutual、Capital One、AT&T、Verizon、Keytruda）。",
+     "Five of the 14 top-25 sites without a pixel are in insurance, finance, telecom or pharma (Liberty Mutual, Capital One, AT&T, Verizon, Keytruda)."
+    ],
+    "est": [
+     "影响的是接入率而不是成本。无法量化。State Farm 说明同行业可以接入。",
+     "The effect is on adoption, not cost, and cannot be quantified. State Farm shows the sector can connect."
+    ],
+    "validate": [
+     "跟踪这 5 个账户的接入状态。",
+     "Track the connection status of these five accounts."
+    ]
+   },
+   "R13": {
+    "conf": "low",
+    "mech": [
+     "优化目标。让没有转化事件的广告主从点击优化升级到访问质量优化。",
+     "Optimisation goal. Moves advertisers with no conversion event from click optimisation to visit-quality optimisation."
+    ],
+    "exposure": [
+     "State Farm、Ulta、Samsung（浏览器端只有 Pageview）；没有像素的头部广告主。",
+     "State Farm, Ulta, Samsung (Pageview only in the browser); top spenders with no pixel."
+    ],
+    "est": [
+     "无法量化。它改善的是流量质量，不是转化成本。",
+     "Cannot be quantified. It improves traffic quality, not cost per conversion."
+    ],
+    "validate": [
+     "在一个只有 Pageview 的账户上，对流量目标和互动会话目标做拆分测试，比较停留和跳出。",
+     "On one Pageview-only account, split-test the traffic goal against the Engaged Session goal and compare dwell and bounce."
+    ]
+   },
+   "R14": {
+    "conf": "medium",
+    "mech": [
+     "不作用于出价。降低广告主移除像素或拒绝安装的风险。",
+     "No effect on bidding. Lowers the risk that advertisers remove the pixel or decline to install it."
+    ],
+    "exposure": [
+     "State Farm；没有像素的 AT&T、Verizon、Liberty Mutual、Capital One。",
+     "State Farm; AT&T, Verizon, Liberty Mutual and Capital One, which have no pixel."
+    ],
+    "est": [
+     "无法用转化成本量化。价值在于保住并争取受监管行业的网页信号。",
+     "Cannot be expressed as cost per conversion. The value is keeping and winning web signal from regulated sectors."
+    ],
+    "validate": [
+     "访谈 3 到 5 家受监管行业广告主的法务和营销技术负责人，确认自动采集是否是不装像素的原因之一。",
+     "Interview legal and marketing-technology leads at three to five regulated-sector advertisers to confirm whether automatic collection is one reason for having no pixel."
+    ]
+   },
+   "R15": {
+    "conf": "medium",
+    "mech": [
+     "采集与匹配。让更多广告主从只用像素变成像素加 Events API。",
+     "Capture and matching. Moves more advertisers from pixel-only to pixel plus Events API."
+    ],
+    "exposure": [
+     "只见浏览器像素、没有服务端旁证的站点：Ulta；Sephora、Nike、State Farm 的判断为“可能”。",
+     "Sites with a browser pixel and no server-path evidence: Ulta; Sephora, Nike and State Farm are rated possible."
+    ],
+    "est": [
+     "对从只用像素转为双通道的广告主，可参照平台公布的平均值：事件多 19%，转化成本改善 15%。这是跨广告主的平均值，不是对任何一个站点的预测。",
+     "For advertisers moving from pixel-only to both paths, the platform-published average applies: 19% more events and 15% better cost per conversion. It is a cross-advertiser average, not a forecast for any one site."
+    ],
+    "validate": [
+     "统计只用像素的账户占比和花费占比；选一个合作伙伴模板做前后对比。",
+     "Measure the share of accounts and of spend that is pixel-only; run a before-and-after comparison on one partner template."
+    ]
+   }
+  },
+  "chart": [
+   {
+    "label": [
+     "R1 标识参数",
+     "R1 Identifiers"
+    ],
+    "lo": -8,
+    "hi": -0.5,
+    "kind": "est"
+   },
+   {
+    "label": [
+     "R11 服务端事件质量",
+     "R11 Server event quality"
+    ],
+    "lo": -4,
+    "hi": 0,
+    "kind": "est"
+   },
+   {
+    "label": [
+     "R5 补齐事件",
+     "R5 Event gaps"
+    ],
+    "lo": -2,
+    "hi": 0,
+    "kind": "est"
+   },
+   {
+    "label": [
+     "算例：像素加 Events API 加标识修复",
+     "Worked example: pixel + Events API + identifier fix"
+    ],
+    "lo": -18,
+    "hi": -7,
+    "kind": "ex"
+   },
+   {
+    "label": [
+     "基准：TikTok 像素加 Events API",
+     "Benchmark: TikTok pixel + Events API"
+    ],
+    "lo": -15,
+    "hi": -15,
+    "kind": "bench"
+   },
+   {
+    "label": [
+     "基准：Meta 像素加转化 API",
+     "Benchmark: Meta pixel + Conversions API"
+    ],
+    "lo": -13,
+    "hi": -13,
+    "kind": "bench"
+   }
+  ],
+  "example": {
+   "title": [
+    "算例：一个假设的广告主",
+    "Worked example: a hypothetical advertiser"
+   ],
+   "intro": [
+    "假设每周有 1000 笔来自 TikTok 流量的真实购买。采集率和匹配率是为了与 TikTok 公布的平均值（多 19% 事件）大致一致而选取的假设值，不是任何站点的测量值。",
+    "Assume 1,000 real purchases a week from TikTok traffic. The capture and match rates are assumptions chosen to be broadly consistent with TikTok's published average (19% more events), not measurements of any site."
+   ],
+   "bars": [
+    {
+     "label": [
+      "真实购买",
+      "Real purchases"
+     ],
+     "v": 1000,
+     "kind": "real",
+     "note": [
+      "",
+      ""
+     ]
+    },
+    {
+     "label": [
+      "只有像素",
+      "Pixel only"
+     ],
+     "v": 680,
+     "kind": "base",
+     "note": [
+      "采集 85% × 匹配 80%",
+      "capture 85% × match 80%"
+     ]
+    },
+    {
+     "label": [
+      "加 Events API 并去重",
+      "Add Events API with dedup"
+     ],
+     "v": 776,
+     "kind": "fix",
+     "note": [
+      "采集 97%，+14%",
+      "capture 97%, +14%"
+     ]
+    },
+    {
+     "label": [
+      "再修复标识参数",
+      "Then fix identifiers"
+     ],
+     "v": 834,
+     "kind": "fix",
+     "note": [
+      "匹配 86%，累计 +23%",
+      "match 86%, +23% in total"
+     ]
+    },
+    {
+     "label": [
+      "加 Events API 但不去重",
+      "Add Events API without dedup"
+     ],
+     "v": 1456,
+     "kind": "dup",
+     "note": [
+      "报表数，比实际归因多 88%",
+      "reported count, 88% above what is really attributed"
+     ]
+    }
+   ],
+   "notes": [
+    [
+     "归因购买从 680 增至 834（+23%）。按 0.3 到 0.8 的换算区间，单次购买成本下降约 7% 到 18%。",
+     "Attributed purchases rise from 680 to 834 (+23%). With the 0.3 to 0.8 band, cost per purchase falls by about 7% to 18%."
+    ],
+    [
+     "不去重时，报表显示 1456 笔购买，实际归因只有 776 笔。报表成本比真实成本低 47%，预算和出价会据此被错误调整。",
+     "Without deduplication the report shows 1,456 purchases while only 776 are really attributed. Reported cost is 47% below the real cost, and budgets and bids get adjusted on that basis."
+    ]
+   ]
+  }
+ },
+ "deep.evidence": {
+  "intro": [
+   "这里把每个区间背后的公开证据列出来并分级。A：对照实验，方法公开。B：平台公布的平均值或中位数，观察性对比，方法未公开。C：供应商、代理或单个案例。D：没有公开证据，是本研究的假设。",
+   "Here the public evidence behind each range is listed and graded. A: controlled experiment with a published method. B: a platform-published average or median from an observational comparison with no published method. C: a vendor, an agency or a single case. D: no public evidence; an assumption of this study."
+  ],
+  "cols": [
+   [
+    "报告中的区间",
+    "Range in this report"
+   ],
+   [
+    "最接近的公开证据",
+    "Closest public evidence"
+   ],
+   [
+    "等级",
+    "Grade"
+   ],
+   [
+    "证据和我们的假设差在哪里",
+    "How the evidence differs from our assumption"
+   ],
+   [
+    "幅度的依据",
+    "Basis for the magnitude"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "R1 标识值有效性：转化成本改善 0.5% 到 8%",
+     "R1 identifier validity: cost per conversion 0.5% to 8% better"
+    ],
+    [
+     "TikTok 官方博客：开启高级匹配的广告主，转化成本比未开启的低 37%，转化率高 103%。Google：增强转化使转化率的中位数提高 5%（搜索）和 17%（YouTube）。",
+     "TikTok's official blog: advertisers with Advanced Matching on have a 37% lower cost per action and a 103% higher conversion rate than those without. Google: enhanced conversions raise the median conversion rate by 5% on Search and 17% on YouTube."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "B",
+      "B"
+     ]
+    },
+    [
+     "公开数字比较的是有标识和没有标识。我们的情况更窄：字段有但值无效，而且点击 id 和 cookie 还能匹配一部分。所以只取公开数字的一小部分。",
+     "The public figures compare having identifiers with having none. Our case is narrower: the field is present but the value is invalid, and the click id and cookie still match part of the traffic. So only a small part of the public figure is taken."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ],
+   [
+    [
+     "R15 从只用像素到双通道：转化成本改善 15%",
+     "R15 pixel-only to both paths: cost per conversion 15% better"
+    ],
+    [
+     "TikTok 官方博客：事件多 19%，转化成本改善 15%（2022 年 11 月到 2023 年 2 月的分析）。Meta 官方：13%。公开论文：转化数据首次进入预估模型，在线对照实验中成本下降超过 10%。",
+     "TikTok's official blog: 19% more events and 15% better cost per action (analysis of November 2022 to February 2023). Meta, official: 13%. A public paper: when conversion data first enters the prediction model, cost falls by more than 10% in online controlled experiments."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "B",
+      "B"
+     ]
+    },
+    [
+     "两个平台数字是跨广告主的观察平均值，含自选择。论文是对照实验，但对象是原来没有转化数据的广告主。头部广告主早已越过学习期，增益应低于平均值。",
+     "The two platform figures are observational cross-advertiser averages with self-selection. The paper is a controlled experiment, but on advertisers that had no conversion data before. Top spenders are long past the learning phase, so their gain should be below average."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "B",
+      "B"
+     ]
+    }
+   ],
+   [
+    [
+     "R4、R11 去重和服务端事件质量：改善 0 到 4%",
+     "R4, R11 dedup and server event quality: 0 to 4% better"
+    ],
+    [
+     "没有平台公布的数字。只有代理和工具厂商的文章：重复计数会让报表上的转化成本最多低一半。",
+     "No platform-published figure. Only agency and tool-vendor articles: double counting can make the reported cost per conversion up to half too low."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "C",
+      "C"
+     ]
+    },
+    [
+     "这些文章说的是报表失真，是算术，不是投放效果的变化。对出价模型的影响没有公开测量。",
+     "Those articles describe distorted reporting, which is arithmetic, not a change in delivery. The effect on the bidding model has not been measured publicly."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ],
+   [
+    [
+     "R5 事件缺口：改善 0 到 2%",
+     "R5 event gaps: 0 to 2% better"
+    ],
+    [
+     "只有机制文档：学习期需要的转化量、价值优化的门槛。没有量化的公开证据。",
+     "Mechanism documentation only: conversions needed for the learning phase and the threshold for value optimisation. No quantified public evidence."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    },
+    [
+     "区间来自推理：头部广告主的购买量充足，上层事件多少不改变按购买优化的成本。",
+     "The range is reasoning: top spenders have ample purchase volume, so more upper-funnel events do not move the cost of purchase-optimised ad groups."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ],
+   [
+    [
+     "R10 隐私信号：短期持平或略有负面",
+     "R10 privacy signals: flat to slightly negative in the short term"
+    ],
+    [
+     "Didomi：美国站点的退出率 5.8%，加州 8.7%。Google：同意模式的建模平均能找回 70% 以上因同意而丢失的点击到转化路径。",
+     "Didomi: a 5.8% opt-out rate on US sites, 8.7% in California. Google: consent-mode modelling recovers on average more than 70% of click-to-conversion journeys lost to consent."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "C",
+      "C"
+     ]
+    },
+    [
+     "Didomi 的数字来自它自己的客户。Google 的数字说明建模可以抵消大部分损失，但 TikTok 没有公布对应的数字。",
+     "Didomi's figure comes from its own customers. Google's figure shows that modelling can offset most of the loss, but TikTok has published no equivalent."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ],
+   [
+    [
+     "换算系数：优化事件每多 1%，成本低 0.3% 到 0.8%",
+     "Conversion factor: 0.3% to 0.8% lower cost per 1% more optimisation events"
+    ],
+    [
+     "上限 0.8 由 TikTok 的 19% 和 15% 相除得到。",
+     "The upper bound of 0.8 is TikTok's 15% divided by its 19%."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "B",
+      "B"
+     ]
+    },
+    [
+     "下限 0.3 是为自选择和头部广告主的边际递减所做的折扣，没有公开依据。",
+     "The lower bound of 0.3 is a discount for self-selection and for diminishing returns among top spenders, with no public basis."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ],
+   [
+    [
+     "全市场情景：三个比例和 170 亿美元的基数",
+     "Market-wide scenario: three ratios and the $17 billion base"
+    ],
+    [
+     "基数是 eMarketer 的预测。三个比例没有任何公开数据。",
+     "The base is an eMarketer forecast. There is no public data for any of the three ratios."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "C",
+      "C"
+     ]
+    },
+    [
+     "比例完全是假设，所以高低情景相差 160 倍。",
+     "The ratios are pure assumption, hence the 160-fold spread between low and high."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "D",
+      "D"
+     ]
+    }
+   ]
+  ],
+  "notes": [
+   [
+    "没有一个区间有 A 级证据直接支持。方向多数有 B 级证据，幅度几乎都是 D 级。这不影响建议的排序，但意味着任何金额都不能对外引用。",
+    "No range is directly supported by grade-A evidence. The direction mostly has grade-B support; the magnitude is almost always grade D. That does not change the order of the recommendations, but it means no dollar figure here should be quoted externally."
+   ],
+   [
+    "TikTok 的 37% 是最接近 R1 的公开数字，但比较的是有和没有高级匹配的两群广告主，两群在规模和成熟度上本来就不同。把它当作 R1 的上限参照，不当作预期值。",
+    "TikTok's 37% figure is the closest public number to R1, but it compares two populations of advertisers, with and without Advanced Matching, that differ in size and maturity anyway. It serves as an upper reference for R1, not as an expected value."
+   ],
+   [
+    "把 D 变成 A 的唯一办法是试点：在同一个账户上修复前后对比匹配率和归因转化数。第三项请求就是为此。",
+    "The only way to turn a D into an A is the pilot: compare match rate and attributed conversions before and after a fix on the same account. That is what the third ask is for."
+   ]
+  ]
+ },
+ "deep.feasibility": [
+  {
+   "t": [
+    "第一项：让匹配质量评分判断值是否有效，并向合作伙伴开放",
+    "Ask 1: make the match-quality score judge validity, and open it to partners"
+   ],
+   "how": [
+    [
+     "在服务端维护一张已知无效值的哈希表（空字符串、undefined、null、常见占位邮箱的哈希），命中即标为无效。",
+     "Keep a server-side table of hashes of known invalid values (empty string, undefined, null, common placeholder emails) and flag any hit as invalid."
+    ],
+    [
+     "SDK 在哈希之前检查明文。它已经在做域名拼写检查，加上占位值判断是同一处代码。",
+     "Have the SDK check plain text before hashing. It already checks for domain typos; a placeholder check belongs in the same code."
+    ],
+    [
+     "先用这张表在现有日志上做一次离线统计，得到无效值涉及的花费占比，再决定是否开发。",
+     "First run the table over existing logs offline to get the share of spend with invalid values, then decide whether to build."
+    ]
+   ],
+   "qa": [
+    {
+     "q": [
+      "哈希后的值没法验证。",
+      "Hashed values cannot be validated."
+     ],
+     "a": [
+      "不需要还原。常量哈希查表即可识别；同一个哈希值出现在大量不同的 cookie 上，也能判断为占位值。本研究的三个缺陷里，Sephora 的空值哈希查表即可，Gymshark 的占位邮箱 SDK 拿到的是明文，Crocs 的空对象现有评分已能反映。",
+      "No reversal is needed. A constant hash is found by lookup, and one hash value appearing across a large number of different cookies also marks a placeholder. Of the three defects in this study, Sephora's empty-value hash is a lookup, Gymshark's placeholder email reaches the SDK in plain text, and Crocs's empty object already shows in the current score."
+     ]
+    },
+    {
+     "q": [
+      "评分下降会引来广告主投诉。",
+      "Scores will drop and advertisers will complain."
+     ],
+     "a": [
+      "先作为诊断项上线，不计入评分；观察一个季度后再计入。Meta 在 2026 年 9 月就是以新增问题类型的方式上线的。",
+      "Ship it as a diagnostic first without counting it in the score, and count it after a quarter. Meta shipped its version in September 2026 as new issue types."
+     ]
+    },
+    {
+     "q": [
+      "开放质量数据涉及权限和合规。",
+      "Opening quality data raises permission and compliance questions."
+     ],
+     "a": [
+      "由广告主的访问令牌授权，合作伙伴只能读到自己代管的像素。mParticle 读取 Meta 质量数据就是这种方式。",
+      "Authorise through the advertiser's access token so that a partner reads only the pixels it manages. That is how mParticle reads Meta's quality data."
+     ]
+    },
+    {
+     "q": [
+      "免托管的服务端方案成本高，Meta 的一键方案也被指出有重复发送的问题。",
+      "A server path with no hosting is costly, and Meta's one-click option is criticised for sending events twice."
+     ],
+     "a": [
+      "这一条只请求评估，不请求承诺。可以先从合作伙伴托管做起。",
+      "This part asks only for an assessment, not a commitment. Partner hosting can come first."
+     ]
+    }
+   ],
+   "stop": [
+    "如果离线统计显示无效值涉及的花费占比低于 1%，有效性校验降为低优先级。如果内部已有未公开的质量接口，请求改为公开文档。",
+    "If the offline count shows invalid values on under 1% of spend, validity checking drops to low priority. If an unpublished quality interface already exists, the ask becomes publishing its documentation."
+   ]
+  },
+  {
+   "t": [
+    "第二项：把隐私设置和自动采集开关补进 TikTok 的模板",
+    "Ask 2: add privacy settings and an automatic-collection switch to TikTok's templates"
+   ],
+   "how": [
+    [
+     "GTM 网页模板：加 LDU 字段、同意字段、关闭自动采集的开关；广告主没填去重 id 时自动生成并写入数据层。",
+     "GTM web template: add an LDU field, a consent field and a switch for automatic collection; generate a dedup id when the advertiser leaves it blank and write it to the data layer."
+    ],
+    [
+     "GTM 服务端模板：透传事件里的 LDU。",
+     "GTM server template: pass through LDU from the event."
+    ],
+    [
+     "合作伙伴：mParticle 加 LDU 设置，Tealium 加同意映射，Segment 的文档补上与网页像素去重的做法。",
+     "Partners: an LDU setting in mParticle, a consent mapping in Tealium, and dedup guidance against the web pixel in Segment's documentation."
+    ]
+   ],
+   "qa": [
+    {
+     "q": [
+      "模板是合作伙伴维护的，我们改不了。",
+      "Partners maintain the templates; we cannot change them."
+     ],
+     "a": [
+      "两个 GTM 模板在 TikTok 自己的代码仓库里。其余三家的 Meta 模板已有同样的设置项，对方的改动量小。",
+      "The two GTM templates are in TikTok's own repositories. The other three partners already have the same settings in their Meta templates, so the change on their side is small."
+     ]
+    },
+    {
+     "q": [
+      "LDU 会减少可用信号，影响投放效果。",
+      "LDU reduces usable signal and hurts delivery."
+     ],
+     "a": [
+      "请求的是把设置项放进模板，是否开启仍由广告主决定。现在是广告主想设也没有地方设。Sephora、Samsung、State Farm 已经给 Meta 设了。合规风险在广告主一侧累积，最坏的结果是像素被整个下线。",
+      "The ask is to put the setting in the template; whether to switch it on stays with the advertiser. Today an advertiser who wants to set it has nowhere to do so. Sephora, Samsung and State Farm already set it for Meta. Compliance risk builds up on the advertiser's side, and the worst outcome is the pixel being removed altogether."
+     ]
+    },
+    {
+     "q": [
+      "自动生成的去重 id 可能和服务端的 id 不一致，反而去重失败。",
+      "An auto-generated dedup id may not match the server-side id, and deduplication fails."
+     ],
+     "a": [
+      "这个担心成立。所以只在广告主没填时生成，并把生成的 id 写入数据层供服务端读取。Tealium 的模板就是这样做的，Crocs 两条通道的 id 因此一致。",
+      "The concern is valid. So generate only when the advertiser left it blank, and write the generated id to the data layer for the server side to read. Tealium's template works this way, which is why Crocs's ids match on both paths."
+     ]
+    },
+    {
+     "q": [
+      "受监管行业默认关闭自动采集会降低匹配率。",
+      "Switching automatic collection off by default for regulated sectors lowers match rates."
+     ],
+     "a": [
+      "TikTok 帮助中心已经建议这些行业使用手动匹配。默认值和自己的建议保持一致。",
+      "TikTok's help centre already recommends manual matching for these sectors. The default would simply agree with that advice."
+     ]
+    }
+   ],
+   "stop": [
+    "如果内部数据显示经这些模板接入的花费占比很低（大客户多为自定义代码），这一项改为文档和诊断提示，不改模板。",
+    "If internal data shows that little spend comes through these templates (large accounts mostly use custom code), this becomes documentation and diagnostic prompts rather than template changes."
+   ]
+  },
+  {
+   "t": [
+    "第三项：调取 12 个账户的数据，并做 3 个对照试点",
+    "Ask 3: a data pull for 12 accounts and three controlled pilots"
+   ],
+   "how": [
+    [
+     "12 个账户，5 个聚合指标：按来源拆分的事件数、去重率、各匹配键的覆盖率和有效率、匹配质量评分、带 LDU 的事件占比。",
+     "Twelve accounts, five aggregate metrics: events by source, dedup rate, coverage and validity per match key, match-quality score, share of events with LDU."
+    ],
+    [
+     "3 个试点账户完成修复后，比较修复前后的匹配率和归因转化数。",
+     "On three pilot accounts, compare match rate and attributed conversions before and after the fix."
+    ]
+   ],
+   "qa": [
+    {
+     "q": [
+      "账户数据敏感，研究用途调取需要审批。",
+      "Account data is sensitive and a pull for research needs approval."
+     ],
+     "a": [
+      "只要聚合指标，不要事件明细和用户级数据。也可以由各账户的客户团队自己查，回填一张表。",
+      "Only aggregates are needed, no event detail and no user-level data. Alternatively each account team looks the figures up and fills in one sheet."
+     ]
+    },
+    {
+     "q": [
+      "Gymshark、Sephora、Crocs 不是头部花费客户。",
+      "Gymshark, Sephora and Crocs are not top spenders."
+     ],
+     "a": [
+      "选它们是因为缺陷已经测到、修复量小。头部账户里 Samsung、State Farm、Ulta 可以作为第二批。只做内部数据核对、不需要广告主配合的版本也可以先做。",
+      "They were chosen because their defects are measured and the fixes are small. Among top spenders Samsung, State Farm and Ulta can form a second batch. A version that only checks internal data and needs no advertiser cooperation can go first."
+     ]
+    },
+    {
+     "q": [
+      "四周的拆分测试看不出 0.5% 到 8% 的成本差异。",
+      "A four-week split test cannot detect a cost difference of 0.5% to 8%."
+     ],
+     "a": [
+      "这个意见成立。主指标改为匹配率和归因转化数，它们在修复后几天内就能看到。转化成本作为次要指标；日均转化量不够时延长到八周，或合并三个账户。",
+      "The objection is valid. The primary metrics become match rate and attributed conversions, which show within days of a fix. Cost per conversion is secondary; where daily conversions are too few, run eight weeks or pool the three accounts."
+     ]
+    }
+   ],
+   "stop": [
+    "如果第 0 到 2 周的数据显示这些账户的服务端事件已经带齐了标识和去重 id，本报告的多数建议不成立，应当停止并说明。",
+    "If the data from weeks 0 to 2 shows that server events on these accounts already carry full identifiers and dedup ids, most recommendations in this report do not hold; stop and say so."
+   ]
+  }
+ ]
+}

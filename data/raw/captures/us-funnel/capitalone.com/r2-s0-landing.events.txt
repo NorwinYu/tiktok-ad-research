@@ -1,0 +1,71 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/capitalone.com/r2-s0-landing.har  entries=374  landing=https://www.capitalone.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLIC  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:41:33.866 floodlight None/None                    None                     0 None                        | 
+16:41:33.878 google_ads page_view                    DC-8591251             200 None                        | 
+16:41:35.139 google_ads page_view                    DC-6361220             200 None                        | 
+16:41:35.178 google_ads page_view                    DC-806653              200 None                        | 
+16:41:35.211 google_ads page_view                    DC-1330903             200 None                        | 
+16:41:35.245 google_ads gtag.config                  590247899              200 None                        | {"data": "event=gtag.config"}
+16:41:35.253 google_ads page_view                    AW-590247899           200 None                        | 
+16:41:35.778 ga4        page_view                    G-QM8K5J3858           204 None                        | 
+16:41:35.818 google_ads gtag.config                  831436406              200 None                        | {"data": "event=gtag.config"}
+16:41:35.822 google_ads page_view                    AW-831436406           200 None                        | 
+16:41:37.435 google_ads gtag.config                  815775673              200 None                        | {"data": "event=gtag.config"}
+16:41:37.439 google_ads page_view                    AW-815775673           200 None                        | 
+16:41:37.475 google_ads gtag.config                  898276751              200 None                        | {"data": "event=gtag.config"}
+16:41:37.478 google_ads page_view                    AW-898276751           200 None                        | 
+16:41:37.513 google_ads gtag.config                  1069494362             200 None                        | {"data": "event=gtag.config"}
+16:41:37.516 google_ads page_view                    AW-1069494362          200 None                        | 
+16:41:37.617 google_ads gtag.config                  1069433200             200 None                        | {"data": "event=gtag.config"}
+16:41:37.627 google_ads page_view                    AW-1069433200          200 None                        | 
+16:41:37.662 google_ads gtag.config                  996738615              200 None                        | {"data": "event=gtag.config"}
+16:41:37.665 google_ads page_view                    AW-996738615           200 None                        | 
+16:41:38.571 google_ads gtag.config                  995809470              200 None                        | {"data": "event=gtag.config"}
+16:41:38.575 google_ads page_view                    AW-995809470           200 None                        | 
+16:41:38.609 google_ads gtag.config                  783329191              200 None                        | {"data": "event=gtag.config"}
+16:41:38.612 google_ads page_view                    AW-783329191           200 None                        | 
+16:41:38.646 google_ads gtag.config                  471544163              200 None                        | {"data": "event=gtag.config"}
+16:41:38.649 google_ads page_view                    AW-471544163           200 None                        | 
+16:41:39.311 google_ads gtag.config                  817589412              200 None                        | {"data": "event=gtag.config"}
+16:41:39.315 google_ads page_view                    AW-817589412           200 None                        | 
+16:41:39.363 google_ads gtag.config                  1072257247             200 None                        | {"data": "event=gtag.config"}
+16:41:39.367 google_ads page_view                    AW-1072257247          200 None                        | 
+16:41:39.665 google_ads gtag.config                  730082029              200 None                        | {"data": "event=gtag.config"}
+16:41:39.669 google_ads page_view                    AW-730082029           200 None                        | 
+16:41:39.707 google_ads gtag.config                  401624504              200 None                        | {"data": "event=gtag.config"}
+16:41:39.712 google_ads page_view                    AW-401624504           200 None                        | 
+16:41:39.749 google_ads gtag.config                  875859654              200 None                        | {"data": "event=gtag.config"}
+16:41:39.754 google_ads page_view                    AW-875859654           200 None                        | 
+16:41:40.249 google_ads gtag.config                  382217151              200 None                        | {"data": "event=gtag.config"}
+16:41:40.253 google_ads page_view                    AW-382217151           200 None                        | 
+16:41:40.290 google_ads gtag.config                  597580139              200 None                        | {"data": "event=gtag.config"}
+16:41:40.294 google_ads page_view                    AW-597580139           200 None                        | 
+16:41:41.410 google_ads gtag.config                  1069725915             200 None                        | {"data": "event=gtag.config"}
+16:41:41.414 google_ads page_view                    AW-1069725915          200 None                        | 
+16:41:41.449 google_ads gtag.config                  1070750646             200 None                        | {"data": "event=gtag.config"}
+16:41:41.453 google_ads page_view                    AW-1070750646          200 None                        | 
+16:41:41.485 google_ads gtag.config                  712677518              200 None                        | {"data": "event=gtag.config"}
+16:41:41.489 google_ads page_view                    AW-712677518           200 None                        | 
+16:41:41.526 google_ads gtag.config                  997450048              200 None                        | {"data": "event=gtag.config"}
+16:41:41.530 google_ads page_view                    AW-997450048           200 None                        | 
+16:41:41.566 google_ads gtag.config                  1071453095             200 None                        | {"data": "event=gtag.config"}
+16:41:41.571 google_ads gtag.config                  944721461              200 None                        | {"data": "event=gtag.config"}
+16:41:41.575 google_ads page_view                    AW-1071453095          200 None                        | 
+16:41:41.608 google_ads gtag.config                  849825000              200 None                        | {"data": "event=gtag.config"}
+16:41:41.611 google_ads page_view                    AW-849825000           200 None                        | 
+16:41:42.183 google_ads gtag.config                  11470717086            200 None                        | {"data": "event=gtag.config"}
+16:41:42.190 google_ads page_view                    AW-11470717086         200 None                        | 
+16:41:42.229 google_ads gtag.config                  17500473650            200 None                        | {"data": "event=gtag.config"}
+16:41:42.233 google_ads page_view                    AW-17500473650         200 None                        | 
+16:41:42.620 google_ads gtag.config                  17507664780            200 None                        | {"data": "event=gtag.config"}
+16:41:42.625 google_ads page_view                    AW-17507664780         200 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'floodlight': 12, 'google_ads': 118, 'ga4': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/capitalone.com/r2-s0-landing.events.json

@@ -1,0 +1,78 @@
+[
+  {
+    "step": "init",
+    "t": "2026-12-22T12:08:38.226Z",
+    "event": "LandingPageView",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "init",
+    "t": "2026-12-22T12:08:38.227Z",
+    "event": "ViewContent",
+    "event_id": "b08c4bd420688b9162db2c3243266f13",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "content_id": "10001001",
+      "content_type": "product",
+      "content_name": "Classic Clog",
+      "content_category": "clogs",
+      "price": 49.99,
+      "value": 49.99,
+      "currency": "USD"
+    }
+  },
+  {
+    "step": "init",
+    "t": "2026-12-22T12:08:38.227Z",
+    "event": "Pageview",
+    "event_id": "4f4780bd19232ded53adec5d76d6d6dd",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "init",
+    "t": "2026-12-22T12:08:48.717Z",
+    "event": "EngagedSession",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "lpv_trigger_type": "second_jump"
+    }
+  },
+  {
+    "step": "init",
+    "t": "2026-12-22T12:08:48.717Z",
+    "event": "Pageview",
+    "event_id": "aa447276164e23518ba2ecbe6f86c89a",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "init",
+    "t": "2026-12-22T12:09:12.104Z",
+    "event": "Download",
+    "event_id": "dfce4445ec55d512b0cd13bf5cda8404",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  }
+]

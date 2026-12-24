@@ -1,0 +1,1147 @@
+[
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-BEDJ5GNP5X",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:18.263",
+  "status": 200,
+  "url": "https://us.event-tracking.samsung.com/g/collect?v=2&tid=G-BEDJ5GNP5X&gtm=45je6cg1v9232655257za200zd9232655257xf1&_p=1798042032697&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1259201359&_eu=AAAAAAQ&_fplc=0&cid=1",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/syncframe",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.182",
+  "status": 200,
+  "url": "https://gum.criteo.com/syncframe?topUrl=www.samsung.com&origin=onetag&ceid=d4b6f2ed-509b-463b-a153-544541d04da3&page_view_id=f478088a-0029-47bb-aa8c-723ff8a99eb5",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-1782317",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.194",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&auid=554828809.1798041968&dt=27%20Inch%20Odyssey%20OLED%20G8%20G80SH%204K%20Gaming%20Monitor%20%7C%20Samsung%20US&tid=DC-1782317&en=page_view&dl=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-6709910",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.206",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=554828809.1798041968&dt=27%20Inch%20Odyssey%20OLED%20G8%20G80SH%204K%20Gaming%20Monitor%20%7C%20Samsung%20US&tid=DC-6709910&en=page_view&dl=h",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-0JTZHYKZ5Z",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.234",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-0JTZHYKZ5Z&gtm=45je6cg1v898581742za200zb9232655257zd9232655257xf1&_p=1798042032697&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGQC&cid=1684413921.1798",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.255",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1058244264/?random=1798042047248&cv=11&fst=1798042047248&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb92",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.255",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1058244264/?random=1798042047248&cv=11&fst=1798042047248&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb9232655257zd9232655257xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.258",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16560152532/?random=1798042047255&cv=11&fst=1798042047255&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb9",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.258",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16560152532/?random=1798042047255&cv=11&fst=1798042047255&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb9232655257zd9232655257xecxf1&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.259",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=554828809.1798041968&dt=27%20Inch%20Odyssey%20OLED%20G8%20G80SH%204K%20Gaming%20Monitor%20%7C%20Samsung%20US&tid=AW-1058244264&en=page_view&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.272",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/325145837/?random=1798042047267&cv=11&fst=1798042047267&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-325145837za20",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:27.272",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/325145837/?random=1798042047267&cv=11&fst=1798042047267&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-325145837za208zb9232655257zd9232655257xecx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.273",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=554828809.1798041968&dt=27%20Inch%20Odyssey%20OLED%20G8%20G80SH%204K%20Gaming%20Monitor%20%7C%20Samsung%20US&tid=AW-325145837&en=page_view&dl",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view;ecomm_prodid=LS27HG802SNXZA;ecomm_pagetype=product detail;ecomm_pvalue=1099.99;ecomm_quantity=1"
+  },
+  "flags": [],
+  "time": "16:07:27.281",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1058244264/?random=1798042047278&cv=11&fst=1798042047278&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v891036929za200zb9232",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view;ecomm_prodid=LS27HG802SNXZA;ecomm_pagetype=product detail;ecomm_pvalue=1099.99;ecomm_quantity=1"
+  },
+  "flags": [],
+  "time": "16:07:27.281",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1058244264/?random=1798042047278&cv=11&fst=1798042047278&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v891036929za200zb9232655257zd9232655257xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:27.282",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=554828809.1798041968&dt=27%20Inch%20Odyssey%20OLED%20G8%20G80SH%204K%20Gaming%20Monitor%20%7C%20Samsung%20US&tid=AW-1058244264&en=page_view&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798042049677-1050085540463-CG3RMEJC77UENQEJPDQ0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:07:29.677Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTEC8YR4FA3817KMSGJNC0_.tt.1.1798041973022"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c50191bb-feea-11f1-9094-92ac6de55d80::CQlm4Ezstfc8IC5PQbkH-CG3RMEJC77UENQEJPDQ0",
+    "pageview_id": "c50191bb-feea-11f1-9094-92ac6de55d80-IgUPr.1.0::f406f644-feea-11f1-9f98-0200170dd1ce-CG3RMEJC77UENQEJPDQ0",
+    "variation_id": "default",
+    "csid": "1798041973026::KAi6oRu1KUiDG40t-5ZQ",
+    "page_csid": "1798041973026::Epyg1NvY3-UcY71ZS-5l",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 5000,
+      "f": [
+       {
+        "id": 19,
+        "d": 100
+       },
+       {
+        "id": 1,
+        "d": 100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 700
+       },
+       {
+        "id": 6,
+        "d": 1800
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 2600
+       },
+       {
+        "id": 22,
+        "d": 500
+       },
+       {
+        "id": 3,
+        "d": 3100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.44575.76650::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:07:29.678",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "CG3RMEJC77UENQEJPDQ0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798042049921-1598696395684",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T16:07:29.921Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHTEC8YR4FA3817KMSGJNC0_.tt.1.1798041973022"
+    },
+    "pixel": {
+     "code": "CG3RMEJC77UENQEJPDQ0",
+     "runtime": "1",
+     "codes": "CG3RMEJC77UENQEJPDQ0"
+    },
+    "page": {
+     "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c50191bb-feea-11f1-9094-92ac6de55d80::CQlm4Ezstfc8IC5PQbkH",
+    "pageview_id": "c50191bb-feea-11f1-9094-92ac6de55d80-IgUPr.1.0::f406f644-feea-11f1-9f98-0200170dd1ce",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798041973026::KAi6oRu1KUiDG40t-5ZQ",
+      "page_csid": "1798041973026::Epyg1NvY3-UcY71ZS-5l",
+      "csct": 1,
+      "pixel_code": "CG3RMEJC77UENQEJPDQ0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 800
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.44575.76650::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"twitter:card\":\"summary_large_image\",\"twitter:site\":\"@SamsungUS\",\"twitter:creator\":\"@SamsungUS\",\"twitter:image\":\"https://image-us.samsung.com/SamsungUS/home/samsung-logo-1-1.jpg?$seo-twitter-card-jpg$\",\"twitter:image:alt\":\"\",\"og:site_name\":\"Samsung US\",\"og:image\":\"https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg\",\"og:type\":\"website\",\"twitter:title\":\"27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor | Samsung US\",\"twitter:description\":\"Explore and buy the 27 inch Odyssey OLED G8 G80SH 4K Gaming Monitor LS27HG802SNXZA, featuring glare free, DP2.1/USB-C, and 240Hz refresh rate.\",\"og:title\":\"27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor | Samsung US\",\"og:description\":\"Explore and buy the 27 inch Odyssey OLED G8 G80SH 4K Gaming Monitor LS27HG802SNXZA, featuring glare free, DP2.1/USB-C, and 240Hz refresh rate.\",\"og:url\":\"https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org/\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":[\"https://www.samsung.com/us\"]},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Display\",\"item\":[\"https://www.samsung.com/us/business/displays\"]},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Monitors\",\"item\":[\"https://www.samsung.com/us/monitors\"]},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Gaming\",\"item\":[\"https://www.samsung.com/us/monitors/gaming\"]},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"27 Inch Odyssey OLED G8 G80SH\",\"item\":[\"https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza\"]}]},{\"@context\":\"https://schema.org\",\"@id\":\"https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/\",\"review\":[{\"dateCreated\":\"2026-11-09T20:13:22.000+00:00\",\"datePublished\":\"2026-11-09T20:13:22.000+00:00\",\"headline\":\"Excellent Monitor With Right Setup\",\"reviewBody\":\"Beautiful colors and deep blacks — just turn on HDR in Windows first\\n\\nI've been using this monitor daily for coding, web browsing, and gaming, and the colors are gorgeous — vivid but still accurate, with incredibly deep blacks. I was worried the matte anti-glare coating would dull the picture or make text look grainy, but honestly I don't notice any downside at all, even after long hours of reading code and browsing.\\n\\nOne tip for new buyers: remember to turn on HDR in Windows, or you're not seeing what this panel can really do. Here's how:\\n\\n1. Right-click on the desktop and select Display settings (or open Settings > System > Display).\\n2. If you have more than one monitor, click on the Samsung monitor at the top to select it.\\n3. Scroll down to \\\"Brightness & color\\\" and turn on \\\"Use HDR\\\". (Shortcut: press Win + Alt + B to toggle HDR on and off.)\\n4. Optional but recommended: install the free \\\"Windows HDR Calibration\\\" app from the Microsoft Store and run it once — it fine-tunes the HDR brightness for your panel.\\n5. Now open the monitor's own menu with the button under the screen, go to Picture > Picture Mode, and select the HDR profile. Note: the HDR profile only appears in the menu when Windows is already outputting HDR — if you don't see it, Windows HDR isn't on yet.\\n6. Once HDR is enabled in Windows and the HDR picture mode is selected on the monitor, the colors look noticeably more accurate and richer than in the other modes (Standard, Movie, Game, etc.).\\n\\nOnce set up this way, it's the best-looking monitor I've owned. Highly recommended — just don't skip the HDR step.\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3339c947-d62f-5885-8474-a849cc31ab7b\",\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/75023f98-f5f8-52de-a909-77c42943fe7a\",\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/70190bbf-5373-5bc3-abd9-6ad4f8ff35f1\",\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/c5264e40-d47c-5ba1-80db-9514cda0db78\"],\"video\":[]},{\"dateCreated\":\"2026-07-25T07:37:27.000+00:00\",\"datePublished\":\"2026-07-25T07:37:27.000+00:00\",\"headline\":\"Great features\",\"reviewBody\":\"This is the best purchase of my entire life very high quality very bright I'm so satisfied with this product it's smooth not laggy contrast is so good It does not flicker uniformity is superb\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/63ab7c9b-2b36-517d-a390-af486ce7bc6a\",\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/593e66d8-b54c-5d6d-a301-9afc11e6c618\",\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/dcf84152-0b2d-50a7-b5df-d1f981c5f0d9\"],\"video\":[]},{\"dateCreated\":\"2026-08-20T01:19:59.000+00:00\",\"datePublished\":\"2026-08-20T01:19:59.000+00:00\",\"headline\":\"Mid Monitor, Disgusting Samsung Behavior\",\"reviewBody\":\"Monitor is kinda mid and over priced what its valued at. The button on the back of it is flimsy and feels like it could fall off at any moment even though the monitor is a month hold. Delivery was delayed by over a month, followed up multiple times with Samsung and was provided little to no information about where my paid product was (why it wasn't shipped), was told I would get credit and didn't, reached out multiple times looking for answers and solutions and nothing. Terrible service all around, one of the worst experiences. Imagine spending nearly $800 on a product and this is the type of service and satisfaction you get.\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":1,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[],\"video\":[]},{\"dateCreated\":\"2026-12-08T04:31:24.000+00:00\",\"datePublished\":\"2026-12-08T04:31:24.000+00:00\",\"headline\":\"Right Equipment, Amazing experience\",\"reviewBody\":\"I am absolutely thrilled to shar⁠⁠⁠e my experience with my very fir⁠st OLED monitor. The visual clar⁠ity provided by this display is ⁠truly breathtaking and sets a ne⁠⁠w standard for my workspace. I h⁠ave been enjoying an incredibly ⁠high resolution that makes every⁠⁠⁠ detail pop with stunning precis⁠ion. My gaming sessions have bee⁠⁠⁠n completely transformed into an immersive and vibrant experienc⁠⁠e. I truly believe that upgradin⁠g to this technology is a game-c⁠⁠hanger for any enthusiast lookin⁠⁠g for top-tier performance 🖥️. I⁠t is exciting to see how much of⁠⁠⁠ a difference the right equipmen⁠⁠t makes in my daily routine 🎮. #⁠OLED #GamingSetup #TechUpgrade #PCGaming #VisualExcellence⁠⁠⁠⁠\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/86bfd75e-b882-5433-bc5e-3c7618aaf478\"],\"video\":[]},{\"dateCreated\":\"2026-09-26T19:54:17.000+00:00\",\"datePublished\":\"2026-09-26T19:54:17.000+00:00\",\"headline\":\"Extremely Happy\",\"reviewBody\":\"This high-performance display offers a remarkably smooth visual experience that truly enhances every gaming session. The impressive refresh rate ensures that motion remains crisp and fluid during even the most intense action sequences. Its generous screen size provides an immersive view that allows users to fully appreciate the intricate details of their favorite virtual environments. The elegant design fits seamlessly into any workstation setup while providing reliable performance for enthusiasts. Investing in such advanced hardware is a wonderful way to elevate the overall quality of your digital entertainment.\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[],\"video\":[]},{\"dateCreated\":\"2026-07-25T17:31:53.000+00:00\",\"datePublished\":\"2026-07-25T17:31:53.000+00:00\",\"headline\":\"4k monitor\",\"reviewBody\":\"As a tech enthusiast who uses a single monitor setup for both intense gaming sessions and a full day of desk work, the Samsung Odyssey OLED G8 (G80SH) has fundamentally changed my workspace. Jumping into 4K at 27 inches is an immediate visual shock—the 166 PPI pixel density makes everything from text in a spreadsheet to the fine details of a game world look incredibly sharp. If you are coming from a 1440p monitor, the crispness here is a massive leap forward.\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/d8d1c748-cde8-5a2b-892d-5f67f0ad34fb\"],\"video\":[]},{\"dateCreated\":\"2026-08-08T22:00:20.000+00:00\",\"datePublished\":\"2026-08-08T22:00:20.000+00:00\",\"headline\":\"Very good for avid gamers\",\"reviewBody\":\"I’ve been using the 27-inch Odyssey OLED G8 G80SH for gaming, and honestly, the picture quality is the first thing that stands out. The 4K resolution makes everything look incredibly sharp, while the OLED panel gives games really deep blacks and excellent contrast. Dark areas actually look dark instead of washed out, which makes a noticeable difference when playing at night.\\n\\nThe colors also look fantastic. Games have a lot more depth and pop without looking completely unnatural. Motion is smooth, too, which is especially noticeable in fast-paced shooters where there’s a lot happening on screen.\\n\\nI also really like the 27-inch size. It gives you plenty of screen space while still feeling comfortable on a normal-sized desk. The monitor looks sleek without taking over the entire setup.\\n\\nMy biggest complaint would probably be that OLED panels require a little more care than a standard monitor, particularly if you're someone who leaves the same static windows or HUD elements on the screen for hours. It’s also not exactly a budget monitor.\\n\\nOverall, though, if gaming and picture quality are your priorities, the Odyssey OLED G8 G80SH is an impressive monitor. The combination of 4K resolution, OLED contrast, vibrant colors, and smooth gaming performance makes it feel like a serious upgrade from a typical LCD gaming monitor.\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[\"https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/5f83926a-5e1f-5334-bd7f-ee98e8096bf6\"],\"video\":[]},{\"dateCreated\":\"2026-10-24T10:36:13.000+00:00\",\"datePublished\":\"2026-10-24T10:36:13.000+00:00\",\"headline\":\"Great!\",\"reviewBody\":\"​The Samsung Odyssey G80SH is absolutely incredible! The 4K resolution and blistering 240Hz refresh rate make every game feel stunningly smooth. The new Penta Tandem QD-OLED panel delivers brilliant colors and perfect inky blacks, while the Glare Free screen handles daytime gaming effortlessly. It is a flawless, must-have display!\",\"reviewRating\":{\"@type\":\"Rating\",\"ratingValue\":5,\"bestRating\":5},\"author\":{\"@type\":\"Person\"},\"image\":[],\"video\":[]}]},{\"@context\":\"https://schema.org/\",\"@type\":\"Product\",\"@id\":\"https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/\",\"name\":\"27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor (2026)\",\"image\":\"https://images.samsung.com/is/image/samsung/p6pim/us/ls27hg802snxza/gallery/us-odyssey-oled-g8-g80sh-590115-ls27hg802snxza-552623664\",\"description\":\"Explore and buy the 27 inch Odyssey OLED G8 G80SH 4K Gaming Monitor LS27HG802SNXZA, featuring glare free, DP2.1/USB-C, and 240Hz refresh rate. \",\"brand\":{\"@type\":\"Brand\",\"name\":\"Samsung\"},\"sku\":\"LS27HG802SNXZA\",\"offers\":{\"@type\":\"Offer\",\"url\":\"https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/\",\"priceCurrency\":\"USD\",\"price\":\"799.99\",\"priceValidUntil\":\"2026-12-25\",\"availability\":\"https://schema.org/InStock\",\"itemCondition\":\"https://schema.org/NewCondition\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"priceType\":\"https://schema.org/StrikethroughPrice\",\"price\":1099.99,\"priceCurrency\":\"USD\"}},\"size\":\"27\\\"\",\"color\":\"Silver\"}]",
+     "meta": "{\"title\":\"27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor | Samsung US\",\"meta:description\":\"Explore and buy the 27 inch Odyssey OLED G8 G80SH 4K Gaming Monitor LS27HG802SNXZA, featuring glare free, DP2.1/USB-C, and 240Hz refresh rate.\"}"
+    }
+   }
+  },
+  "time": "16:07:29.922",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:30.504",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1058244264/?random=1798042047248&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb9232655257zd9232655257xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16560152532",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:30.504",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16560152532/?random=1798042047255&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v891036929za208zb9232655257zd9232655257x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "325145837",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "16:07:30.504",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/325145837/?random=1798042047267&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-325145837za208zb9232655257zd9232655",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1058244264",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view;ecomm_prodid=LS27HG802SNXZA;ecomm_pagetype=product detail;ecomm_pvalue=1099.99;ecomm_quantity=1"
+  },
+  "flags": [],
+  "time": "16:07:30.521",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1058244264/?random=1798042047278&cv=11&fst=1798041600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v891036929za200zb9232655257zd9232655257xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.641",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1984172545081900",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.695",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=1984172545081900&ev=PageView&dl=https%3A%2F%2Fwww.samsung.com%2Fus%2Fmonitors%2Fgaming%2F27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza%2F&rl=&if=fa",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "255663235586551",
+  "event_id": "ob3_plugin-set_ea369b6b84235e8efee0283df0f655014b648c97adf478ba62e89fc3aadbab0c",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.710",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1049256285582240",
+  "event_id": "ob3_plugin-set_a630a4909e422cfb4274f7bbd09ffa4c2b7fc7f2b923a480906e5106724d1b7b",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.711",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.712",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=mzbudiqj&cookie_sync=1&upv=3.0.0&upid=3kcai53&ref=https%3A%2F%2Fwww.samsung.com%2Fus%2Fmonitors%2Fgaming%2F27-inch-odyssey-oled-g8-g80sh-4k-gaming-mo",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.713",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=8m6xj3j&cookie_sync=1&upv=3.0.0&upid=cho8zo4&ref=https%3A%2F%2Fwww.samsung.com%2Fus%2Fmonitors%2Fgaming%2F27-inch-odyssey-oled-g8-g80sh-4k-gaming-mon",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "5564940",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.808",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=5564940&Ver=2&mid=98293160-f160-4bf3-ad57-9a7a141f585a&bo=1&sid=c83ce400feea11f1aeaab14387d88da3&vid=c83d0d70feea11f18cdb699ce8d804f5&vids=0&msclkid=N&clxid=N&pi=91863",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "48520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.837",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=48520&v=5.54.0&p0=e%3Dexd%26site_type%3Dd&p1=e%3Dvp%26p%3DLS27HG802SNXZA&p2=e%3Ddis&bundle=dEu5EF9VVGx5aU9zV3hSNmpTTGs3T05tdVpWMUE3ZFM0TGhGM2xLaVJqVyUyRmxDQ0wySElL",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.856",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=unisam17;cat=samsu0;rcb=15;ord=1;num=2653254665249;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot%",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.858",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=unisam17;cat=samsu0;rcb=15;ord=1;num=2653254665249;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.948",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=26b2cmon;cat=pclan007;rcb=15;ord=1;num=7020409842016;npa=0;auiddc=554828809.1798041968;u13=product%20detail;u14=us%3Adisplay%3Amonitors%3Agaming%3A",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:30.950",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=26b2cmon;cat=pclan007;rcb=15;ord=1;num=7020409842016;npa=0;auiddc=554828809.1798041968;u13=product%20detail;u14=us%3Adisplay%3Amonitors%3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:31.056",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CJzFhM706ZgDFafT_QUdsCYs0A;src=1782317;type=unisam17;cat=samsu0;rcb=15;ord=1;num=2653254665249;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;uaf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:31.149",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CMqOis706ZgDFU2I7gEd3ZgVRQ;src=1782317;type=26b2cmon;cat=pclan007;rcb=15;ord=1;num=7020409842016;npa=0;auiddc=554828809.1798041968;u13=product%20de",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:32.705",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:32.705",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "custom",
+  "account": "5564940",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {
+   "pagetype": "product",
+   "prodid": "LS27HG802SNXZA"
+  },
+  "flags": [],
+  "time": "16:07:36.657",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=5564940&Ver=2&mid=98293160-f160-4bf3-ad57-9a7a141f585a&bo=2&sid=c83ce400feea11f1aeaab14387d88da3&vid=c83d0d70feea11f18cdb699ce8d804f5&vids=0&msclkid=N&clxid=N&pagetype",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "Lead",
+  "account": "1049256285582240",
+  "event_id": "ob3_plugin-set_3c43e5ecb90cae7d83247ad956d1880f0b5ea7bde264671a7fdc72ab095992dc",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[currency]": "USD",
+   "cd[content_group]": "B2C",
+   "cd[value]": "1099.99",
+   "cd[content_category]": "display",
+   "cd[product_family]": "display",
+   "cd[content_name]": "27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor (2026)",
+   "cd[content_ids]": "LS27HG802SNXZA"
+  },
+  "flags": [],
+  "time": "16:07:36.683",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/google/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:38.481",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/google/cookiematch.aspx?id=&CriteoUserId=k-P21127RIt8Ii3KeC1JB5F9P8-lcj5MhtEYd3jA&google_error=15",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "criteo",
+  "event": "/dis/rtb/appnexus/cookiematch.aspx",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:39.542",
+  "status": 200,
+  "url": "https://dis.criteo.com/dis/rtb/appnexus/cookiematch.aspx?appnxsid=515595817730434082",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:42.766",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=vxsrv3i&ttd_tpi=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.554",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=unisam17;cat=samsu00;rcb=15;ord=1;num=1028428210279;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.113%7CNot",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.557",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=unisam17;cat=samsu00;rcb=15;ord=1;num=1028428210279;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;uafvl=Google%2520Chrome%3B159.0.8154",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "255663235586551",
+  "event_id": "ob3_plugin-set_b2beae0faa33a6ba7dd3b89df19ac34a7317fda0d369c4a44ae8b79ef78b3178",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[currency]": "USD",
+   "cd[content_type]": "product",
+   "cd[content_group]": "B2C",
+   "cd[value]": "1099.99",
+   "cd[product_price]": "1099.99",
+   "cd[content_category]": "display",
+   "cd[product_family]": "display",
+   "cd[content_name]": "27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor (2026)",
+   "cd[content_ids]": "LS27HG802SNXZA"
+  },
+  "flags": [],
+  "time": "16:07:43.563",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1049256285582240",
+  "event_id": "ob3_plugin-set_a7f5fa62c30672465c480243879018b2511b385d86a5ae64d79e9fd8520c8142",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[currency]": "USD",
+   "cd[content_type]": "product",
+   "cd[content_group]": "B2C",
+   "cd[value]": "1099.99",
+   "cd[product_price]": "1099.99",
+   "cd[content_category]": "display",
+   "cd[product_family]": "display",
+   "cd[content_name]": "27 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor (2026)",
+   "cd[content_ids]": "LS27HG802SNXZA"
+  },
+  "flags": [],
+  "time": "16:07:43.564",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.578",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=1782317;type=26b2cmon;cat=pcqua007;rcb=15;ord=1;num=5175768015336;npa=0;auiddc=554828809.1798041968;u13=product%20detail;u14=us%3Adisplay%3Amonitors%3Agaming%3A",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.580",
+  "status": 0,
+  "url": "https://1782317.fls.doubleclick.net/activityi;src=1782317;type=26b2cmon;cat=pcqua007;rcb=15;ord=1;num=5175768015336;npa=0;auiddc=554828809.1798041968;u13=product%20detail;u14=us%3Adisplay%3Amonitors%3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.768",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=COeGjNT06ZgDFeuc7gEdzZwsQg;src=1782317;type=unisam17;cat=samsu00;rcb=15;ord=1;num=1028428210279;npa=0;auiddc=554828809.1798041968;uaa=arm;uab=64;ua",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:43.779",
+  "status": 200,
+  "url": "https://1782317.fls.doubleclick.net/activityi;dc_pre=CN2PjdT06ZgDFYAHvAEdsuMsiA;src=1782317;type=26b2cmon;cat=pcqua007;rcb=15;ord=1;num=5175768015336;npa=0;auiddc=554828809.1798041968;u13=product%20de",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "criteo",
+  "event": "/event",
+  "account": "48520",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:07:57.180",
+  "status": 200,
+  "url": "https://sslwidget.criteo.com/event?a=48520&rt=gif&v=5.54.0&p0=e%3Dsts%26et%3D30001%26cet%3D1798042077177&session_id=c0b9d6e5-41c2-40b3-ad8f-efa644c62c36&bundle=iVgjyV9VVGx5aU9zV3hSNmpTTGs3T05tdVpTbnIy",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ }
+]

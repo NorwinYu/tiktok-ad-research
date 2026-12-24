@@ -1,0 +1,110 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797955137643-3309779418558",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:58:57.643Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/shop/skincare",
+     "referrer": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.1::486b819c-fe20-11f1-84f2-7a40fe555015",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1
+   },
+   "_inspection": {
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 0,
+     "st": 1
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 0,
+     "st": 1
+    }
+   }
+  },
+  "time": "15:58:57.644",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

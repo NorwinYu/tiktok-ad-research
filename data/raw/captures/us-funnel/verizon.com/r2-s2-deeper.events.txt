@@ -1,0 +1,31 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/verizon.com/r2-s2-deeper.har  entries=802  landing=https://www.verizon.com/smartphones/  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:51:24.891 meta       CookieSync                   373315030862245        200 None                       ["ud[external_id]"] | 
+16:51:24.894 meta       CookieSync                   1256871299247897       200 None                       ["ud[external_id]"] | 
+16:51:24.894 meta       CookieSync                   3152686108227603       200 None                       ["ud[external_id]"] | 
+16:51:24.896 pinterest  custom                       2614460698009          200 None                        | 
+16:51:25.630 x          /i/adsct                     None                   200 None                        | 
+16:51:26.193 snap       None                         None                   200 None                       ["u_scsid"] | 
+16:51:34.786 meta       PageView                     373315030862245        200 e9583ff7-9368-4ce9-b3bd-5e… ["ud[external_id]"] | {"cd[flowType]": "nse", "cd[content_name]": "gridwall_smartphones"}
+16:51:39.721 google_ads page_view                    1052677307             200 None                        | {"label": "qgMECKu7tdADELup-vUD", "data": "event=gtag.config"}
+16:51:39.723 google_ads page_view                    AW-1052677307          200 None                        | 
+16:51:40.910 reddit     PageVisit                    t2_rmsuxt0             200 ad8d3586c1275504ff91b06d87…  | {"m.conversionId": "ad8d3586c1275504ff91b06d87a00b9115d47b109284f8f822ccbd03c82fd25d"}
+16:52:07.752 floodlight None/None                    None                     0 None                        | 
+16:52:11.045 google_ads conversion                   1052677307             200 None                        | {"label": "ZZsyCIK-k7oBELup-vUD", "data": "event=conversion"}
+16:52:11.260 microsoft  consent                      25129790               204 None                        | 
+16:52:11.262 microsoft  pageLoad                     25129790               204 None                        | 
+16:52:13.594 pinterest  pagevisit                    2614460698009          200 e9583ff7-9368-4ce9-b3bd-5e… ["em", "external_id"] | {"event_id": "e9583ff7-9368-4ce9-b3bd-5e4cb7586569-1797958284871"}
+16:52:13.832 ga4        page_view                    G-12R1DX1LX7           204 None                        | 
+16:52:13.832 ga4        None                         G-12R1DX1LX7           204 None                        | 
+16:52:14.198 x          {}                           None                   200 None                        | 
+16:52:24.200 x          o69l3                        None                   200 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'meta': 4, 'pinterest': 4, 'x': 5, 'ttd': 7, 'amazon_ads': 8, 'snap': 3, 'google_ads': 14, 'reddit': 1, 'floodlight': 6, 'microsoft': 2, 'ga4': 2, 'linkedin': 4}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/verizon.com/r2-s2-deeper.events.json

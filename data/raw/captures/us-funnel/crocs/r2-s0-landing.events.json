@@ -1,0 +1,1687 @@
+[
+ {
+  "vendor": "amazon_ads",
+  "event": "/iu3",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:20.045",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?d=generic&ex-fargs=%3Fid%3D913d2453-90ed-1ddc-a166-d0d83af6adb2%26type%3D55%26m%3D1&ex-fch=416613&ex-src=www.crocs.com&ex-hargs=v%3D1.0%3Bc%3D4768325810401%3Bp%3D913D",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:20.050",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:20.054",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/iu3",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:23.255",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?d=generic&ex-fargs=%3Fid%3D913d2453-90ed-1ddc-a166-d0d83af6adb2%26type%3D55%26m%3D1&ex-fch=416613&ex-src=www.crocs.com&ex-hargs=v%3D1.0%3Bc%3D4768325810401%3Bp%3D913D",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "4031574",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:30.165",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=4031574&Ver=2&mid=0a25fb6b-4fb8-48cf-85e8-5730ca8ea568&bo=1&evt=consent&src=default&cdb=AQwB&asc=G",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "4031574",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:12:30.168",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=4031574&Ver=2&mid=0a25fb6b-4fb8-48cf-85e8-5730ca8ea568&bo=2&sid=1b0d7870fe1a11f1aab4e3635725bbe2&vid=1b0d5c50fe1a11f18e453b532563a639&vids=1&msclkid=N&clxid=N&event_id",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "custom",
+  "account": "4031574",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:12:30.168",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=4031574&Ver=2&mid=0a25fb6b-4fb8-48cf-85e8-5730ca8ea568&bo=3&sid=1b0d7870fe1a11f1aab4e3635725bbe2&vid=1b0d5c50fe1a11f18e453b532563a639&vids=0&msclkid=N&clxid=N&event_id",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:35.373",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_e2wn7j2r/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_e2wn7j2r",
+  "event_id": "a23bdbeb-2fbc-41f2-9f43-ae5b129a7486",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:35.375",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_e2wn7j2r&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:35.897",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-X7RQFKSCL7",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:36.720",
+  "status": 204,
+  "url": "https://analytics.google.com/g/collect?v=2&tid=G-X7RQFKSCL7&gtm=45je6cg1v880616116za208zd880616116xf1&_p=1797952335965&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGA&cid=135104996.1797952357&frm=0&ps",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": null,
+  "account": "G-X7RQFKSCL7",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:36.721",
+  "status": 204,
+  "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-X7RQFKSCL7&cid=135104996.1797952357&gtm=45je6cg1v880616116za208zd880616116xf1&rcb=14&aip=1&uid=82c6d5b1-a455-4fbe-a46c-252a5e8e373b&dma=0&gcd=13l3l3",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:38.196",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.261",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "Pageview",
+  "account": "2da110f7-1dc4-4ecd-8105-2a7ffd5239a6",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.263",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=2da110f7-1dc4-4ecd-8105-2a7ffd5239a6&event=Pageview&ts=1797952340050&eventSource=amzn.js&uuid=bc43412d-733c-4707-b7f6-90a472751149&asi=amzn1.1.1797952359000.7c4ce",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "Pageview",
+  "account": "b6b78e0d-90c8-433e-8b99-a3641936e6e4",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.264",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=b6b78e0d-90c8-433e-8b99-a3641936e6e4&event=Pageview&ts=1797952340050&eventSource=amzn.js&uuid=c197ffc4-b28c-4e1c-aad2-e1104a71f416&asi=amzn1.1.1797952359000.7c4ce",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "Pageview",
+  "account": "dc24c718-de22-4e43-aa22-3a2f499394d9",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.264",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=dc24c718-de22-4e43-aa22-3a2f499394d9&event=Pageview&ts=1797952340050&eventSource=amzn.js&uuid=d932f688-973a-4251-bff2-a4099ccb14f5&asi=amzn1.1.1797952359000.7c4ce",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "Pageview",
+  "account": "aad631c1-8a55-4d79-8fe9-4b870e56263b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.264",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=aad631c1-8a55-4d79-8fe9-4b870e56263b&event=Pageview&ts=1797952340050&eventSource=amzn.js&uuid=567705ce-6630-4bdb-93a4-a6b879abd65a&asi=amzn1.1.1797952359000.7c4ce",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:39.264",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "linkedin",
+  "event": "/collect",
+  "account": "5674809",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:40.235",
+  "status": 0,
+  "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=5674809&time=1797952360235&li_adsId=8f90865c-31e0-4807-948c-7b50a1e166c4&pageLoadId=3355f896-18ea-4e95-8c61-a0e7a974028e&url=https%3A%2F%2Fwww.crocs.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:40.894",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2617926121790",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:42.235",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2617926121790&cb=1797952362234&dep=2%2CPAGE_LOAD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2617926121790",
+  "event_id": "page_view-6c21cdbb-c885-4d39-a72e-977d68865a0e",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "em": "",
+   "currency": "USD",
+   "event_name": "page_visit",
+   "event_id": "page_view-6c21cdbb-c885-4d39-a72e-977d68865a0e",
+   "event_time": 1797952340
+  },
+  "flags": [],
+  "time": "15:12:42.236",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=PageVisit&ed=%7B%22em%22%3A%22%22%2C%22currency%22%3A%22USD%22%2C%22event_name%22%3A%22page_visit%22%2C%22event_id%22%3A%22page_view-6c21cdbb-c885-4d39-a72e-977d68",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2617926121790",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:42.238",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2617926121790&event=init&ad=%7B%22loc%22%3A%22https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3Dse_research_test%26ttcli",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "283061001901751",
+  "event_id": "48a0cc1ec7df594a6447bc2b0af9ce21",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:43.063",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "PageVisit",
+  "account": "2617926121790",
+  "event_id": "page_view-6c21cdbb-c885-4d39-a72e-977d68865a0e",
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "em": "",
+   "currency": "USD",
+   "event_name": "page_visit",
+   "event_id": "page_view-6c21cdbb-c885-4d39-a72e-977d68865a0e",
+   "event_time": 1797952340
+  },
+  "flags": [],
+  "time": "15:12:43.387",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=PageVisit&ed=%7B%22em%22%3A%22%22%2C%22currency%22%3A%22USD%22%2C%22event_name%22%3A%22page_visit%22%2C%22event_id%22%3A%22page_view-6c21cdbb-c885-4d39-a72e-977d6886",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "C0UJFC6F998V43B9CQH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952363686",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1797952363696-8230536262929-C0UJFC6F998V43B9CQH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:12:43.696Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952363686",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF4ZQ58DYH342BQ8C13B0EH_.tt.1.1797952363688"
+    },
+    "pixel": {
+     "code": "C0UJFC6F998V43B9CQH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad::Q7j4E-TN2XQqAbpztE9g-C0UJFC6F998V43B9CQH0",
+    "pageview_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad-_WnAl.0.0::1f5dac24-fe1a-11f1-852f-e2ab2e61c2ad-C0UJFC6F998V43B9CQH0",
+    "variation_id": "default",
+    "csid": "1797952363692::nu7YzweIbznM7IAcqMYa",
+    "page_csid": "1797952363692::FuWhEKQ_Co7NZ1tX8IdP",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797952363688",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-54133.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:12:43.697",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C0UJFC6F998V43B9CQH0",
+  "event_id": "42b13313eea7211d5bce8060ba3e47c3",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952363686",
+  "params": {},
+  "flags": [
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "42b13313eea7211d5bce8060ba3e47c3",
+   "message_id": "messageId-1797952363694-9856683384551-C0UJFC6F998V43B9CQH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:12:43.694Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952363686",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF4ZQ58DYH342BQ8C13B0EH_.tt.1.1797952363688"
+    },
+    "pixel": {
+     "code": "C0UJFC6F998V43B9CQH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad::Q7j4E-TN2XQqAbpztE9g-C0UJFC6F998V43B9CQH0",
+    "pageview_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad-_WnAl.0.0::1f5dac24-fe1a-11f1-852f-e2ab2e61c2ad-C0UJFC6F998V43B9CQH0",
+    "variation_id": "default",
+    "csid": "1797952363692::nu7YzweIbznM7IAcqMYa",
+    "page_csid": "1797952363692::FuWhEKQ_Co7NZ1tX8IdP",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797952363688",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 10500,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 2800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 100
+       },
+       {
+        "id": 24,
+        "d": 100
+       },
+       {
+        "id": 7,
+        "d": 200
+       },
+       {
+        "id": 6,
+        "d": 2800
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 4400
+       },
+       {
+        "id": 24,
+        "d": 0
+       },
+       {
+        "id": 22,
+        "d": 300
+       },
+       {
+        "id": 3,
+        "d": 6000
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 100
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-54133.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:12:43.697",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C0UJFC6F998V43B9CQH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952363686",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952363904-7650768837399",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:12:43.904Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952363686",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF4ZQ58DYH342BQ8C13B0EH_.tt.1.1797952363688"
+    },
+    "pixel": {
+     "code": "C0UJFC6F998V43B9CQH0",
+     "runtime": "1",
+     "codes": "C0UJFC6F998V43B9CQH0"
+    },
+    "page": {
+     "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad::Q7j4E-TN2XQqAbpztE9g",
+    "pageview_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad-_WnAl.0.0::1f5dac24-fe1a-11f1-852f-e2ab2e61c2ad",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797952363692::nu7YzweIbznM7IAcqMYa",
+      "page_csid": "1797952363692::FuWhEKQ_Co7NZ1tX8IdP",
+      "csct": 1,
+      "pixel_code": "C0UJFC6F998V43B9CQH0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3500
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-54133.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:title\":\"Crocs\",\"og:description\":\"Shop Crocs official site for clogs, sandals, slides, and more.\",\"og:url\":\"https://www.crocs.com\",\"og:site_name\":\"Crocs\",\"og:locale\":\"en_US\",\"og:image\":\"https://www.crocs.com/en-US/opengraph-image\",\"og:image:alt\":\"Crocs\",\"og:locale:alternate\":\"fr_CA\",\"og:type\":\"website\",\"twitter:card\":\"summary_large_image\",\"twitter:site\":\"@crocs\",\"twitter:title\":\"Crocs\",\"twitter:description\":\"Shop Crocs official site for clogs, sandals, slides, and more.\",\"twitter:image\":\"https://www.crocs.com/en-US/opengraph-image\",\"twitter:image:alt\":\"Crocs\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Crocs\",\"url\":\"https://www.crocs.com\",\"inLanguage\":\"en-US\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.crocs.com/search?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}}]",
+     "meta": "{\"title\":\"Crocs\",\"meta:description\":\"Shop Crocs official site for clogs, sandals, slides, and more.\"}"
+    }
+   }
+  },
+  "time": "15:12:43.905",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:46.602",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/857739445/?random=1797952366590&cv=11&fst=1797952366590&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-857739445za20",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:46.603",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/857739445/?random=1797952366590&cv=11&fst=1797952366590&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-857739445za208zb880616116zd880616116xecxf1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:46.606",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/857739445/?random=1797952366603&cv=11&fst=1797952366603&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1za200zb880616116zd8806",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:46.606",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/857739445/?random=1797952366603&cv=11&fst=1797952366603&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1za200zb880616116zd880616116xecxf1&gcd=13l3l3l3l1l1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:46.608",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=1&auid=1029113484.1797952367&dt=Crocs&tid=AW-857739445&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_soci",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:46.609",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-857739445&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_soci",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:47.211",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069112250/?random=1797952367200&cv=11&fst=1797952367200&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb88",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:47.211",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1069112250/?random=1797952367200&cv=11&fst=1797952367200&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb880616116zd880616116xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:47.215",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069112250/?random=1797952367212&cv=11&fst=1797952367212&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb8806",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:47.216",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1069112250/?random=1797952367212&cv=11&fst=1797952367212&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb880616116zd880616116xecxf1&gcd=13",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:47.221",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069112250/?random=1797952367218&cv=11&fst=1797952367218&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb88",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:47.221",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1069112250/?random=1797952367218&cv=11&fst=1797952367218&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb880616116zd880616116xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:47.223",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1069112250/?random=1797952367221&cv=11&fst=1797952367221&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb8806",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:47.224",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1069112250/?random=1797952367221&cv=11&fst=1797952367221&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb880616116zd880616116xecxf1&gcd=13",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:47.225",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-1069112250&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_so",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:47.226",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-1069112250&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_so",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:47.294",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:48.598",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/973289129/?random=1797952368587&cv=11&fst=1797952368587&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v868822854za208zb880",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:48.599",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/973289129/?random=1797952368587&cv=11&fst=1797952368587&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v868822854za208zb880616116zd880616116xecxf1&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "973289129",
+  "event_id": "5437331646845712",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "3-AoCM7rvY4DEKntjNAD",
+   "data": "event=conversion"
+  },
+  "flags": [],
+  "time": "15:12:48.601",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/973289129/?random=1797952368599&cv=11&fst=1797952368599&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1v868822854za200zb880616116zd8806161",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:48.603",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-973289129&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_soc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:48.639",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11145572691/?random=1797952368629&cv=11&fst=1797952368629&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164315766za208zb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:48.640",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11145572691/?random=1797952368629&cv=11&fst=1797952368629&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164315766za208zb880616116zd880616116xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:48.645",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11145572691/?random=1797952368640&cv=11&fst=1797952368640&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9164315766za200zb88",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:48.645",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11145572691/?random=1797952368640&cv=11&fst=1797952368640&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9164315766za200zb880616116zd880616116xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:48.647",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-11145572691&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_so",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:48.647",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=1029113484.1797952367&dt=Crocs&tid=AW-11145572691&en=page_view&dl=https%3A%2F%2Fwww.crocs.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_so",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "3-AoCM7rvY4DEKntjNAD",
+   "data": "event=conversion"
+  },
+  "flags": [],
+  "time": "15:12:50.441",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/973289129/?random=536207855&cv=11&fst=1797952368599&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1v868822854za200zb88061611",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:53.021",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/857739445/?random=1797952366590&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8d_AW-857739445za208zb880616116zd88061611",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "857739445",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:53.022",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/857739445/?random=1797952366603&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1za200zb880616116zd880616116xecxf1&gcd=13l3l3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "linkedin",
+  "event": "/collect",
+  "account": "5674809",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:53.131",
+  "status": 0,
+  "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=5674809&time=1797952360235&li_adsId=8f90865c-31e0-4807-948c-7b50a1e166c4&pageLoadId=3355f896-18ea-4e95-8c61-a0e7a974028e&url=https%3A%2F%2Fwww.crocs.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "3-AoCM7rvY4DEKntjNAD",
+   "data": "event=conversion"
+  },
+  "flags": [],
+  "time": "15:12:53.147",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/973289129/?random=536207855&cv=11&fst=1797952368599&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1v868822854za200zb880616116zd880616116xecxf1&gc",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:53.505",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1069112250/?random=1797952367200&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb880616116zd880616116xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:53.506",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1069112250/?random=1797952367218&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v890386512za208zb880616116zd880616116xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:53.506",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1069112250/?random=1797952367212&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb880616116zd880616116xecxf1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "973289129",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:53.533",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/973289129/?random=1797952368587&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v868822854za208zb880616116zd880616116xecxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config;enable_event_matching_conversions=false"
+  },
+  "flags": [],
+  "time": "15:12:53.546",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11145572691/?random=1797952368629&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164315766za208zb880616116zd880616116xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "1069112250",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:53.692",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1069112250/?random=1797952367221&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v890386512za200zb880616116zd880616116xecxf1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "C0UJFC6F998V43B9CQH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952363686",
+  "params": {
+   "lpv_trigger_type": "duration_10s"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1797952373698-7996293725314-C0UJFC6F998V43B9CQH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:12:53.698Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952363686",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF4ZQ58DYH342BQ8C13B0EH_.tt.1.1797952363688"
+    },
+    "pixel": {
+     "code": "C0UJFC6F998V43B9CQH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad::Q7j4E-TN2XQqAbpztE9g-C0UJFC6F998V43B9CQH0",
+    "pageview_id": "1f5ddf20-fe1a-11f1-852f-e2ab2e61c2ad-_WnAl.0.0::1f5dac24-fe1a-11f1-852f-e2ab2e61c2ad-C0UJFC6F998V43B9CQH0",
+    "variation_id": "default",
+    "csid": "1797952363692::nu7YzweIbznM7IAcqMYa",
+    "page_csid": "1797952363692::FuWhEKQ_Co7NZ1tX8IdP",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797952363688",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 1900
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-54133.0::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "lpv_trigger_type": "duration_10s"
+   },
+   "partner": "Tealium",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:12:53.698",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "linkedin",
+  "event": "/collect",
+  "account": "5674809",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:53.925",
+  "status": 200,
+  "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=5674809&time=1797952360235&li_adsId=8f90865c-31e0-4807-948c-7b50a1e166c4&pageLoadId=3355f896-18ea-4e95-8c61-a0e7a974028e&url=https%3A%2F%2Fwww.crocs.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "11145572691",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "15:12:53.954",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11145572691/?random=1797952368640&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6cg1v9164315766za200zb880616116zd880616116xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "linkedin",
+  "event": "/wa/",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:12:54.609",
+  "status": 204,
+  "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

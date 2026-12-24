@@ -1,0 +1,27 @@
+URL   https://www.sephora.com/shop/skincare
+TITLE Skincare Products | Sephora | age 62 s
+cookies {"ttclid": "E.C.P.TESTCLICKID123", "_scid": "bxybB_Nw2-dUUlseZc6SrYEhV5GezJGC", "_rdt_uuid": "1797949111898.8c6802b4-d2ff-4988-b4f3-404081551e69", "_gcl_au": "1.1.1901895485.1797949112.33300674.1797949112.1797949244", "_uetsid": "92bb5040fe1211f1bcf517437f2d2e2d|48psp3|2|gc7|0|2547"}
+ttq {"type": "object", "isArray": true, "pixelIds": ["C4E2IGE9UAPKMTRVH0H0"], "partner": null}
+globals {"fbq": "function", "pintrk": "function", "snaptr": "function", "rdt": "function", "twq": "undefined", "uetq": "object", "satellite": "object", "utag": "undefined"} tealium_event None
+dataLayer gtm.dom,gtm.load,gtag:conversion,gtag:page_view,gtag:link_click,gtag:link_click,gtag:link_click,gtm.historyChange-v2,gtag:view_promotion,gtag:view_promotion,gtag:page_view,gtag:conversion,gtag:conversion
+
+[ttq] 2 calls
+    ["track", "Pageview", {"value": "0.00", "content_type": "product"}, {"event_id": "pageviewlxrjyzv9yb179794919890915914"}]
+    ["track", "Pageview", {"value": "0.00", "content_type": "product"}, {"event_id": "pageviewxrwd6nlcmy179794924361760447"}]
+
+[ttq:C4E2IGE9UAPKMTRVH0H0] 1 calls
+    ["track", "SubmitForm", {"currency": "USD", "quantity": 0, "value": "0.00", "content_category": "Skincare", "content_type": "product_group", "brand": ""}, {"event_id": "viewcategoryxrwd6nlcmy179794924361760447"}]
+
+[fbq] 6 calls
+    ["init", "354147298086799", {}]
+    ["dataProcessingOptions", ["LDU"], 0, 0]
+    ["trackSingle", "354147298086799", "Search", {"Content_type": "product", "customer_type": "not logged in", "Search_string": "moisturizer", "Content_ids": ["2844942", "2896017", "2785434", "2210581", "2767168", "2663763", "2898419", "2946002", "3011459", "2900124", "2740520", "2735843", "2473361", "2031425", "2556751", "2871184", "2215945", "2960730", "2369957", "2998805", "2844934", "3001799", "1863604", "2873974", "2935625", "2576411", "2895886", "3015427", "2887693", "2895787", "2895977", "2675510", "2881951", "482497", "2742203", "2968907", "3018777", "2995066", "2473379", "2785400", "30396…
+    ["trackSingle", "354147298086799", "PageView", {"origin": "Adobe Launch - Facebook_PageView"}, {"eventID": "pagevisit-lxrjyzv9yb179794919890915914"}]
+    ["trackSingle", "354147298086799", "PageView", {"origin": "Adobe Launch - Facebook_PageView"}, {"eventID": "pagevisit-xrwd6nlcmy179794924361760447"}]
+    ["trackCustom", "ViewCategory", {"content_type": "product", "customer_type": "not logged in", "category_name": "Skincare", "content_ids": ["2898419", "2960730", "2816189", "2556751", "3019379", "3040765", "2865202", "2965051", "2935781", "2865186", "2031508", "3025855", "2981108", "2698355", "2031391", "2785434", "2968907", "482497", "2527844", "2895977"], "origin": "Adobe Launch - Facebook_ViewCategory"}, {"eventID": "viewcategory-xrwd6nlcmy179794924361760447"}]
+
+[pintrk] 4 calls
+    ["load", "2614387214694", {"external_id": "", "event_id": "0.1797949199915"}]
+    ["track", "Search", {"event_id": "search-lxrjyzv9yb179794919890915914", "external_id": ""}]
+    ["load", "2614387214694", {"external_id": "", "event_id": "0.1797949251611"}]
+    ["track", "ViewCategory", {"event_id": "viewcategory-xrwd6nlcmy179794924361760447", "external_id": ""}]

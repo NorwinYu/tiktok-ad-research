@@ -1,0 +1,1496 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "7361d3dc-0fd0-4019-c708-dea6c9ac4c41",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806724280522\"]",
+   "cd[contents]": "[{\"id\":\"6806724280522\",\"quantity\":1,\"name\":\"Cosy Luxe Hoodie\",\"brand\":\"Gymshark\",\"category\":\"Mens>Apparel>Pullovers>hoodie\",\"item_price\":60}]",
+   "cd[value]": "60"
+  },
+  "flags": [],
+  "time": "15:26:42.169",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.288",
+  "status": 304,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.289",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.293",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=1&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Cosy%20Luxe%20Hoodie%20-%20Black%20%7C%20Gymshark&en=page_view&dl=https%3A%2F%2Fwww.gymshark.com%2Fp",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:42.382",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/823557903/?random=1797953202379&cv=11&fst=1797953202379&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:42.382",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/823557903/?random=1797953202379&cv=11&fst=1797953202379&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.383",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Cosy%20Luxe%20Hoodie%20-%20Black%20%7C%20Gymshark&tid=AW-823557903&dl=https%3A%2F%2Fwww.gymshark.co",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:42.393",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/933026149/?random=1797953202390&cv=11&fst=1797953202390&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:42.393",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/933026149/?random=1797953202390&cv=11&fst=1797953202390&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.393",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Cosy%20Luxe%20Hoodie%20-%20Black%20%7C%20Gymshark&tid=AW-933026149&dl=https%3A%2F%2Fwww.gymshark.com",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.403",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1053808470,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 1053808470,
+   "sku": 39798202958026,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806724280522
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:26:42.405",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A1053808470%2C%22sku%22%3A39798202958026%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22pr",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 1625091561,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798202958026,
+     "inStock": true,
+     "inventoryQuantity": 115,
+     "price": 60,
+     "size": "xs",
+     "sku": "A5B8T-BB2J-XS",
+     "barcode": "5063699544083"
+    },
+    {
+     "id": 39798268952778,
+     "inStock": true,
+     "inventoryQuantity": 387,
+     "price": 60,
+     "size": "s",
+     "sku": "A5B8T-BB2J-S",
+     "barcode": "5063699550947"
+    },
+    {
+     "id": 39798190244042,
+     "inStock": true,
+     "inventoryQuantity": 947,
+     "price": 60,
+     "size": "m",
+     "sku": "A5B8T-BB2J-M",
+     "barcode": "5063699552248"
+    },
+    {
+     "id": 39798252896458,
+     "inStock": true,
+     "inventoryQuantity": 1017,
+     "price": 60,
+     "size": "l",
+     "sku": "A5B8T-BB2J-L",
+     "barcode": "5063699554211"
+    },
+    {
+     "id": 39798189097162,
+     "inStock": true,
+     "inventoryQuantity": 464,
+     "price": 60,
+     "size": "xl",
+     "sku": "A5B8T-BB2J-XL",
+     "barcode": "5063699545264"
+    },
+    {
+     "id": 39798249881802,
+     "inStock": true,
+     "inventoryQuantity": 80,
+     "price": 60,
+     "size": "xxl",
+     "sku": "A5B8T-BB2J-XXL",
+     "barcode": "5063699544816"
+    },
+    {
+     "id": 39798242410698,
+     "inStock": true,
+     "inventoryQuantity": 83,
+     "price": 60,
+     "size": "3xl",
+     "sku": "A5B8T-BB2J-3XL",
+     "barcode": "5063699551746"
+    }
+   ],
+   "event_id": 1625091561,
+   "currency": "USD",
+   "value": 60,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:26:42.405",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22sku%22%3A%5B%7B%22id%22%3A39798202958026%2C%22inStock%22%3Atrue%2C%22inventoryQuantity%22%3A115%2C%22price%22%3A60%2C%22size%22%3A%22xs%22%2C%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.407",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.408",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.418",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T0R",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.419",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=7cca1613-c805-4143-ac3a-e44a31937026&bo=2&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.420",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=7cca1613-c805-4143-ac3a-e44a31937026&bo=3&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.434",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=7cca1613-c805-4143-ac3a-e44a31937026&bo=4&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.441",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Cosy%20Luxe%20Hoodie%20-%20Black%20%7C%20Gymshark&en=page_view&dl=https%3A%2F%2Fwww.gymshark.com%2Fp",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.577",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797953202591-9835374672081-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:26:42.591Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-B8gkw.1.0::185dbaad-fe1c-11f1-abee-02001733d091-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 5600,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 800
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 500
+       },
+       {
+        "id": 6,
+        "d": 3000
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 3500
+       },
+       {
+        "id": 22,
+        "d": 500
+       },
+       {
+        "id": 3,
+        "d": 4000
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.74124.86701::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:26:42.591",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.717",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953202843-5207009757875",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:26:42.843Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-B8gkw.1.0::185dbaad-fe1c-11f1-abee-02001733d091",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 500,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.74124.86701::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"og:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"twitter:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$60\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806724280522\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":2.6,\"reviewCount\":5,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-20T00:19:32.000+00:00\",\"description\":\"Great product.  My son really liked this hoodie.  Fit well and comfortable.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-17T13:36:26.000+00:00\",\"description\":\"Love the fit , great quality …wear it to chill in ..\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"pullovers\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xs\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544083\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"s\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699550947\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"m\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699552248\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"l\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699554211\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699545264\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xxl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544816\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"3xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699551746\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Hoodie - Black | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:26:42.845",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1053808470,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1053808470,
+   "sku": 39798202958026,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806724280522
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:26:42.950",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A1053808470%2C%22sku%22%3A39798202958026%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22prod",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 1625091561,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798202958026,
+     "inStock": true,
+     "inventoryQuantity": 115,
+     "price": 60,
+     "size": "xs",
+     "sku": "A5B8T-BB2J-XS",
+     "barcode": "5063699544083"
+    },
+    {
+     "id": 39798268952778,
+     "inStock": true,
+     "inventoryQuantity": 387,
+     "price": 60,
+     "size": "s",
+     "sku": "A5B8T-BB2J-S",
+     "barcode": "5063699550947"
+    },
+    {
+     "id": 39798190244042,
+     "inStock": true,
+     "inventoryQuantity": 947,
+     "price": 60,
+     "size": "m",
+     "sku": "A5B8T-BB2J-M",
+     "barcode": "5063699552248"
+    },
+    {
+     "id": 39798252896458,
+     "inStock": true,
+     "inventoryQuantity": 1017,
+     "price": 60,
+     "size": "l",
+     "sku": "A5B8T-BB2J-L",
+     "barcode": "5063699554211"
+    },
+    {
+     "id": 39798189097162,
+     "inStock": true,
+     "inventoryQuantity": 464,
+     "price": 60,
+     "size": "xl",
+     "sku": "A5B8T-BB2J-XL",
+     "barcode": "5063699545264"
+    },
+    {
+     "id": 39798249881802,
+     "inStock": true,
+     "inventoryQuantity": 80,
+     "price": 60,
+     "size": "xxl",
+     "sku": "A5B8T-BB2J-XXL",
+     "barcode": "5063699544816"
+    },
+    {
+     "id": 39798242410698,
+     "inStock": true,
+     "inventoryQuantity": 83,
+     "price": 60,
+     "size": "3xl",
+     "sku": "A5B8T-BB2J-3XL",
+     "barcode": "5063699551746"
+    }
+   ],
+   "event_id": 1625091561,
+   "currency": "USD",
+   "value": 60,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:26:42.953",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.963",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.963",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797953202289&eventSource=amzn.js&uuid=21c007e0-ecca-4c34-b25d-b7a332e47b2c&asi=amzn1.1.1797953115000.d97ae",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:42.963",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953202843-5207009757875",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:26:42.843Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-B8gkw.1.0::185dbaad-fe1c-11f1-abee-02001733d091",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 500,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.74124.86701::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"og:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"twitter:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$60\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806724280522\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":2.6,\"reviewCount\":5,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-20T00:19:32.000+00:00\",\"description\":\"Great product.  My son really liked this hoodie.  Fit well and comfortable.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-17T13:36:26.000+00:00\",\"description\":\"Love the fit , great quality …wear it to chill in ..\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"pullovers\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xs\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544083\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"s\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699550947\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"m\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699552248\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"l\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699554211\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699545264\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xxl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544816\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"3xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699551746\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Hoodie - Black | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:26:43.047",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:43.139",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_av89e34j/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_av89e34j",
+  "event_id": "c91e0a46-6038-4d9a-9924-4c0c20e166a6",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:43.140",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_av89e34j",
+  "event_id": "5e3dedc59a733ccb3f2d0f72a64a1bdd08d8ee3c8eb576b638dd008e8e24570e",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.products": "[{\"id\":\"6806724280522\",\"name\":\"cosy luxe hoodie\",\"category\":\"mens>apparel>pullovers>hoodie\"}]",
+   "m.conversionId": "5e3dedc59a733ccb3f2d0f72a64a1bdd08d8ee3c8eb576b638dd008e8e24570e"
+  },
+  "flags": [],
+  "time": "15:26:43.141",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953202843-5207009757875",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:26:42.843Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-B8gkw.1.0::185dbaad-fe1c-11f1-abee-02001733d091",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 500,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.74124.86701::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"og:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"twitter:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$60\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806724280522\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":2.6,\"reviewCount\":5,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-20T00:19:32.000+00:00\",\"description\":\"Great product.  My son really liked this hoodie.  Fit well and comfortable.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-17T13:36:26.000+00:00\",\"description\":\"Love the fit , great quality …wear it to chill in ..\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"pullovers\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xs\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544083\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"s\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699550947\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"m\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699552248\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"l\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699554211\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699545264\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xxl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544816\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"3xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699551746\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Hoodie - Black | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:26:43.250",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953202843-5207009757875",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:26:42.843Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-B8gkw.1.0::185dbaad-fe1c-11f1-abee-02001733d091",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 500,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.74124.86701::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"og:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Cosy Luxe Hoodie - Black\",\"twitter:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$60\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806724280522\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":2.6,\"reviewCount\":5,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-20T00:19:32.000+00:00\",\"description\":\"Great product.  My son really liked this hoodie.  Fit well and comfortable.\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}},{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-17T13:36:26.000+00:00\",\"description\":\"Love the fit , great quality …wear it to chill in ..\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"pullovers\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xs\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544083\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"s\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699550947\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"m\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699552248\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"l\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699554211\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699545264\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"xxl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699544816\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Hoodie\",\"description\":\"YOUR ULTIMATE REST DAY\\nMade with our bestselling CosyFeel™ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy-to-style with minimal branding and an oversized silhouette\\n\\nKangaroo pocket to store your things\\n\\nRibbed cuffs and hem so it holds its shape \\nContrasting adjustable drawcord hood\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n58% Polyester, 42% Cotton\\n330gsm\\nSKU: A5B8T-BB2J\",\"size\":\"3xl\",\"sku\":\"A5B8T-BB2J\",\"mpn\":\"A5B8T-BB2J-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Better_Cosy_Luxe_Brushed_Back_Hoodie_GS_Black_A5B8T_BB2J_1.jpg?v=1794839252\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-hoodie-pullovers-black-aw26-a5b8t-bb2j\",\"gtin\":\"5063699551746\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":60,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Hoodie - Black | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Hoodie in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:26:43.451",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:44.564",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:46.047",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/823557903/?random=1797953202379&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:26:46.048",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/933026149/?random=1797953202390&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806724280522,6805581955274,6806900375754,6806689448138,6806501130442,6806739714250,6806724280522,6806662840522,6806075277514,6805215084746"
+  },
+  "flags": [],
+  "time": "15:26:46.167",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797953206159&cv=11&fst=1797953206159&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806724280522,6805581955274,6806900375754,6806689448138,6806501130442,6806739714250,6806724280522,6806662840522,6806075277514,6805215084746"
+  },
+  "flags": [],
+  "time": "15:26:46.167",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797953206159&cv=11&fst=1797953206159&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item_list",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:26:46.168",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Cosy%20Luxe%20Hoodie%20-%20Black%20%7C%20Gymshark&tid=AW-11110630210&en=view_item_list&dl=https%3A%2",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806724280522,6805581955274,6806900375754,6806689448138,6806501130442,6806739714250,6806724280522,6806662840522,6806075277514,6805215084746"
+  },
+  "flags": [],
+  "time": "15:26:48.568",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797953206159&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ }
+]

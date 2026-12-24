@@ -1,0 +1,519 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Click",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797955228050-4197562797217",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:00:28.050Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/shop/skincare",
+     "referrer": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.1::486b819c-fe20-11f1-84f2-7a40fe555015",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797955032408::voh3W3ZR9JO47j1ukSfu",
+      "page_csid": "1797955032408::nSI4SNRjfrhIzy1XoCmQ",
+      "csct": 1,
+      "pixel_code": "C4E2IGE9UAPKMTRVH0H0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Click",
+   "auto_collected_properties": {
+    "page_trigger": "Click",
+    "trigger_element": {
+     "tag": "A",
+     "attributes": {
+      "class": "css-11s14hs",
+      "destination": "/product/glazing-milk-P519160?skuId=2898419&icid2=productsgrid:p519160:product"
+     },
+     "inner_text": "Quicklook\nrhode\nGlazing MilkHydratingCeramide Facial Essence\n3.1K\n$20.00- $32.00\nGet It Shipped:<#PHONE#>Pickup:USC VILLAGE\nFast Delivery:<#PHONE#>",
+     "xpath": "/HTML/body[1]/div[2]/div[1]/div[1]/div[1]/div[2]/main[1]/div[2]/div[2]/div[2]/div[1]/a[1]",
+     "num_child_buttons": 2,
+     "timestamp": "2026-12-22T16:00:28.035Z",
+     "position": {
+      "x": 594.6640625,
+      "y": 346.078125
+     },
+     "filter_version": "v1"
+    }
+   }
+  },
+  "time": "16:00:28.051",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797955228277-1646936198839-C4E2IGE9UAPKMTRVH0H0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:00:28.277Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.sephora.com/product/glazing-milk-P519160?skuId=2898419&icid2=products%20grid:p519160:product",
+     "referrer": "https://www.sephora.com/shop/skincare",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT-C4E2IGE9UAPKMTRVH0H0",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.2::486b819c-fe20-11f1-84f2-7a40fe555015-C4E2IGE9UAPKMTRVH0H0",
+    "variation_id": "default",
+    "csid": "1797955032408::voh3W3ZR9JO47j1ukSfu",
+    "page_csid": "1797955032408::nSI4SNRjfrhIzy1XoCmQ",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "tf": "hc",
+    "cio": "E.C.P.TESTCLICKID123.1797955007635",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 500
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "16:00:28.279",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:00:29.174",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=1797955229168&cv=11&fst=1797955229168&fmt=4&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "16:00:29.175",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/969432509/?random=1797955229168&cv=11&fst=1797955229168&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874401003zd874401003xecxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_880248582.1797955229",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:29.177",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/969432509/?random=1797955229175&cv=11&fst=1797955229175&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874401003zd874401",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_880248582.1797955229",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:29.278",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/969432509/?random=1797955229175&cv=11&fst=1797955229175&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874401003zd874401",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:00:29.282",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1093915829.1797954995&dt=Skincare%20Products%20%7C%20Sephora&tid=AW-969432509&en=page_view&dl=https%3A%2F%2Fwww.sephora.com%2Fproduct%2Fglazi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:29.598",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=700654374&cv=11&fst=1797955229175&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb8744010",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_880248582.1797955229",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:29.723",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/969432509/?random=868362435&cv=11&fst=1797955229175&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb8744010",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": "GG_880248582.1797955229",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:29.964",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/969432509/?random=868362435&cv=11&fst=1797955229175&fmt=3&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874401003zd874401003xecxf4&g",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "969432509",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "h9mNCNCpiuoZEL27oc4D",
+   "data": "event=page_view",
+   "ecsid": "523534570.1797954997"
+  },
+  "flags": [],
+  "time": "16:00:30.217",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/969432509/?random=700654374&cv=11&fst=1797955229175&fmt=8&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45892e6cg1v868578856za204zb874401003zd874401003xecxf4&g",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C4E2IGE9UAPKMTRVH0H0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797955007632",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797955237645-1730239727330",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T16:00:37.645Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797955007632",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF7GD4JMYGE0TNNFZ89QFWK_.tt.1.1797955007635"
+    },
+    "pixel": {
+     "code": "C4E2IGE9UAPKMTRVH0H0",
+     "runtime": "1",
+     "codes": "C4E2IGE9UAPKMTRVH0H0"
+    },
+    "page": {
+     "url": "https://www.sephora.com/product/glazing-milk-P519160?skuId=2898419&icid2=products%20grid:p519160:product",
+     "referrer": "https://www.sephora.com/shop/skincare",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "486baaae-fe20-11f1-84f2-7a40fe555015::xhhHn6_Dt-r_kzXptMyT",
+    "pageview_id": "486baaae-fe20-11f1-84f2-7a40fe555015-Zf4Uh.0.2::486b819c-fe20-11f1-84f2-7a40fe555015",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 2
+   },
+   "_inspection": {
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 1,
+     "st": 0
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 1,
+     "st": 0
+    }
+   }
+  },
+  "time": "16:00:37.646",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

@@ -1,0 +1,369 @@
+{
+ "deep.bench": {
+  "intro": [
+   "依据截至 2026-12-23 的公开文档。先列 TikTok 已有的能力，再列差距。没有公开文档可查的写“未确认”。",
+   "Based on public documentation as of 2026-12-23. What TikTok already has is listed first, then the gap. Anything without public documentation is marked unconfirmed."
+  ],
+  "cols": [
+   [
+    "能力",
+    "Capability"
+   ],
+   [
+    "TikTok 现状",
+    "TikTok today"
+   ],
+   [
+    "Meta",
+    "Meta"
+   ],
+   [
+    "Google",
+    "Google"
+   ],
+   [
+    "差距与建议方向",
+    "Gap and direction"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "匹配质量评分",
+     "Match quality score"
+    ],
+    [
+     "事件管理工具中有事件匹配质量评分，是各匹配键覆盖率的加权平均。SDK 载荷里已有逐个标识的诊断标签。",
+     "Events Manager has an Event Match Quality score, a weighted average of match-key coverage. SDK payloads already carry a diagnostic label per identifier."
+    ],
+    [
+     "同类评分。数据集质量接口在 2026 年 9 月加入占位邮箱、占位手机号、空 IP、中继 IP 等问题类型。",
+     "A comparable score. Its Dataset Quality API added placeholder email, placeholder phone, empty IP and relay IP issue types in September 2026."
+    ],
+    [
+     "增强转化诊断报告；标签诊断给出质量状态。",
+     "Enhanced Conversions diagnostics report; Tag Diagnostics gives quality statuses."
+    ],
+    [
+     "评分衡量“有没有”，不判断“对不对”。本研究 3 个站点传的是无效值。方向：把值的有效性计入评分（R1）。",
+     "The score measures presence, not validity. Three sites in this study send invalid values. Direction: count validity in the score (R1)."
+    ]
+   ],
+   [
+    [
+     "可批量读取的质量数据",
+     "Quality data readable in bulk"
+    ],
+    [
+     "未确认。公开资料中没有找到供代理和合作伙伴批量读取质量数据的接口。",
+     "Unconfirmed. No public interface was found that lets agencies and partners read quality data in bulk."
+    ],
+    [
+     "数据集质量接口：匹配质量、事件延迟、去重、新鲜度、多报告的转化，可按广告组拆分，面向合作伙伴和代理。",
+     "Dataset Quality API: match quality, event delay, deduplication, freshness, additional conversions reported, with ad-set breakdowns, aimed at partners and agencies."
+    ],
+    [
+     "诊断以界面为主。",
+     "Diagnostics are mostly in the interface."
+    ],
+    [
+     "代理和合作伙伴无法规模化监控 TikTok 的信号质量。方向：开放按像素、按事件的质量接口（R15）。",
+     "Agencies and partners cannot monitor TikTok signal quality at scale. Direction: open a per-pixel, per-event quality interface (R15)."
+    ]
+   ],
+   [
+    [
+     "服务端接入的门槛",
+     "Cost of the server path"
+    ],
+    [
+     "Events API 网关需要广告主或合作伙伴托管，支持自定义域名，按 event_id 或 _ttp 去重。",
+     "The Events API Gateway must be hosted by the advertiser or a partner; it supports custom domains and deduplicates on event_id or _ttp."
+    ],
+    [
+     "2026 年 4 月推出免托管的一键转化 API；另有信号网关。",
+     "A one-click Conversions API with no hosting shipped in April 2026; a Signals Gateway also exists."
+    ],
+    [
+     "广告主标签网关：通过内容分发网络以第一方域名加载标签，2026 年 6 月正式发布。",
+     "Tag gateway for advertisers: serves tags first-party through a CDN, generally available since June 2026."
+    ],
+    [
+     "TikTok 没有免托管方案，也没有第一方域名加载方案。方向：评估由 TikTok 托管的方案（R15）。",
+     "TikTok has neither a no-hosting option nor first-party serving. Direction: assess a TikTok-hosted option (R15)."
+    ]
+   ],
+   [
+    [
+     "隐私信号",
+     "Privacy signals"
+    ],
+    [
+     "已有像素同意模式和 LDU。",
+     "A pixel consent mode and LDU both exist."
+    ],
+    [
+     "LDU 在本研究的 3 个有像素站点和 AT&T 的请求中生效。",
+     "LDU is live in requests on three sites with the pixel in this study, and on AT&T."
+    ],
+    [
+     "同意模式参数在全部 15 个抓包站点上都有。",
+     "Consent-mode parameters are present on all 15 captured sites."
+    ],
+    [
+     "能力不缺，采用率是 0/8。方向：在合作伙伴模板和同意管理平台的接入指引里设为默认项（R10）。",
+     "The capability exists; adoption is 0/8. Direction: make it the default in partner templates and consent-platform guides (R10)."
+    ]
+   ],
+   [
+    [
+     "互动类优化目标",
+     "Engagement optimisation goal"
+    ],
+    [
+     "已有互动会话优化目标；像素自动发送对应事件。公开报道称不依赖像素的版本只在部分地区提供。",
+     "An Engaged Session goal exists and the pixel sends the event automatically. Press reports say the variant that needs no pixel is available in selected regions only."
+    ],
+    [
+     "落地页浏览量优化。",
+     "Landing-page-view optimisation."
+    ],
+    [
+     "分析工具中的互动会话指标。",
+     "Engaged-session metrics in analytics."
+    ],
+    [
+     "能力不缺。方向：向只有 Pageview 的账户推广，并纠正借用 Download、Lead 的做法（R13）。",
+     "No capability gap. Direction: promote it to Pageview-only accounts and correct the borrowing of Download and Lead (R13)."
+    ]
+   ],
+   [
+    [
+     "自动采集",
+     "Automatic collection"
+    ],
+    [
+     "页面元数据、点击元素、表单状态，并读取 GTM 数据层。帮助中心建议受监管行业使用手动高级匹配。",
+     "Page metadata, clicked elements, form state, and reading the GTM data layer. The help centre recommends manual Advanced Matching for regulated industries."
+    ],
+    [
+     "自动事件和页面结构化数据。",
+     "Automatic events and page structured data."
+    ],
+    [
+     "增强型衡量。",
+     "Enhanced measurement."
+    ],
+    [
+     "读取数据层是 TikTok 特有的，已被媒体点名。方向：受监管行业默认关闭，并在界面里列出开启了什么（R14）。",
+     "Reading the data layer is specific to TikTok and has drawn press attention. Direction: off by default for regulated sectors, with a list of what is on (R14)."
+    ]
+   ]
+  ],
+  "notes": [
+   [
+    "Google 称标签网关带来 11% 的信号提升，指的是标签信号，不是转化。Meta 的一键方案被业内指出浏览器会把同一事件发两次。这两个数字和做法都不应直接当作 TikTok 的目标。",
+    "Google's stated 11% uplift from the tag gateway refers to tag signals, not conversions. Practitioners note that Meta's one-click option has the browser send each event twice. Neither should be taken as a target for TikTok as is."
+   ],
+   [
+    "TikTok 是否已有面向合作伙伴的质量接口，需要内部确认。公开的接口文档里只找到衡量类接口。",
+    "Whether TikTok already has a partner-facing quality interface needs internal confirmation. Only measurement-type interfaces were found in the public API documentation."
+   ]
+  ]
+ },
+ "deep.templates": {
+  "intro": [
+   "读了五条集成路径的公开模板源码和文档（2026-12-23），比较同一个合作伙伴给 TikTok 和给 Meta 的模板各提供了哪些设置。结论：去重 id 两家差别不大；差别在隐私设置和自动采集开关，Meta 的模板里有，TikTok 的模板里多数没有。",
+   "The public template source and documentation for five integration paths were read (2026-12-23), comparing what the same partner's templates offer for TikTok and for Meta. In short: the dedup id differs little between the two; the difference is in privacy settings and the automatic-collection switch, which Meta's templates have and most of TikTok's do not."
+  ],
+  "cols": [
+   [
+    "集成路径",
+    "Integration path"
+   ],
+   [
+    "TikTok 的模板",
+    "TikTok's template"
+   ],
+   [
+    "Meta 的模板",
+    "Meta's template"
+   ],
+   [
+    "差距",
+    "Gap"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "GTM 网页模板（两家各自维护）",
+     "GTM web template (each maintained by the platform)"
+    ],
+    [
+     "去重 id 是可选的手填字段。没有同意字段，没有 LDU 字段，没有关闭自动采集的开关。会提示重复哈希，不检查空值和占位值。",
+     "The dedup id is an optional manual field. No consent field, no LDU field, no switch for automatic collection. It warns about double hashing but does not check empty or placeholder values."
+    ],
+    [
+     "去重 id 同样是可选的手填字段。有同意字段、LDU 复选框（含国家和州）、关闭自动配置的复选框。“加入 Meta 托管的转化 API”默认勾选。",
+     "The dedup id is likewise an optional manual field. It has a consent field, an LDU checkbox with country and state, and a checkbox to disable automatic configuration. Opting in to the Meta-hosted Conversions API is ticked by default."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "隐私设置和自动采集开关都没有",
+      "No privacy setting and no automatic-collection switch"
+     ]
+    }
+   ],
+   [
+    [
+     "GTM 服务端模板（两家各自维护）",
+     "GTM server template (each maintained by the platform)"
+    ],
+    [
+     "自动从事件数据读取去重 id。自动读取并回写 ttclid，读取 _ttp，自动哈希。没有 LDU 字段。",
+     "Reads the dedup id from the event data automatically. Reads and rewrites ttclid, reads _ttp and hashes automatically. No LDU field."
+    ],
+    [
+     "自动读取去重 id。事件里的数据处理选项（LDU）自动透传。可延长 Meta 的 cookie。",
+     "Reads the dedup id automatically. Data processing options (LDU) on the event pass through automatically. Can extend Meta's cookies."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "LDU 不能透传",
+      "LDU cannot pass through"
+     ]
+    }
+   ],
+   [
+    [
+     "Tealium 网页标签",
+     "Tealium web tag"
+    ],
+    [
+     "有“生成去重 id”选项和 LDU 选项。有用户数据时默认自动调用 identify。没有同意授予和撤回的映射。",
+     "Has a Generate Event ID option and an LDU option. Calls identify automatically by default when user data is present. No mapping for granting or revoking consent."
+    ],
+    [
+     "有“生成去重 id”选项、同意授予和撤回的映射、LDU（可按地理位置判断）和自动配置开关。",
+     "Has a Generate Event ID option, mappings to grant and revoke consent, LDU (with geolocation) and an automatic-configuration switch."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "缺同意映射",
+      "Consent mapping missing"
+     ]
+    }
+   ],
+   [
+    [
+     "Tealium 服务端连接器",
+     "Tealium server connector"
+    ],
+    [
+     "去重 id 需要按事件逐个映射。ttclid 和浏览器标识自动映射。有 LDU 参数。",
+     "The dedup id must be mapped event by event. ttclid and user agent are mapped automatically. An LDU parameter exists."
+    ],
+    [
+     "有“自动去重”设置，自动找到对应事件的 id。有数据处理选项参数。",
+     "An Automatic Deduplication setting finds the matching event id by itself. A data-processing-options parameter exists."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "去重要逐个事件手动映射",
+      "Dedup needs manual mapping per event"
+     ]
+    }
+   ],
+   [
+    [
+     "Segment",
+     "Segment"
+    ],
+    [
+     "去重 id、LDU、ttclid、_ttp 都是可选字段。文档对如何与网页像素去重的说明是“联系 TikTok 代表”。",
+     "Dedup id, LDU, ttclid and _ttp are all optional fields. On deduplicating against the web pixel the documentation says to contact a TikTok representative."
+    ],
+    [
+     "去重 id 是可选字段。每个动作都有数据处理选项，含国家和州。",
+     "The dedup id is an optional field. Every action has data processing options with country and state."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "缺去重指引",
+      "No dedup guidance"
+     ]
+    }
+   ],
+   [
+    [
+     "mParticle",
+     "mParticle"
+    ],
+    [
+     "去重 id 默认取消息 id。文档里没有 LDU、同意或加州隐私法的设置。",
+     "The dedup id defaults to the message id. The documentation has no setting for LDU, consent or the California privacy law."
+    ],
+    [
+     "有“发送 LDU”设置和退出状态的映射。内置事件匹配质量看板，数据来自 Meta 的质量接口，目前只支持 Meta。",
+     "Has a Send Limited Data Use setting and maps the opt-out status. A built-in Event Match Quality dashboard reads Meta's quality interface and supports Meta only at present."
+    ],
+    {
+     "st": "bad",
+     "t": [
+      "没有 LDU 设置；质量看板只有 Meta",
+      "No LDU setting; quality dashboard is Meta only"
+     ]
+    }
+   ],
+   [
+    [
+     "Shopify 应用",
+     "Shopify app"
+    ],
+    [
+     "数据共享分标准、增强、最大三档，增强和最大档才使用 Events API。",
+     "Data sharing has Standard, Enhanced and Maximum levels; the Events API is used only at Enhanced and Maximum."
+    ],
+    [
+     "2026 年 11 月 11 日起取消三档。连接像素即默认开启数据共享，同时使用像素和转化 API。",
+     "The three levels were removed on 11 November 2026. Connecting a pixel now turns data sharing on by default, using both the pixel and the Conversions API."
+    ],
+    {
+     "st": "warn",
+     "t": [
+      "服务端通道取决于商家选的档位",
+      "The server path depends on the level the merchant picks"
+     ]
+    }
+   ]
+  ],
+  "notes": [
+   [
+    "这解释了“8 个站点的 TikTok 载荷都没有隐私字段”的一部分原因。在 GTM 网页模板、GTM 服务端模板和 mParticle 里，TikTok 没有 LDU 设置项，广告主只能自己写代码。同样的位置上，Meta 是一个复选框或一个下拉选项。Sephora、Samsung、State Farm 给 Meta 设了 LDU 而没有给 TikTok，与此一致。",
+    "This explains part of why no TikTok payload on the eight sites carries a privacy field. In the GTM web template, the GTM server template and mParticle there is no LDU setting for TikTok, so an advertiser has to write code. In the same places Meta has a checkbox or a drop-down. That Sephora, Samsung and State Farm set LDU for Meta but not for TikTok is consistent with this."
+   ],
+   [
+    "去重 id 的结论要修正。两家的 GTM 网页模板都把它留给广告主手填，服务端模板都会自动读取。Samsung、State Farm、Ulta 给了 Meta 而没有给 TikTok，是广告主配置的差别，不是模板的差别。TikTok 如果让网页模板在广告主没填时自动生成，是领先而不是追平。",
+    "The dedup-id conclusion needs revising. Both GTM web templates leave it to the advertiser and both server templates read it automatically. That Samsung, State Farm and Ulta give Meta a dedup id but not TikTok is a difference in advertiser configuration, not in the templates. If TikTok's web template generated one whenever the advertiser left it blank, that would be a lead rather than catching up."
+   ],
+   [
+    "两个 GTM 模板在 TikTok 自己的代码仓库里，改动不依赖合作伙伴。其余三家的 Meta 模板里已有同样的设置项，是照着补，不是新设计。",
+    "The two GTM templates live in TikTok's own repositories, so changing them does not depend on a partner. The other three partners already have the same settings in their Meta templates, so this is filling in, not new design."
+   ],
+   [
+    "Crocs 用的是 Tealium 的 TikTok 模板，它调用 identify 时传了空对象。Tealium 文档说有用户数据时才自动调用，所以原因需要和 Tealium 一起核对，这里不下结论。",
+    "Crocs uses Tealium's TikTok template and calls identify with an empty object. Tealium's documentation says the call is made only when user data is present, so the cause needs checking with Tealium; no conclusion is drawn here."
+   ],
+   [
+    "局限：只读了公开源码和文档，没有在各平台的界面里实际配置。GTM 自带的同意设置对任何标签都可用，不在比较之内。结论对应 2026-12-23 的版本。Shopify 上 TikTok 应用的档位说明来自 TikTok 帮助中心的摘要，页面正文没有读到。",
+    "Limits: only public source and documentation were read; nothing was configured in the platforms' interfaces. GTM's built-in consent settings work for any tag and are outside the comparison. The findings reflect the versions of 2026-12-23. The levels of the TikTok app on Shopify come from a summary of TikTok's help page; the page body could not be read."
+   ]
+  ]
+ }
+}

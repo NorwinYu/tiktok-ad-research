@@ -1,0 +1,20 @@
+URL   https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123
+TITLE Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephora | age 66 s
+cookies {"ttclid": "E.C.P.TESTCLICKID123", "_scid": "bxybB_Nw2-dUUlseZc6SrYEhV5GezJGC", "_rdt_uuid": "1797949111898.8c6802b4-d2ff-4988-b4f3-404081551e69", "_gcl_au": "1.1.1901895485.1797949112.33300674.1797949112.1797949112", "_uetsid": "92bb5040fe1211f1bcf517437f2d2e2d|48psp3|2|gc7|0|2547"}
+ttq {"type": "object", "isArray": true, "pixelIds": ["C4E2IGE9UAPKMTRVH0H0"], "partner": null}
+globals {"fbq": "function", "pintrk": "function", "snaptr": "function", "rdt": "function", "twq": "undefined", "uetq": "object", "satellite": "object", "utag": "undefined"} tealium_event None
+dataLayer gtm.dom,gtm.load,gtag:page_view,gtag:conversion,gtm.click-v2,gtm.click-v2,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion,gtag:view_promotion
+
+[ttq] 1 calls
+    ["track", "Pageview", {"value": "0.00", "content_type": "product"}, {"event_id": "pageviewquu5euparf17979491106839975"}]
+
+[ttq:C4E2IGE9UAPKMTRVH0H0] 0 calls
+
+[fbq] 3 calls
+    ["init", "354147298086799", {}]
+    ["dataProcessingOptions", ["LDU"], 0, 0]
+    ["trackSingle", "354147298086799", "PageView", {"origin": "Adobe Launch - Facebook_PageView"}, {"eventID": "pagevisit-quu5euparf17979491106839975"}]
+
+[pintrk] 2 calls
+    ["load", "2614387214694", {"external_id": "", "event_id": "0.1797949111690"}]
+    ["track", "PageVisit", {"event_id": "pagevisit-quu5euparf17979491106839975"}]

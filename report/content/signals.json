@@ -1,0 +1,565 @@
+{
+ "model": {
+  "intro": [
+   "TikTok 没有公开投放模型的细节。本节根据官方帮助文档和公开论文，整理出事件从网站到出价的五个环节，用来说明每类埋点问题影响的是哪一环。公式是行业通用的描述，不是 TikTok 的原文。",
+   "TikTok does not publish the details of its delivery model. This section uses the official help pages and public research to lay out five stages between a website event and a bid, so that each tagging defect can be tied to the stage it harms. The formula is the common industry description, not a quote from TikTok."
+  ],
+  "chain": [
+   {
+    "t": [
+     "采集",
+     "Collect"
+    ],
+    "d": [
+     "像素在浏览器里发事件，Events API 从服务器发事件。TikTok 建议两者同时使用。",
+     "The pixel sends events from the browser and the Events API sends them from a server. TikTok recommends using both."
+    ],
+    "loss": [
+     "标签没加载（同意拦截、结账域、广告拦截器），或用户在 SDK 加载前离开。",
+     "The tag never loads (consent gating, checkout domain, ad blockers) or the visitor leaves before the SDK loads."
+    ]
+   },
+   {
+    "t": [
+     "匹配与归因",
+     "Match and attribute"
+    ],
+    "d": [
+     "事件要先匹配到 TikTok 用户和一次广告触达，才算作转化。匹配键有 ttclid、_ttp cookie、哈希后的邮箱和手机号、external_id、IP 加 UA。默认窗口是点击 7 天、曝光 1 天。",
+     "An event counts as a conversion only after it is matched to a TikTok user and an ad touch. Match keys are ttclid, the _ttp cookie, hashed email and phone, external_id, and IP plus user agent. The default window is 7-day click and 1-day view."
+    ],
+    "loss": [
+     "换浏览器、cookie 过期、标识值有误时，事件到了但归不到广告上。",
+     "After a browser switch, a cookie expiry or a wrong identifier value, the event arrives but cannot be credited to an ad."
+    ]
+   },
+   {
+    "t": [
+     "去重",
+     "Deduplicate"
+    ],
+    "d": [
+     "像素和 Events API 发同一事件时，靠相同的事件名和 event_id 在 48 小时内合并为一次。",
+     "When the pixel and the Events API send the same event, the same event name and event_id within 48 hours merge them into one."
+    ],
+    "loss": [
+     "event_id 缺失或两边不一致时，同一次行为被记两次。",
+     "With a missing or mismatched event_id, one action is counted twice."
+    ]
+   },
+   {
+    "t": [
+     "训练与出价",
+     "Train and bid"
+    ],
+    "d": [
+     "归因到的转化是预估转化率模型的训练样本。oCPM 的排序值通常写作 出价 × 预估点击率 × 预估转化率。学习期在约 25 个成效或 7 天后趋稳（官方说法），从业者常用每周 50 个转化作为门槛。",
+     "Attributed conversions are the training labels for the predicted conversion rate. The oCPM ranking value is usually written as bid × predicted click rate × predicted conversion rate. The learning phase settles after about 25 results or 7 days (official wording); practitioners commonly use 50 conversions a week as the bar."
+    ],
+    "loss": [
+     "样本少或有假样本时，预估偏差变大，出价要么过低拿不到量，要么过高买错人。",
+     "With few or false labels the prediction is off, and bids are either too low to win volume or too high for the wrong people."
+    ]
+   },
+   {
+    "t": [
+     "价值与受众",
+     "Value and audiences"
+    ],
+    "d": [
+     "按价值优化（VBO）要求连续 7 天内至少 20 个带 value 和 currency 的归因购买。再营销受众和商品广告依赖 content_id 与商品目录一致。自定义事件只能用于报表和受众，不能作为优化目标（二手来源转述 TikTok 2026 年 2 月的帮助页）。",
+     "Value-based optimisation (VBO) requires at least 20 attributed purchases with value and currency in any 7 consecutive days. Retargeting audiences and catalog ads depend on content_id matching the catalog. Custom events can be used for reporting and audiences but not as an optimisation goal (a secondary source citing TikTok's February 2026 help page)."
+    ],
+    "loss": [
+     "缺 value 或 currency 就用不了 VBO；事件语义错了，受众和优化目标一起错。",
+     "Without value or currency VBO is unavailable; when event semantics are wrong, both audiences and the optimisation goal are wrong."
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "signal": [
+     "深层事件（InitiateCheckout、Purchase）",
+     "Deep-funnel events (InitiateCheckout, Purchase)"
+    ],
+    "use": [
+     "优化目标和训练样本",
+     "Optimisation goal and training labels"
+    ],
+    "defect": [
+     "Shopify 结账域在浏览器端没有 TikTok",
+     "No TikTok in the browser on the Shopify checkout domain"
+    ],
+    "sites": "Gymshark, Fashion Nova",
+    "effect": [
+     "如果服务端也没有补发，就无法按购买优化，也用不了 VBO。两站都有服务端通道，需先核实。",
+     "If no server path covers it, Purchase optimisation and VBO are impossible. Both sites have a server path, so verify first."
+    ],
+    "ev": [
+     "N",
+     "I"
+    ]
+   },
+   {
+    "signal": [
+     "事件量",
+     "Event volume"
+    ],
+    "use": [
+     "学习期能否通过，预估是否稳定",
+     "Passing the learning phase and stabilising predictions"
+    ],
+    "defect": [
+     "同意时序丢 ViewContent；不点同意像素不加载",
+     "ViewContent lost to consent timing; no pixel until a consent click"
+    ],
+    "sites": "Gymshark, Samsung",
+    "effect": [
+     "以浏览商品为目标的广告组样本变少，商品浏览受众变小。对按购买优化的广告组没有直接影响。",
+     "Fewer labels for ad groups optimising to product views and smaller product-viewer audiences. No direct effect on ad groups optimising to Purchase."
+    ],
+    "ev": [
+     "N",
+     "C",
+     "F"
+    ]
+   },
+   {
+    "signal": [
+     "匹配键",
+     "Match keys"
+    ],
+    "use": [
+     "归因率，以及跨浏览器、跨设备匹配",
+     "Attribution rate and cross-browser, cross-device matching"
+    ],
+    "defect": [
+     "空字符串哈希、占位邮箱、空 identify、未哈希的 cookie",
+     "Empty-string hash, placeholder email, empty identify, unhashed cookie"
+    ],
+    "sites": "Sephora, Gymshark, Crocs",
+    "effect": [
+     "同浏览器的点击后转化仍可靠 ttclid 和 _ttp 归因。换浏览器、cookie 过期、曝光归因这三类转化会丢。所有访客共用的常量哈希不是可用的匹配键。",
+     "Click-through conversions in the same browser still match on ttclid and _ttp. Conversions after a browser switch or cookie expiry, and view-through conversions, are lost. A constant hash shared by all visitors is not a usable key."
+    ],
+    "ev": [
+     "N",
+     "C",
+     "F"
+    ]
+   },
+   {
+    "signal": [
+     "event_id",
+     "event_id"
+    ],
+    "use": [
+     "浏览器与服务端事件去重",
+     "Deduplicating browser and server events"
+    ],
+    "defect": [
+     "浏览器事件的 event_id 为空，同时存在服务端通道",
+     "Empty event_id in the browser while a server path exists"
+    ],
+    "sites": "Gymshark, Samsung",
+    "effect": [
+     "两条通道都发的事件被记两次：报表里的转化偏多、成本偏低，模型样本被放大。",
+     "Events sent on both paths are counted twice: reported conversions too high, reported cost too low, and inflated model labels."
+    ],
+    "ev": [
+     "N",
+     "F",
+     "I"
+    ]
+   },
+   {
+    "signal": [
+     "事件语义",
+     "Event semantics"
+    ],
+    "use": [
+     "优化目标和受众的定义",
+     "Definition of optimisation goals and audiences"
+    ],
+    "defect": [
+     "品类浏览记为 Lead；停留信号记为 Download",
+     "Category views sent as Lead; an engagement signal sent as Download"
+    ],
+    "sites": "Sephora, Crocs",
+    "effect": [
+     "任何以该事件为目标的广告组都在学习错误的行为；基于该事件的受众被污染。",
+     "Any ad group optimising to that event learns the wrong behaviour, and audiences built on it are polluted."
+    ],
+    "ev": [
+     "N",
+     "C",
+     "F"
+    ]
+   },
+   {
+    "signal": [
+     "value 和 currency",
+     "value and currency"
+    ],
+    "use": [
+     "VBO 和 ROAS 报表",
+     "VBO and ROAS reporting"
+    ],
+    "defect": [
+     "AddToCart 没有 currency；Pageview 带 value；Lead 金额为 0",
+     "AddToCart without currency; Pageview with value; Lead with zero value"
+    ],
+    "sites": "Sephora",
+    "effect": [
+     "这些事件的金额报表不可用。VBO 本身取决于 Purchase，本次没有测到。",
+     "Value reporting on these events is unusable. VBO itself depends on Purchase, which this study did not observe."
+    ],
+    "ev": [
+     "N",
+     "C"
+    ]
+   },
+   {
+    "signal": [
+     "content_id 层级",
+     "content_id level"
+    ],
+    "use": [
+     "商品目录匹配（商品广告、动态再营销）",
+     "Catalog matching (catalog ads, dynamic retargeting)"
+    ],
+    "defect": [
+     "ViewContent 用商品 id，AddToCart 用变体 id",
+     "Product id on ViewContent, variant id on AddToCart"
+    ],
+    "sites": "Gymshark",
+    "effect": [
+     "两个事件中至少有一个与商品目录的 id 层级不一致，匹配率下降。",
+     "At least one of the two events does not match the catalog's id level, lowering the match rate."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   {
+    "signal": [
+     "隐私标记（LDU、同意模式）",
+     "Privacy flags (LDU, consent mode)"
+    ],
+    "use": [
+     "对已退出的用户，事件能否用于定向和优化",
+     "Whether events from opted-out users may be used for targeting and optimisation"
+    ],
+    "defect": [
+     "LDU 传给了 Meta，TikTok 没有；没有站点使用像素的同意模式",
+     "LDU passed to Meta but not TikTok; no site uses the pixel's consent mode"
+    ],
+    "sites": "Sephora, Crocs, Gymshark, Samsung",
+    "effect": [
+     "两种结果：广告主承担合规风险，或者用整体拦截的方式处理，丢掉的信号比必要的多。",
+     "Two outcomes: the advertiser carries compliance risk, or it blocks the tag outright and loses more signal than necessary."
+    ],
+    "ev": [
+     "F",
+     "N"
+    ]
+   }
+  ],
+  "notes": [
+   [
+    "越靠近购买的事件越重要：购买是优化的训练样本，浏览和加购主要用于受众，以及在购买量不足时作为替代目标。",
+    "Events closer to purchase matter most: purchases are the training labels, while views and add-to-carts mainly feed audiences and serve as fallback goals when purchase volume is short."
+   ],
+   [
+    "公开研究指出，迟到或未观察到的转化在训练时被当作未转化，会让预估转化率系统性偏低。对单个广告主来说，这意味着同样的出价拿到的量更少。",
+    "Public research shows that late or unobserved conversions are treated as non-conversions in training, which biases predicted conversion rate downward. For an advertiser this means less delivery at the same bid."
+   ],
+   [
+    "TikTok 广告点击默认在应用内浏览器打开。浏览器插件类广告拦截器在那里不生效，但 iOS 的 cookie 限制生效（脚本写入的 cookie 最长 7 天）。用户转到 Safari 或 Chrome 完成购买时，cookie 和 ttclid 都不会跟过去，只能靠邮箱、手机号或 external_id 匹配。",
+    "TikTok ad clicks open in the in-app browser by default. Extension-based ad blockers do not run there, but iOS cookie limits do (script-set cookies last at most 7 days). When the shopper moves to Safari or Chrome to finish the purchase, neither the cookie nor the ttclid follows, and only email, phone or external_id can match."
+   ]
+  ]
+ },
+ "server": {
+  "intro": [
+   "浏览器看不到服务器发给 TikTok 的请求，所以 Events API 是否接入只能从旁证推断。下表列出每个站点的旁证、判断等级，以及这一判断对前面结论的影响。等级全部属于推断。",
+   "The browser cannot see what a server sends to TikTok, so whether the Events API is connected can only be inferred from indirect evidence. The table lists that evidence per site, the confidence level, and what it changes in the earlier findings. Every level is an inference."
+  ],
+  "levels": {
+   "strong": [
+    "证据强",
+    "Strong evidence"
+   ],
+   "likely": [
+    "较可能",
+    "Likely"
+   ],
+   "possible": [
+    "有迹象",
+    "Some indication"
+   ],
+   "unknown": [
+    "无法判断",
+    "Cannot tell"
+   ]
+  },
+  "rows": [
+   {
+    "site": "gymshark",
+    "level": "strong",
+    "ev": [
+     "N",
+     "T",
+     "I"
+    ],
+    "infra": [
+     "mParticle，经自有域名 mp.gymshark.com 收集（57 次请求，116 个事件）",
+     "mParticle, collected through the first-party domain mp.gymshark.com (57 requests, 116 events)"
+    ],
+    "evidence": [
+     "71 个事件带有 TikTok.URL 和 TikTok.Referrer 标记，其中 22 个带 TikTok.Callback（即 ttclid）。mParticle 官方文档写明，这三个标记正是它向 TikTok Events API 转发时使用的字段。事件含商品浏览 6 次、加购 1 次。",
+     "71 events carry the TikTok.URL and TikTok.Referrer flags, 22 of them also TikTok.Callback (the ttclid). mParticle's documentation states these three flags are the fields its TikTok Events API integration forwards. The events include six product views and one add-to-cart."
+    ],
+    "change": [
+     "商品页 ViewContent 的时序丢失和结账域缺口，可能已由服务端补上。风险转为三点：浏览器事件 event_id 为空，而 mParticle 用自己的消息 id 作 event_id，两边无法按 id 去重；批次里没有用户标识，也没有 _ttp；ttclid 只在 71 个事件中的 22 个上。",
+     "The ViewContent timing loss and the checkout gap may already be covered server-side. The risk becomes threefold: the browser event_id is empty while mParticle uses its own message id as event_id, so the two cannot deduplicate by id; the batches carry no user identities and no _ttp; ttclid is on only 22 of 71 events."
+    ],
+    "check": [
+     "事件管理工具中按来源（浏览器、服务器）拆分 ViewContent、AddToCart、Purchase，并查看去重率和服务端事件的匹配键覆盖率。",
+     "In Events Manager, split ViewContent, AddToCart and Purchase by source (browser, server) and check the dedup rate and match-key coverage on server events."
+    ]
+   },
+   {
+    "site": "fashionnova",
+    "level": "strong",
+    "ev": [
+     "N",
+     "T",
+     "I"
+    ],
+    "infra": [
+     "EdgeTag（Blotout），自有域名 ldpsh.fashionnova.com（/data 17 次、/tag 12 次、/init 8 次、/consent 4 次）",
+     "EdgeTag (Blotout) on the first-party domain ldpsh.fashionnova.com (/data 17, /tag 12, /init 8, /consent 4 calls)"
+    ],
+    "evidence": [
+     "端点配置中列有 tiktok；浏览器像素和该端点使用同一个 event_id。TikTok 帮助中心有 Blotout 接入指南，说明它同时支持像素和 Events API，并代广告主加载像素。",
+     "The endpoint's config lists tiktok as a provider, and the browser pixel and the endpoint share one event_id. TikTok's help centre has a Blotout guide stating it supports both the pixel and the Events API and loads the pixel on the advertiser's behalf."
+    ],
+    "change": [
+     "结账页的缺口可能由 EdgeTag 的 Shopify 应用在服务端补发，结账时填的邮箱也可能在服务端进入匹配。浏览器端看到的“结账无 TikTok”需要降级为待核实。",
+     "The checkout gap may be covered server-side by EdgeTag's Shopify app, and the email typed at checkout may reach matching server-side. The browser finding of no TikTok at checkout is downgraded to needs verification."
+    ],
+    "check": [
+     "事件管理工具中确认 InitiateCheckout 和 Purchase 是否来自服务器，以及服务端 Purchase 是否带邮箱和 ttclid。",
+     "In Events Manager, confirm whether InitiateCheckout and Purchase arrive from the server and whether server Purchase events carry email and ttclid."
+    ]
+   },
+   {
+    "site": "crocs",
+    "level": "likely",
+    "ev": [
+     "N",
+     "T",
+     "I"
+    ],
+    "infra": [
+     "Tealium iQ 加 Tealium Collect",
+     "Tealium iQ plus Tealium Collect"
+    ],
+    "evidence": [
+     "发往 Tealium 的数据层带有 tiktok_event_id_Pageview_516、tiktok_event_id_ViewContent_516、tiktok_event_id_Search_516。Tealium 官方文档写明，它的 TikTok Events 连接器正是按这个命名读取 event_id 用于去重。",
+     "The data layer sent to Tealium carries tiktok_event_id_Pageview_516, tiktok_event_id_ViewContent_516 and tiktok_event_id_Search_516. Tealium's documentation states its TikTok Events connector reads event ids under exactly this naming for deduplication."
+    ],
+    "change": [
+     "浏览器 identify 为空的影响变小：已登录用户的邮箱可能由服务端发送。匿名访客仍然没有 external_id。",
+     "The empty browser identify matters less: email for logged-in users may be sent server-side. Anonymous visitors still have no external_id."
+    ],
+    "check": [
+     "确认 EventStream 中 TikTok 连接器是否启用，以及事件管理工具中的去重率。",
+     "Confirm whether the TikTok connector is active in EventStream, and the dedup rate in Events Manager."
+    ]
+   },
+   {
+    "site": "samsung",
+    "level": "likely",
+    "ev": [
+     "N",
+     "I"
+    ],
+    "infra": [
+     "Tealium Collect 加 EventStream；Meta 转化 API 网关部署在自有域名 fbcapig2.mkt.samsung.com",
+     "Tealium Collect plus EventStream; a Meta Conversions API Gateway on the first-party domain fbcapig2.mkt.samsung.com"
+    ],
+    "evidence": [
+     "发往 Tealium 的数据带有 cp.ttclid、cp._ttp、es_tiktok_content_type、tiktok_product_price 和 es_view_item。",
+     "Data sent to Tealium carries cp.ttclid, cp._ttp, es_tiktok_content_type, tiktok_product_price and es_view_item."
+    ],
+    "change": [
+     "商品页“TikTok 落后于 Meta”很可能只是浏览器端的现象。风险是 Pageview 两边都发且浏览器端没有 event_id；另外浏览器像素规则在 2026-12-31 到期后，_ttp 不再写入，服务端事件会少一个匹配键。",
+     "TikTok trailing Meta on the product page is probably a browser-only view. The risks are that Pageview is sent on both paths with no browser event_id, and that once the browser pixel rule expires on 2026-12-31 the _ttp cookie is no longer written, removing one match key from server events."
+    ],
+    "check": [
+     "确认 EventStream 是否送达 ViewContent，以及是否带 ttclid 和 _ttp。",
+     "Confirm that EventStream delivers ViewContent and that it carries ttclid and _ttp."
+    ]
+   },
+   {
+    "site": "statefarm",
+    "level": "possible",
+    "ev": [
+     "N",
+     "I"
+    ],
+    "infra": [
+     "服务端 GTM，自有域名 sst.statefarm.com（8 次请求）",
+     "Server-side GTM on the first-party domain sst.statefarm.com (8 requests)"
+    ],
+    "evidence": [
+     "请求走 Google 的采集格式，没有看到 TikTok 专用字段。",
+     "Requests use Google's collection format; no TikTok-specific field was seen."
+    ],
+    "change": [
+     "报价流程的事件可能从服务端发送。浏览器端只有 Pageview 不能说明没有业务事件。",
+     "Quote-flow events may be sent server-side. Pageview-only in the browser does not prove there are no business events."
+    ],
+    "check": [
+     "向客户确认服务端容器里是否有 TikTok 标签。",
+     "Ask the account whether the server container has a TikTok tag."
+    ]
+   },
+   {
+    "site": "sephora",
+    "level": "possible",
+    "ev": [
+     "C",
+     "I"
+    ],
+    "infra": [
+     "没有看到自有采集端点",
+     "No first-party collection endpoint seen"
+    ],
+    "evidence": [
+     "TikTok、Meta、Pinterest 共用同一个 event_id。这是去重的前提，但也可能只是共用数据层里的同一个 id。",
+     "TikTok, Meta and Pinterest share one event_id. That is a prerequisite for deduplication, but may simply reflect one shared data-layer id."
+    ],
+    "change": [
+     "不改变前面的结论。",
+     "No change to the earlier findings."
+    ],
+    "check": [
+     "事件管理工具中查看是否有服务器来源的事件。",
+     "Check Events Manager for server-sourced events."
+    ]
+   },
+   {
+    "site": "nike",
+    "level": "possible",
+    "ev": [
+     "N",
+     "I"
+    ],
+    "infra": [
+     "服务端 GTM 格式的自有端点 collect.nike.com",
+     "First-party endpoint collect.nike.com in server-side GTM format"
+    ],
+    "evidence": [
+     "ViewContent 带 uuid 格式的 event_id。 自有端点的请求走 Google 的采集格式，没有核对到 TikTok 专用字段。",
+     "ViewContent carries a uuid event_id. Requests to the first-party endpoint use Google's collection format; no TikTok-specific field was identified."
+    ],
+    "change": [
+     "不改变前面的结论。",
+     "No change to the earlier findings."
+    ],
+    "check": [
+     "同上。",
+     "As above."
+    ]
+   },
+   {
+    "site": "ulta",
+    "level": "unknown",
+    "ev": [
+     "N"
+    ],
+    "infra": [
+     "GTM 加 Tealium",
+     "GTM plus Tealium"
+    ],
+    "evidence": [
+     "只看到 Pageview，没有可用的旁证。",
+     "Only Pageview seen; no usable indirect evidence."
+    ],
+    "change": [
+     "无。",
+     "None."
+    ],
+    "check": [
+     "补测商品页及之后的步骤。",
+     "Test the product page and later steps."
+    ]
+   },
+   {
+    "site": "att",
+    "level": "possible",
+    "ev": [
+     "N",
+     "I"
+    ],
+    "infra": [
+     "自有采集端点 www.att.com/ssaf/ssafc/v1/controllerdata",
+     "First-party collection endpoint www.att.com/ssaf/ssafc/v1/controllerdata"
+    ],
+    "evidence": [
+     "该端点的数据结构里有 ttclid 和 _ttp 字段，与 gclid、fbclid、msclkid、ScCid 并列。本次两个字段都是空的，尽管落地 URL 带了 ttclid。",
+     "The endpoint's data structure has ttclid and _ttp fields beside gclid, fbclid, msclkid and ScCid. Both were empty in this capture even though the landing URL carried a ttclid."
+    ],
+    "change": [
+     "AT&T 没有网页像素，但为 TikTok 的点击 ID 预留了字段，纯服务端接入是可能的。如果确实如此，服务端事件既没有点击 ID 也没有 cookie，匹配会很弱。",
+     "AT&T has no web pixel but reserves fields for TikTok's click id, so a server-only setup is plausible. If so, its server events carry neither click id nor cookie and would match poorly."
+    ],
+    "check": [
+     "向客户确认是否有 Events API 接入，以及这两个字段为何为空。",
+     "Ask the account whether an Events API connection exists and why the two fields are empty."
+    ]
+   },
+   {
+    "site": "verizon",
+    "level": "unknown",
+    "ev": [
+     "N"
+    ],
+    "infra": [
+     "没有看到 TikTok 相关字段",
+     "No TikTok-related field seen"
+    ],
+    "evidence": [
+     "抓到的请求载荷中没有 ttclid 或 _ttp 字段。Liberty Mutual 和 Uber 也是如此；Uber 页面上有一个空的 ttq 对象。",
+     "No ttclid or _ttp field in the captured payloads. The same holds for Liberty Mutual and Uber; Uber's page has an empty ttq object."
+    ],
+    "change": [
+     "无法区分纯服务端接入和没有接入。",
+     "Server-only and not connected cannot be told apart."
+    ],
+    "check": [
+     "客户团队逐一确认。",
+     "Account teams to confirm one by one."
+    ]
+   }
+  ],
+  "notes": [
+   [
+    "有服务端通道不等于可以不要像素。_ttp cookie 由像素写入，ttclid 也由像素保存；没有像素时，服务端事件只能靠邮箱、手机号或 IP 加 UA 匹配。",
+    "A server path does not make the pixel redundant. The pixel writes the _ttp cookie and stores the ttclid; without it, server events can match only on email, phone or IP plus user agent."
+   ],
+   [
+    "去重规则：同一事件名加同一 event_id，48 小时内只算一次；5 分钟内到达的重复事件会合并补全字段。两条通道发不同事件时不需要去重。",
+    "Dedup rule: the same event name and event_id count once within 48 hours; a duplicate arriving within 5 minutes is merged to fill in fields. No dedup is needed when the two paths send different events."
+   ],
+   [
+    "各中间件的 event_id 来源不同：Tealium 按 tiktok_event_id_事件名_标签编号 的命名从数据层取；mParticle 默认用自己的消息 id。后者不会自动与浏览器像素的 event_id 一致。",
+    "Middleware differs in where event_id comes from: Tealium reads it from the data layer under the tiktok_event_id_EVENT_TAGUID naming; mParticle defaults to its own message id, which does not automatically equal the browser pixel's event_id."
+   ]
+  ]
+ }
+}

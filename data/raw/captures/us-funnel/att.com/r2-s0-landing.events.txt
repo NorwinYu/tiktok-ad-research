@@ -1,0 +1,35 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/att.com/r2-s0-landing.har  entries=317  landing=https://www.att.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:36:22.288 google_ads page_view                    None                   200 None                        | 
+16:36:22.289 snap       PAGE_VIEW                    4dbb00a6-3fa0-46e7-ad5… 200 40798356262298758341597229…  | 
+16:36:22.289 pinterest  pagevisit                    2617006558156          200 None                        | 
+16:36:22.289 pinterest  pagevisit                    2612771419701          200 None                        | 
+16:36:22.289 snap       PAGE_VIEW                    1c65aa6b-bc1a-414a-9ef… 200 40798356262298758341597229…  | 
+16:36:22.289 snap       PAGE_VIEW                    94d83373-73a7-4d9a-872… 200 40798356262298758341597229…  | 
+16:36:22.289 reddit     PageVisit                    t2_3hc2ryxv            200 40798356262298758341597229…  | {"m.conversionId": "40798356262298758341597229194759497358"}
+16:36:22.289 reddit     PageVisit                    a2_f6y1q8tou1cf        200 40798356262298758341597229…  | {"m.conversionId": "40798356262298758341597229194759497358"}
+16:36:34.030 floodlight None/None                    None                     0 None                        | 
+16:36:34.039 google_ads page_view                    DC-6100125             200 None                        | 
+16:36:37.310 google_ads page_view                    DC-6143919             200 None                        | 
+16:36:42.860 google_ads gtag.config                  1049001539             200 None                        | {"data": "event=gtag.config"}
+16:36:42.870 google_ads page_view                    AW-1049001539          200 None                        | 
+16:36:42.871 google_ads page_view                    1049001539             200 GG_1253597801.1797957403    | {"label": "uugACOLugdQDEMP8mfQD", "data": "event=gtag.config", "ecsid": "1590160023.1797957403"}
+16:36:42.872 google_ads conversion                   1049001539             200 GG_359589291.1797957403     | {"label": "JsbSCKHm2_0BEMP8mfQD", "data": "event=conversion;loggedIn=(not set);customerType=;pageType-hit=Sale…
+16:36:44.007 google_ads page_view                    1049001539               0 None                        | {"label": "uugACOLugdQDEMP8mfQD", "data": "event=gtag.config", "ecsid": "1590160023.1797957403"}
+16:36:44.012 google_ads conversion                   1049001539               0 None                        | {"label": "JsbSCKHm2_0BEMP8mfQD", "data": "event=conversion;loggedIn=(not set);customerType=;pageType-hit=Sale…
+16:36:45.066 google_ads gtag.config                  1036745755             200 None                        | {"data": "event=gtag.config"}
+16:36:45.070 google_ads page_view                    AW-1036745755          200 None                        | 
+16:36:45.222 meta       PageView                     263973384029222        200 40798356262298758341597229… ["ud[external_id]"] | {"cd[customerType]": "CONS", "cd[flowCode]": "DSUNK", "cd[language]": "", "cd[liabilitytype]": "CONS", "cd[fri…
+16:36:46.731 microsoft  pageLoad                     18003891               204 None                        | 
+16:36:46.732 microsoft  page_view                    18003891               204 None                        | {"ec": "DSUNK---", "el": "UF Home Pg"}
+16:36:51.721 meta       PageView                     427667220899227        200 40798356262298758341597229… ["ud[external_id]"] | {"cd[customerType]": "CONS", "cd[flowCode]": "DSUNK", "cd[language]": "", "cd[liabilitytype]": "CONS", "cd[fri…
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 23, 'amazon_ads': 2, 'snap': 3, 'pinterest': 2, 'reddit': 2, 'ttd': 6, 'floodlight': 9, 'meta': 2, 'microsoft': 2}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/att.com/r2-s0-landing.events.json

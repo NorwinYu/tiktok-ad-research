@@ -1,0 +1,1785 @@
+[
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:08.511",
+  "status": 0,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.704",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.709",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.716",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&ae=g&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&en=page_view&dl=https%3A%2F%2Fwww.statefarm.com%2Finsur",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.733",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1054996086/?random=1798037715725&cv=11&fst=1798037715725&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.733",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1054996086/?random=1798037715725&cv=11&fst=1798037715725&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.734",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-1054996086&en=page_view&dl=https%3A%2F%2Fwww.statefar",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.751",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16704690769/?random=1798037715744&cv=11&fst=1798037715744&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.751",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16704690769/?random=1798037715744&cv=11&fst=1798037715744&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.752",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-16704690769&en=page_view&dl=https%3A%2F%2Fwww.statefa",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.768",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/473928795/?random=1798037715763&cv=11&fst=1798037715763&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.768",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/473928795/?random=1798037715763&cv=11&fst=1798037715763&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.770",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-473928795&en=page_view&dl=https%3A%2F%2Fwww.statefarm",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.786",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/863397898/?random=1798037715780&cv=11&fst=1798037715780&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.786",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/863397898/?random=1798037715780&cv=11&fst=1798037715780&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.787",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-863397898&en=page_view&dl=https%3A%2F%2Fwww.statefarm",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.805",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10985678050/?random=1798037715799&cv=11&fst=1798037715799&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.805",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/10985678050/?random=1798037715799&cv=11&fst=1798037715799&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.807",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-10985678050&en=page_view&dl=https%3A%2F%2Fwww.statefa",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.823",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/978444974/?random=1798037715817&cv=11&fst=1798037715817&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.823",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/978444974/?random=1798037715817&cv=11&fst=1798037715817&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.826",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-978444974&en=page_view&dl=https%3A%2F%2Fwww.statefarm",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4520290",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.839",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=DC-4520290&en=page_view&dl=https%3A%2F%2Fwww.statefarm.co",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.854",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1042761797/?random=1798037715848&cv=11&fst=1798037715848&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20oz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.854",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1042761797/?random=1798037715848&cv=11&fst=1798037715848&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20ozb849799669zd849799669xecxf1&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.856",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-1042761797&en=page_view&dl=https%3A%2F%2Fwww.statefarm",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11227412",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.870",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=DC-11227412&en=page_view&dl=https%3A%2F%2Fwww.statefarm.c",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.885",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1026860104/?random=1798037715879&cv=11&fst=1798037715879&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20oz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.885",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1026860104/?random=1798037715879&cv=11&fst=1798037715879&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20ozb849799669zd849799669xecxf1&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.887",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-1026860104&en=page_view&dl=https%3A%2F%2Fwww.statefar",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.903",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11248472729/?random=1798037715898&cv=11&fst=1798037715898&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.903",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11248472729/?random=1798037715898&cv=11&fst=1798037715898&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.905",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-11248472729&en=page_view&dl=https%3A%2F%2Fwww.statefa",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.920",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11220053904/?random=1798037715915&cv=11&fst=1798037715915&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.921",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11220053904/?random=1798037715915&cv=11&fst=1798037715915&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.924",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16907958140/?random=1798037715921&cv=11&fst=1798037715921&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.924",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16907958140/?random=1798037715921&cv=11&fst=1798037715921&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.927",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-11220053904&en=page_view&dl=https%3A%2F%2Fwww.statefar",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.943",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/897895752/?random=1798037715937&cv=11&fst=1798037715937&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101168021za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.943",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/897895752/?random=1798037715937&cv=11&fst=1798037715937&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101168021za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.946",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-897895752&en=page_view&dl=https%3A%2F%2Fwww.statefarm.",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.962",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1038041437/?random=1798037715956&cv=11&fst=1798037715956&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:15.962",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1038041437/?random=1798037715956&cv=11&fst=1798037715956&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437za20ozb849799669zd849799669xe",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.964",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=AW-1038041437&en=page_view&dl=https%3A%2F%2Fwww.statefar",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "Auto_LP_Stand_Organic",
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.985",
+  "status": 200,
+  "url": "https://sst.statefarm.com/g/collect?v=2&tid=G-3WRNTYXP84&gtm=45je6cg1h1v9178161793z8849799669za20gzb849799669zd849799669xf1&_p=1798037709337&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1982096703&_eu=EAAAAGQ&_f",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:15.992",
+  "status": 200,
+  "url": "https://sst.statefarm.com/g/collect?v=2&tid=G-3WRNTYXP84&gtm=45je6cg1h1v9178161793z8849799669za20gzb849799669zd849799669xf1&_p=1798037709337&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1982096703&_eu=EAAAAGQ&_f",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11264551",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.008",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=898692588.1798037655&dt=Car%20Insurance%20%7C%20Free%20Auto%20Insurance%20Quote&tid=DC-11264551&en=page_view&dl=https%3A%2F%2Fwww.statefarm.c",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_36kqcuu7",
+  "event_id": "03a6960266d3ef2b2e94512150b55ef2ee12cc89066063bbea11aca593a3f826",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "03a6960266d3ef2b2e94512150b55ef2ee12cc89066063bbea11aca593a3f826"
+  },
+  "flags": [],
+  "time": "14:55:16.031",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_36kqcuu7&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "473928795",
+  "event_id": "GG_830701750.1798037716",
+  "user_keys": [
+   "em"
+  ],
+  "click_id": null,
+  "params": {
+   "label": "s_cJCK33iqMZENuo_uEB",
+   "value": "0",
+   "em": "tv.1",
+   "ecsid": "12993353.1798037716"
+  },
+  "flags": [],
+  "time": "14:55:16.046",
+  "status": 200,
+  "url": "https://www.googleadservices.com/pagead/conversion/473928795/?random=1798037716042&cv=11&fst=1798037716042&fmt=7&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1h1v9196257029z89283925664za20gzb849",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.049",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=11264551;type=auto_001;cat=auto_00h;rcb=3;ord=8974165304814;npa=0;auiddc=898692588.1798037655;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_t",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.051",
+  "status": 200,
+  "url": "https://11264551.fls.doubleclick.net/activityi;src=11264551;type=auto_001;cat=auto_00h;rcb=3;ord=8974165304814;npa=0;auiddc=898692588.1798037655;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noa",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": "PAGE_VIEW",
+  "account": "2f0ca4be-e310-4347-a688-421e70cfc0e5",
+  "event_id": "@-490e5431-9d85-4774-baad-961822804bcb",
+  "user_keys": [
+   "u_c1",
+   "u_sclid",
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.052",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p?pid=2f0ca4be-e310-4347-a688-421e70cfc0e5&ev=PAGE_VIEW&intg=gtm&pids=2f0ca4be-e310-4347-a688-421e70cfc0e5&u_c1=72c8370d-c946-42ae-bd4b-2e28bab4dea6&cdid=%40-490e5431-9d85-4774",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1936962093151750",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.076",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=1936962093151750&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=&if=false&ts=1798037716072&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=77852&aems=0%3B0&fbp=fb.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "528857779805042",
+  "event_id": "5931848496486.715",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.107",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=528857779805042&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=&if=false&ts=1798037716106&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=77852&aems=0%3B0&fbp=fb.1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.109",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=ijc4snf&cookie_sync=1&upv=3.0.0&upid=9nilek2&ref=https%3A%2F%2Fwww.statefarm.com%2Finsurance%2Fauto",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798037716117-7956571385814-D71VDJJC77U0RAFV66Q0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:55:16.117Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/insurance/auto",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP-D71VDJJC77U0RAFV66Q0",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-yG1iP.1.0::dd08e6d8-fee0-11f1-9cce-ced499c703bc-D71VDJJC77U0RAFV66Q0",
+    "variation_id": "default",
+    "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+    "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1798037680980",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 4100,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 900
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 400
+       },
+       {
+        "id": 6,
+        "d": 1300
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 1800
+       },
+       {
+        "id": 22,
+        "d": 500
+       },
+       {
+        "id": 3,
+        "d": 2300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.27528.35133::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:55:16.118",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798037716346-4325608898995",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:55:16.346Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/insurance/auto",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-yG1iP.1.0::dd08e6d8-fee0-11f1-9cce-ced499c703bc",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+      "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 700
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.27528.35133::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/sf-logo-for-rich-links.jpg\",\"og:title\":\"Car Insurance | Free Auto Insurance Quote\",\"og:site_name\":\"State Farm\",\"og:type\":\"website\",\"og:description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"twitter:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/SF_Logo_Red_Standard_Horzintal.png\",\"twitter:card\":\"summary_large_image\",\"twitter:title\":\"Car Insurance | Free Auto Insurance Quote\",\"twitter:description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"twitter:site\":\"@@StateFarm\"}",
+     "microdata": "[{\"dimensions\":{\"h\":24,\"w\":360},\"properties\":{},\"subscopes\":[{\"dimensions\":{\"h\":24,\"w\":92},\"properties\":{\"item\":\"/insurance\",\"name\":\"Insurance\",\"position\":\"1\"},\"subscopes\":[],\"type\":\"https://schema.org/ListItem\"},{\"dimensions\":{\"h\":0,\"w\":0},\"properties\":{\"item\":\"\",\"name\":\"Auto Insurance\",\"position\":\"2\"},\"subscopes\":[],\"type\":\"https://schema.org/ListItem\"}],\"type\":\"https://schema.org/BreadcrumbList\"}]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"url\":\"https://www.statefarm.com/insurance/auto\",\"name\":\"Car Insurance | Free Auto Insurance Quote\",\"description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"inLanguage\":\"en\",\"isPartOf\":{\"@type\":\"WebSite\",\"url\":\"https://www.statefarm.com\",\"name\":\"State Farm\"},\"provider\":{\"@type\":\"Organization\",\"name\":\"State Farm\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://static1.st8fm.com/en_US/dxl-1x/prod/css/images/header/state-farm-logo-4.svg\"},\"telephone\":\"+1-800-782-8332\"},\"mainEntity\":{\"@type\":\"Service\",\"name\":\"Car Insurance\",\"alternateName\":[\"Auto Insurance\",\"Vehicle Insurance\",\"Motor Vehicle Insurance\",\"Automobile Insurance\"],\"description\":\"Comprehensive auto insurance coverage with options including liability, comprehensive, collision, and uninsured/underinsured motorist coverage.\",\"provider\":{\"@type\":\"Organization\",\"name\":\"State Farm\",\"url\":\"https://www.statefarm.com\"},\"serviceType\":\"Auto Insurance\",\"category\":\"Auto Insurance\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"},\"offers\":{\"@type\":\"Offer\",\"name\":\"Auto Insurance Quote\",\"description\":\"Get an affordable car insurance quote with potential savings of up to $740 on average when switching to State Farm.\",\"availability\":\"InStock\",\"validFrom\":\"2026-01-01\",\"priceCurrency\":\"USD\",\"priceSpecification\":{\"@type\":\"PriceSpecification\",\"priceCurrency\":\"USD\",\"description\":\"Pricing varies based on individual factors including location, driving history, vehicle type, and coverage options selected.\",\"availableChannel\":[{\"@type\":\"ServiceChannel\",\"serviceUrl\":\"https://www.statefarm.com/insurance/auto\"},{\"@type\":\"ServiceChannel\",\"serviceLocation\":{\"@type\":\"Place\",\"name\":\"Local State Farm Agents\"}},{\"@type\":\"ServiceChannel\",\"servicePhone\":\"+1-800-782-8332\"}],\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Auto Insurance Coverage Options\",\"itemListElement\":[[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Liability Coverage\",\"description\":\"Coverage for bodily injury and property damage you may cause to others.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Comprehensive Coverage\",\"description\":\"Coverage for damage to your vehicle from incidents other than collision.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Collision Coverage\",\"description\":\"Coverage for damage to your vehicle from collision with another vehicle or object.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Uninsured/Underinsured Motorist Coverage\",\"description\":\"Coverage when you're in an accident with a driver who has no insurance or insufficient coverage.\"}}]]}}},\"image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/team-west/auto-hero_XL.webp\"}},{\"@context\":\"https://schema.org\",\"@type\":\"FinancialProduct\",\"name\":\"Car Insurance\",\"brand\":\"State Farm\"},{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How fast can I get car insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>State Farm may offer fast insurance quotes, but coverage may not begin immediately. The effective date of coverage varies by state. <a href=\\\"/agent/\\\">Ask your agent</a> for more information. For the most accurate quote, you’ll need to know your car’s make, model, mileage, and year. We’ll also need to know a little about you and your driving history.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"How much does car insurance cost per month?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Many factors, such as location, driving history, plus vehicle make and model, along with your choice in coverage, determine how much you’ll pay. <a href=\\\"/agent/\\\">Contact an agent</a> today for more information.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"How much car insurance do I need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>When choosing auto insurance, the amount you need often depends on your coverage preferences and deductible comfort, as state requirements vary and minimums are often low. Consider your specific needs to determine the right coverage for you. This breakdown might help <a href=\\\"/simple-insights/auto-and-vehicles/how-much-car-insurance-do-i-need.html\\\">understand how much car insurance you need</a>.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"Who should I add to my car insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Add all regular drivers to your policy. A regular driver is anyone who drives your vehicle more than once a month in a typical month. This ensures everyone is properly covered if there’s a claim.</p>\\n\\n<p>Regular drivers can include:</p>\\n\\n<span id=\\\"font--bold\\\">Spouses, family members or significant others</span> who regularly drive your car, whether you live together or not.,<span id=\\\"font--bold\\\">Roommates</span> who regularly drive your vehicle, even if they have their own insurance.,<span id=\\\"font--bold\\\">Teens or college students</span> with a valid license who regularly drive your car, including college students who are away at school but regularly drive your car during breaks.,<span id=\\\"font--bold\\\">Friends or neighbors</span> who regularly drive your car or use it to give you rides to appointments or errands.,<span id=\\\"font--bold\\\">Nannies or babysitters</span> who regularly drive your insured vehicles. These drivers should be added to your policy even if they’re covered under another policy.\\n<p>This is general information to help you know which drivers to add to your policy. It doesn’t change any terms or coverage in your insurance contract. For details, please talk to your <a href=\\\"/agent/\\\">State Farm agent</a> and review your policy.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"Who requires high-risk auto insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Your driving record determines whether <a href=\\\"/simple-insights/auto-and-vehicles/high-risk-auto-insurance.html\\\">high-risk auto insurance</a> is necessary. You may be considered a high-risk driver if convicted of a DUI or have multiple violations such as speeding tickets. Recent history is the most important factor.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"What are the insurance requirements on a leased car?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>When leasing a car, you typically need liability, collision, and comprehensive coverage. This helps ensure that both you and the leasing company are protected in case of accidents or damage. It’s also important to check the specific requirements of your lease agreement, as they may have additional insurance stipulations to protect the car from property damage, such as collision, and comprehensive coverage.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"Does State Farm offer gap insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>No. <a href=\\\"/simple-insights/auto-and-vehicles/what-is-gap-insurance-and-what-does-it-cover.html\\\">Gap insurance coverage</a> is typically offered by your auto loan provider and covers the difference between what you owe on a car loan and the car’s current market value if it is totaled or stolen.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"What is the cheapest car insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>Price varies depending on your personal insurance needs. However, customers who switched to State Farm saved an average of $740<a href=\\\"#footnote3\\\">3</a> or up to $900<a href=\\\"#footnote3\\\">3</a> by bundling their auto &amp; rental insurance purchases. <a href=\\\"/insurance/auto/coverage-options.html\\\">Explore your coverage options</a>, their potential costs and any potential <a href=\\\"/insurance/auto/discounts.html\\\">discounts available</a>.</p>\\n\"}},{\"@type\":\"Question\",\"name\":\"What's a mutual auto insurance company?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"<p>In a mutual insurance company, like State Farm Mutual Automobile Insurance Company, policyholders are considered members.&nbsp;<a href=\\\"https://www.statefarm.com/simple-insights/insurance/what-is-a-mutual-insurance-company\\\" title=\\\"https://www.statefarm.com/simple-insights/insurance/what-is-a-mutual-insurance-company\\\" aria-label=\\\"https://www.statefarm.com/simple-insights/insurance/what-is-a-mutual-insurance-company\\\">Learn more about mutual insurance companies</a>.</p>\\n\"}}]}]",
+     "meta": "{\"title\":\"Car Insurance | Free Auto Insurance Quote\",\"meta:description\":\"Explore comprehensive auto insurance coverage options from State Farm. Get information on policies, discounts, and how to file a claim.\",\"meta:keywords\":\"car insurance, auto insurance, comprehensive coverage, car insurance quotes\"}"
+    }
+   }
+  },
+  "time": "14:55:16.347",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.568",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Direct",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798037716625-5847039147798",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:55:16.625Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/insurance/auto",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-yG1iP.1.0::dd08e6d8-fee0-11f1-9cce-ced499c703bc",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+      "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 10,
+      "d": 5000
+     },
+     {
+      "id": 12,
+      "d": 0
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.27528.35133::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Direct",
+   "auto_collected_properties": {
+    "page_trigger": "tts-lf-form_visible"
+   }
+  },
+  "time": "14:55:16.626",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.841",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.842",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=PageView&gtmVersion=3.5&ts=1798037716841&eventSource=amzn.js&uuid=65876379-56fd-4f3f-84ae-0f5aad42b4d3&asi=amzn1.1.1798",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.842",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.843",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=SFPageView&gtmVersion=3.5&ts=1798037716842&eventSource=amzn.js&uuid=72098735-22e2-4724-a581-83d284028dd7&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.843",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=SFPageView&gtmVersion=3.5&ts=1798037716842&eventSource=amzn.js&uuid=f93d8971-7833-43de-91f1-f3cddd1946fd&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:16.843",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:18.104",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": [
+   "em"
+  ],
+  "click_id": null,
+  "params": {
+   "label": "s_cJCK33iqMZENuo_uEB",
+   "value": "0",
+   "em": "tv.1",
+   "ecsid": "12993353.1798037716"
+  },
+  "flags": [],
+  "time": "14:55:18.236",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/473928795/?random=97946276&cv=11&fst=1798037716042&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1h1v9196257029z89283925664z",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:18.716",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1054996086/?random=1798037715725&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:18.718",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16704690769/?random=1798037715744&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:18.935",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/863397898/?random=1798037715780&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.338",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/473928795/?random=1798037715763&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "conversion",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": [
+   "em"
+  ],
+  "click_id": null,
+  "params": {
+   "label": "s_cJCK33iqMZENuo_uEB",
+   "value": "0",
+   "em": "tv.1",
+   "ecsid": "12993353.1798037716"
+  },
+  "flags": [],
+  "time": "14:55:19.462",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-conversion/473928795/?random=97946276&cv=11&fst=1798037716042&fmt=8&bg=ffffff&guid=ON&async=1&en=conversion&gtm=45be6cg1h1v9196257029z89283925664za20gzb849799669zd8497",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.534",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/10985678050/?random=1798037715799&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.793",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/978444974/?random=1798037715817&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.794",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1042761797/?random=1798037715848&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20ozb849799669zd849799669x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.796",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1026860104/?random=1798037715879&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20ozb849799669zd849799669x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:19.797",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11248472729/?random=1798037715898&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:20.025",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16907958140/?random=1798037715921&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:55:20.037",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1038041437/?random=1798037715956&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437za20ozb849799669zd8497",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:21.246",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "5477625",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "14:55:22.808",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=5477625&Ver=2&mid=c0371802-686e-486d-93d8-2c8465f356d4&bo=1&sid=e11bf030fee011f19a49b3b4852e7cea&vid=e11c22e0fee011f1bf762be9d961ef32&vids=1&msclkid=N&clxid=N&pi=91863",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:55:32.447",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ }
+]

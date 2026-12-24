@@ -1,0 +1,14 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/r2-s7-checkout-start.har  entries=583  landing=https://www.fashionnova.com/checkouts/cn/hWNKaN0eFrgkvVz0EeOriVlw/en-us?_cs=3.AMPS&_r=AQAB7kufQy9IYiA2Ix2qFMRMJM2_sy2vmS  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:11:53.115 meta       SubscribedButtonClick        935181608215333        200 ob3_plugin-set_653528c5d65… ["ud[external_id]"] | {"cd[buttonFeatures]": "{\"classList\":\"relative btn-primary btn-large\",\"destination\":\"\",\"id\":\"\",\"i…
+16:11:53.115 snap       None                         None                   200 None                       ["u_scsid"] | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'meta': 1, 'snap': 2}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/r2-s7-checkout-start.events.json

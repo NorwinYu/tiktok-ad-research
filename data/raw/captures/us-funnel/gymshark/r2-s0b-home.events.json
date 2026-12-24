@@ -1,0 +1,889 @@
+[
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.209",
+  "status": 304,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.210",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.221",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=1&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Official%20Store%20-%20Gym%20Clothes%20%26%20Workout%20Clothes&en=page_view&dl=https%3A%2F%2Fwww.gym",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:22.230",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/823557903/?random=1797953482227&cv=11&fst=1797953482227&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:22.230",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/823557903/?random=1797953482227&cv=11&fst=1797953482227&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.231",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Official%20Store%20-%20Gym%20Clothes%20%26%20Workout%20Clothes&tid=AW-823557903&dl=https%3A%2F%2Fwww",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:22.237",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/933026149/?random=1797953482235&cv=11&fst=1797953482235&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd7760",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:22.237",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/933026149/?random=1797953482235&cv=11&fst=1797953482235&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r5l1&d",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "AW-933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.238",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Official%20Store%20-%20Gym%20Clothes%20%26%20Workout%20Clothes&tid=AW-933026149&dl=https%3A%2F%2Fww",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.281",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.282",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.287",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 320206052,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 320206052,
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:31:22.287",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A320206052%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=1797953482287&dep=5%2CEVENT_TAGS_ABSEN",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.288",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPU56aG1aRE5tTXpBdFpXSTBOUzAwT0RNNExUbGlORFF0TUdWbE16STBNbUl4T0R",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.307",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Official%20Store%20-%20Gym%20Clothes%20%26%20Workout%20Clothes&en=page_view&dl=https%3A%2F%2Fwww.gym",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.348",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=322177d0-2459-4050-a263-afc95a94dca5&bo=1&evt=consent&src=update&cdb=AQET&asc=G",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.348",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=322177d0-2459-4050-a263-afc95a94dca5&bo=2&evt=consent&src=default&cdb=AQET&asc=G",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.348",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=322177d0-2459-4050-a263-afc95a94dca5&bo=3&evt=consent&src=update&cdb=AQET&asc=G",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:31:22.350",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=322177d0-2459-4050-a263-afc95a94dca5&bo=4&sid=e2357bf0fe1b11f1beb789cf28435e2d&vid=e2359c60fe1b11f1b03773ed4fa04146&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 320206052,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 320206052,
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:31:23.870",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A320206052%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&tid=2618098611272&cb=1797953483870&dep=5%2CEVENT_TAGS_ABSENT&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806739714250,6806724280522,6806725820618,6806738927818,6806743679178,6806732374218,6806764355786,6806754558154,6806740828362,6806760095946"
+  },
+  "flags": [],
+  "time": "15:31:26.132",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797953486129&cv=11&fst=1797953486129&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb7",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806739714250,6806724280522,6806725820618,6806738927818,6806743679178,6806732374218,6806764355786,6806754558154,6806740828362,6806760095946"
+  },
+  "flags": [],
+  "time": "15:31:26.132",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797953486129&cv=11&fst=1797953486129&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item_list",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:26.133",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&auid=1327598295.1797953110&dt=Gymshark%20Official%20Store%20-%20Gym%20Clothes%20%26%20Workout%20Clothes&tid=AW-11110630210&en=view_item_list&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:26.927",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2F",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:26.938",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_av89e34j/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_av89e34j",
+  "event_id": "c91e0a46-6038-4d9a-9924-4c0c20e166a6",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:26.939",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:27.221",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/823557903/?random=1797953482227&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:31:27.223",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/933026149/?random=1797953482235&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:27.637",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:27.896",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:27.897",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797953482210&eventSource=amzn.js&uuid=cc4a4fa4-c994-43de-a5d8-c4c6c42e9f8b&asi=amzn1.1.1797953115000.d97ae",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:27.898",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806739714250,6806724280522,6806725820618,6806738927818,6806743679178,6806732374218,6806764355786,6806754558154,6806740828362,6806760095946"
+  },
+  "flags": [],
+  "time": "15:31:27.990",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797953486129&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1h1v9104319011z877603973za20kzb77603973zd77603973xeaxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:31:28.924",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797953490106-6695904936584-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:31:30.106Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc-C8PM4U59481U83L7JFP0",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-WnRsk.3.0::c26ef76d-fe1c-11f1-9e83-020017063f86-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+    "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797953115885",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 10500,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 200
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 2000
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 1200
+       },
+       {
+        "id": 6,
+        "d": 4500
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 5600
+       },
+       {
+        "id": 22,
+        "d": 800
+       },
+       {
+        "id": 3,
+        "d": 6400
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.362414.374216::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:31:30.106",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797953115882",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797953490317-3471459661011",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:31:30.317Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797953115882",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5PNQCV9JF9J1DEAJEGGJF_.tt.1.1797953115885"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3::DhY9qAlDNJ6slrmy1xnc",
+    "pageview_id": "e2199e5a-fe1b-11f1-ac86-0200172946f3-WnRsk.3.0::c26ef76d-fe1c-11f1-9e83-020017063f86",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 3,
+    "sessions": [
+     {
+      "csid": "1797953115889::UvsgyJsQ98_JvUVWwtOk",
+      "page_csid": "1797953115889::sRx2cCggzBrBMgRsyRbr",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 900,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.362414.374216::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Official Store - Gym Clothes & Workout Clothes\",\"og:description\":\"Unlock your full potential with our game-changing workout clothes. Shop gym clothing for the gym, running & everything in-between. Free delivery on orders over $75.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0098/8822/files/gymshark_social_banner_1200x1200.jpg?v=1549554764\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0098/8822/files/gymshark_social_banner_1200x1200.jpg?v=1549554764\",\"twitter:site\":\"@\",\"twitter:card\":\"summary_large_image\",\"twitter:title\":\"Gymshark Official Store - Gym Clothes & Workout Clothes\",\"twitter:description\":\"Unlock your full potential with our game-changing workout clothes. Shop gym clothing for the gym, running & everything in-between. Free delivery on orders over $75.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://www.gymshark.com\",\"name\":\"Gymshark\"},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Gymshark\",\"url\":\"https://www.gymshark.com\",\"logo\":\"https://images.ctfassets.net/wl6q2in9o7k3/QN3GChnXFjOolrl6zNQBp/2b7eb612eea1364ed6afd9b1e3046ba2/Gymshark_Combi_Logo_Black.png?w=1664&amp;q=85&amp;fm=webp\",\"sameAs\":[\"https://www.facebook.com/Gymshark/\",\"https://twitter.com/Gymshark\",\"https://www.instagram.com/gymshark/\",\"http://www.youtube.com/@gymshark\",\"https://uk.linkedin.com/company/gymshark\",\"https://en.wikipedia.org/wiki/Gymshark\",\"pinterest.co.uk/gymshark\"]}]",
+     "meta": "{\"title\":\"Gymshark Official Store - Gym Clothes & Workout Clothes\",\"meta:description\":\"Unlock your full potential with our game-changing workout clothes. Shop gym clothing for the gym, running & everything in-between. Free delivery on orders over $75.\"}"
+    }
+   }
+  },
+  "time": "15:31:30.318",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

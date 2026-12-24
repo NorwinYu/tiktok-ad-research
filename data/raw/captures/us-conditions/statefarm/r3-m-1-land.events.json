@@ -1,0 +1,2119 @@
+[
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:15.230",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:15.235",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:15.240",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&en=page_view&dl=https%3A",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:18.108",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16704690769/?random=1798037658094&cv=11&fst=1798037658094&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:18.108",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16704690769/?random=1798037658094&cv=11&fst=1798037658094&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:18.110",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-16704690769&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:18.986",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1054996086/?random=1798037658973&cv=11&fst=1798037658973&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:18.986",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1054996086/?random=1798037658973&cv=11&fst=1798037658973&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:18.988",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-1054996086&en=page_vie",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.023",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/863397898/?random=1798037659012&cv=11&fst=1798037659012&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.024",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/863397898/?random=1798037659012&cv=11&fst=1798037659012&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:19.025",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-863397898&en=page_view",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.132",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10985678050/?random=1798037659121&cv=11&fst=1798037659121&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.132",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/10985678050/?random=1798037659121&cv=11&fst=1798037659121&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:19.134",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-10985678050&en=page_v",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.746",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/473928795/?random=1798037659733&cv=11&fst=1798037659733&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:19.746",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/473928795/?random=1798037659733&cv=11&fst=1798037659733&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:19.748",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-473928795&en=page_vie",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4520290",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:21.564",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=DC-4520290&en=page_view&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:21.923",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/978444974/?random=1798037661910&cv=11&fst=1798037661910&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:21.923",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/978444974/?random=1798037661910&cv=11&fst=1798037661910&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:21.925",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-978444974&en=page_view",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:22.112",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1042761797/?random=1798037662100&cv=11&fst=1798037662100&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20oz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:22.112",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1042761797/?random=1798037662100&cv=11&fst=1798037662100&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20ozb849799669zd849799669xecxf1&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:22.114",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-1042761797&en=page_vie",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11227412",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:23.070",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=DC-11227412&en=page_view&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:24.144",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1026860104/?random=1798037664132&cv=11&fst=1798037664132&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20oz",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:24.145",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1026860104/?random=1798037664132&cv=11&fst=1798037664132&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20ozb849799669zd849799669xecxf1&g",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:24.148",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-1026860104&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:24.524",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11248472729/?random=1798037664513&cv=11&fst=1798037664513&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:24.525",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11248472729/?random=1798037664513&cv=11&fst=1798037664513&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:24.527",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-11248472729&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:24.655",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:25.286",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11220053904/?random=1798037665274&cv=11&fst=1798037665274&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:25.286",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11220053904/?random=1798037665274&cv=11&fst=1798037665274&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:25.289",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16907958140/?random=1798037665286&cv=11&fst=1798037665286&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20o",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:25.290",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16907958140/?random=1798037665286&cv=11&fst=1798037665286&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669xecxf1&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.292",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-11220053904&en=page_vi",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": "PAGE_VIEW",
+  "account": "2f0ca4be-e310-4347-a688-421e70cfc0e5",
+  "event_id": "@-bbdf5cea-6eb6-4b9e-a530-64fa41db5ac5",
+  "user_keys": [
+   "u_c1",
+   "u_sclid",
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.855",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p?pid=2f0ca4be-e310-4347-a688-421e70cfc0e5&ev=PAGE_VIEW&intg=gtm&pids=2f0ca4be-e310-4347-a688-421e70cfc0e5&u_c1=72c8370d-c946-42ae-bd4b-2e28bab4dea6&cdid=%40-bbdf5cea-6eb6-4b9e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.944",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.945",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=PageView&gtmVersion=3.5&ts=1798037665944&eventSource=amzn.js&uuid=b392c76c-25e3-4c37-bbc4-065b03a4591b&asi=amzn1.1.1798",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.945",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.945",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=SFPageView&gtmVersion=3.5&ts=1798037665945&eventSource=amzn.js&uuid=325e0124-8397-4322-8e5c-667ab6fd65af&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.946",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=SFPageView&gtmVersion=3.5&ts=1798037665945&eventSource=amzn.js&uuid=853245fa-3e59-45b2-9800-2bbbf0a2633d&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:25.946",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:26.205",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/897895752/?random=1798037666193&cv=11&fst=1798037666193&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101168021za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:26.205",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/897895752/?random=1798037666193&cv=11&fst=1798037666193&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101168021za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:26.208",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-897895752&en=page_view",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:28.111",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=SFPageView&gtmVersion=3.5&ts=1798037665945&eventSource=amzn.js&uuid=325e0124-8397-4322-8e5c-667ab6fd65af&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:28.114",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=SFPageView&gtmVersion=3.5&ts=1798037665945&eventSource=amzn.js&uuid=853245fa-3e59-45b2-9800-2bbbf0a2633d&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:28.131",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=PageView&gtmVersion=3.5&ts=1798037665944&eventSource=amzn.js&uuid=b392c76c-25e3-4c37-bbc4-065b03a4591b&asi=amzn1.1.1798",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:28.861",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1038041437/?random=1798037668848&cv=11&fst=1798037668848&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:28.862",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1038041437/?random=1798037668848&cv=11&fst=1798037668848&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437za20ozb849799669zd849799669xe",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:28.865",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=AW-1038041437&en=page_vie",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "Homepage_LP_Stand_Main",
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:29.619",
+  "status": 200,
+  "url": "https://sst.statefarm.com/g/collect?v=2&tid=G-3WRNTYXP84&gtm=45je6cg1h1v9178161793z8849799669za20gzb849799669zd849799669xf1&_p=1798037638472&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1982096703&_eu=EAAAAGA&_f",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:29.626",
+  "status": 200,
+  "url": "https://sst.statefarm.com/g/collect?v=2&tid=G-3WRNTYXP84&gtm=45je6cg1h1v9178161793z8849799669za20gzb849799669zd849799669xf1&_p=1798037638472&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1982096703&_eu=EAAAAGQ&_f",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11264551",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:30.439",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&auid=898692588.1798037655&dt=State%20Farm%C2%AE%20%7C%20An%20Insurance%20Company%20Valued%20For%20Over%20100%20Years&tid=DC-11264551&en=page_view",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.049",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_36kqcuu7",
+  "event_id": "dfe2b1ac2912077f846ebfc7a24f0f75abe93d5a0e6c98cb5ba92ee9fa7c69de",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "dfe2b1ac2912077f846ebfc7a24f0f75abe93d5a0e6c98cb5ba92ee9fa7c69de"
+  },
+  "flags": [],
+  "time": "14:54:31.229",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_36kqcuu7&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.445",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "MainHomepage",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.445",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=MainHomepage&gtmVersion=3.5&ts=1798037671445&eventSource=amzn.js&uuid=b9204fbf-42ad-4305-85ba-133788606e26&asi=amzn1.1.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "MainHomepage",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.446",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=MainHomepage&gtmVersion=3.5&ts=1798037671445&eventSource=amzn.js&uuid=83c78123-680f-4091-917e-8d319e87b44b&asi=amzn1.1.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.446",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.446",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFMainHomepage",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.446",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=SFMainHomepage&gtmVersion=3.5&ts=1798037671446&eventSource=amzn.js&uuid=d3f38fd1-b097-4f0c-af36-410e2ec900d1&asi=amzn1.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFMainHomepage",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.447",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=SFMainHomepage&gtmVersion=3.5&ts=1798037671446&eventSource=amzn.js&uuid=4f6ed4cd-81bf-41fd-9774-b6a0180e8c78&asi=amzn1.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.454",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=11264551;type=homep0;cat=homep0;rcb=17;ord=7092162434931;npa=0;auiddc=898692588.1798037655;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=K",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.457",
+  "status": 200,
+  "url": "https://11264551.fls.doubleclick.net/activityi;src=11264551;type=homep0;cat=homep0;rcb=17;ord=7092162434931;npa=0;auiddc=898692588.1798037655;uaa=;uab=;uafvl=;uamb=0;uam=;uap=;uapv=;uaw=0;pscdl=noapi;",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": null,
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:31.985",
+  "status": 204,
+  "url": "https://stats.g.doubleclick.net/g/collect?v=2&dma=0&npa=0&gcd=13l3l3l3l1l1&tid=G-3WRNTYXP84&cid=1475540116.1798037670&gtm=45j91e6cg1h1v9178161793z8849799669z99193227662za20gzb849799669zd849799669xf1&t",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:32.022",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=ijc4snf&cookie_sync=1&upv=3.0.0&upid=9nilek2&ref=https%3A%2F%2Fwww.statefarm.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:32.024",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=ijc4snf&cookie_sync=1&upv=3.0.0&upid=7ne9ykh&ref=https%3A%2F%2Fwww.statefarm.com%2F%3Futm_source%3Dtiktok%26utm_medium%3Dpaid_social%26utm_campaign%3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.695",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16704690769/?random=1798037658094&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213758225za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.696",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1054996086/?random=1798037658973&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v899888248za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.696",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/863397898/?random=1798037659012&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v883346223za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.697",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/473928795/?random=1798037659733&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9196257029za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.697",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/10985678050/?random=1798037659121&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9192847189za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.697",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1026860104/?random=1798037664132&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9101167249za20ozb849799669zd849799669x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.920",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1042761797/?random=1798037662100&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9213039540za20ozb849799669zd849799669x",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.920",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/978444974/?random=1798037661910&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v886252758za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:33.921",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11248472729/?random=1798037664513&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9181801948za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:34.026",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:34.028",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:34.344",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16907958140/?random=1798037665286&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1v9164041519za20ozb849799669zd849799669",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1936962093151750",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:35.607",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=1936962093151750&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=&if=false&ts=1798037675602&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=77852&aems=0%3B0&fbp=fb.",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "14:54:35.641",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1038041437/?random=1798037668848&cv=11&fst=1798034400000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1h1z8e_AW-1038041437za20ozb849799669zd8497",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:35.650",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:36.673",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "528857779805042",
+  "event_id": "13095878651533.719",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:54:40.169",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=528857779805042&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=&if=false&ts=1798037680166&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=77852&aems=0%3B0&fbp=fb.1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1798037680988-9065775878358-D71VDJJC77U0RAFV66Q0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:54:40.988Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP-D71VDJJC77U0RAFV66Q0",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-bjOVA.0.0::c33e4c13-fee0-11f1-ad97-b2f3d8746cc0-D71VDJJC77U0RAFV66Q0",
+    "variation_id": "default",
+    "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+    "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1798037680980",
+    "ppf": [],
+    "vids": "77502530,77629963",
+    "inter_id": "1.-50058.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:54:40.989",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798037680985-2877538626863-D71VDJJC77U0RAFV66Q0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:54:40.985Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP-D71VDJJC77U0RAFV66Q0",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-bjOVA.0.0::c33e4c13-fee0-11f1-ad97-b2f3d8746cc0-D71VDJJC77U0RAFV66Q0",
+    "variation_id": "default",
+    "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+    "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1798037680980",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 12200,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 4100
+       },
+       {
+        "id": 18,
+        "d": 100
+       },
+       {
+        "id": 15,
+        "d": 0
+       },
+       {
+        "id": 7,
+        "d": 300
+       },
+       {
+        "id": 6,
+        "d": 2500
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 4500
+       },
+       {
+        "id": 22,
+        "d": 1000
+       },
+       {
+        "id": 3,
+        "d": 5700
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.-50058.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:54:40.989",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798037681196-6753544471815",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:54:41.196Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-bjOVA.0.0::c33e4c13-fee0-11f1-ad97-b2f3d8746cc0",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+      "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 4400
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.-50058.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/sf-logo-for-rich-links.jpg\",\"og:title\":\"State Farm® | An Insurance Company Valued For Over 100 Years\",\"og:site_name\":\"State Farm\",\"og:type\":\"website\",\"og:description\":\"Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, we provide personalized coverage options to help meet your needs. Get a quote today and experience the difference.\",\"twitter:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/SF_Logo_Red_Standard_Horzintal.png\",\"twitter:card\":\"summary_large_image\",\"twitter:title\":\"State Farm® | An Insurance Company Valued For Over 100 Years\",\"twitter:description\":\"Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, we provide personalized coverage options to help meet your needs. Get a quote today and experience the difference.\",\"twitter:site\":\"@@StateFarm\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"url\":\"https://www.statefarm.com/\",\"name\":\"State Farm® | An Insurance Company Valued For Over 100 Years\",\"description\":\"Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, we provide personalized coverage options to help meet your needs. Get a quote today and experience the difference.\",\"keywords\":\"state farm homepage\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"State Farm\",\"url\":\"https://www.statefarm.com\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.statefarm.com/search?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}},\"mainEntity\":{\"@type\":[\"Organization\",\"InsuranceAgency\",\"FinancialService\"],\"name\":\"State Farm\",\"legalName\":\"State Farm Mutual Automobile Insurance Company\",\"url\":\"https://www.statefarm.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://static1.st8fm.com/en_US/dxl-1x/prod/css/images/header/state-farm-logo-4.svg\"},\"image\":\"https://static1.st8fm.com/en_US/dxl-1x/prod/css/images/header/state-farm-logo-4.svg\",\"sameAs\":[\"https://en.wikipedia.org/wiki/State_Farm\",\"https://www.facebook.com/statefarm\",\"https://twitter.com/statefarm\",\"\\\"https://www.linkedin.com/company/state_farm\",\"https://www.youtube.com/user/statefarm\",\"https://www.instagram.com/statefarm\"],\"foundingDate\":\"1922\",\"description\":\"State Farm provides insurance and financial services including auto, home, life insurance, banking, and retirement solutions. With over 100 years of experience, State Farm serves 96M+ policies and accounts across the United States.\",\"slogan\":\"Like a good neighbor, State Farm is there\",\"address\":{\"@type\":\"PostalAddress\"},\"contactPoint\":[{\"@type\":\"ContactPoint\",\"contactType\":\"customer service\",\"telephone\":\"+1-800-782-8332\",\"availableLanguage\":[\"English\",\"Spanish\"],\"areaServed\":\"US\"},{\"@type\":\"ContactPoint\",\"contactType\":\"claims\",\"telephone\":\"+1-800-732-5246\",\"availableLanguage\":[\"English\",\"Spanish\"],\"areaServed\":\"US\"},{\"@type\":\"ContactPoint\",\"contactType\":\"sales\",\"telephone\":\"+1-800-782-8332\",\"availableLanguage\":[\"English\",\"Spanish\"],\"areaServed\":\"US\"}],\"areaServed\":{\"@type\":\"Country\",\"name\":\"United States\"},\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"value\":\"19000\"},\"makesOffer\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Auto Insurance\",\"description\":\"Comprehensive car insurance coverage with liability, collision, and comprehensive options.\",\"serviceType\":\"Auto Insurance\",\"url\":\"https://www.statefarm.com/insurance/auto\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Homeowners Insurance\",\"description\":\"Homeowners insurance protecting your home, belongings, and liability.\",\"serviceType\":\"Homeowners Insurance\",\"url\":\"https://www.statefarm.com/insurance/homeowners\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Life Insurance\",\"description\":\"Life insurance policies including term life, whole life, and universal life coverage.\",\"serviceType\":\"Life Insurance\",\"url\":\"https://www.statefarm.com/insurance/life\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Renters Insurance\",\"description\":\"Renters insurance protecting your personal property and liability.\",\"serviceType\":\"Renters Insurance\",\"url\":\"https://www.statefarm.com/insurance/renters\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Business Insurance\",\"description\":\"Commercial insurance solutions for small businesses and entrepreneurs.\",\"serviceType\":\"Business Insurance\",\"url\":\"https://www.statefarm.com/insurance/small-business/\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"FinancialProduct\",\"name\":\"Banking Services\",\"description\":\"Personal banking services including checking accounts, savings accounts, and CDs.\",\"url\":\"https://www.statefarm.com/finances/banking\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"FinancialProduct\",\"name\":\"Investment Services\",\"description\":\"Investment and retirement planning including mutual funds, annuities, and IRAs.\",\"url\":\"https://www.statefarm.com/finances/mutual-funds\"}}]}},{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.statefarm.com/\",\"logo\":\"https://static1.st8fm.com/en_US/dxl-1x/prod/css/images/header/state-farm-logo-4.svg\",\"name\":\"State Farm\",\"description\":\"Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, we provide personalized coverage options to help meet your needs. Get a quote today and experience the difference.\",\"telephone\":\"309-766-2311\",\"address\":{\"@type\":\"PostalAddress\"}}]",
+     "meta": "{\"title\":\"State Farm® | An Insurance Company Valued For Over 100 Years\",\"meta:description\":\"Discover State Farm's personalized insurance options with our innovative Personal Price Plan®. With over 100 years of experience, we provide personalized coverage options to help meet your needs. Get a quote today and experience the difference.\",\"meta:keywords\":\"state farm homepage\"}"
+    }
+   }
+  },
+  "time": "14:54:41.199",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Direct",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798037681487-7768985796346",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:54:41.487Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-bjOVA.0.0::c33e4c13-fee0-11f1-ad97-b2f3d8746cc0",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+      "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 10,
+      "d": 6500
+     },
+     {
+      "id": 12,
+      "d": 0
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.-50058.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Direct",
+   "auto_collected_properties": {
+    "page_trigger": "tts-lf-form_visible"
+   }
+  },
+  "time": "14:54:41.488",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037680977",
+  "params": {
+   "lpv_trigger_type": "duration_10s"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1798037690992-9831337423810-D71VDJJC77U0RAFV66Q0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:54:50.992Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037680977",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0::6AMv5UI299-hdpqFlNvP-D71VDJJC77U0RAFV66Q0",
+    "pageview_id": "c33e5f30-fee0-11f1-ad97-b2f3d8746cc0-bjOVA.0.0::c33e4c13-fee0-11f1-ad97-b2f3d8746cc0-D71VDJJC77U0RAFV66Q0",
+    "variation_id": "default",
+    "csid": "1798037680983::ODP6mcf8N9Fol5hhJD2z",
+    "page_csid": "1798037680984::aGn6VCYZqS24e-LWZRtO",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1798037680980",
+    "ppf": [
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "77502530,77629963",
+    "inter_id": "1.-50058.0::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "lpv_trigger_type": "duration_10s"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:54:50.994",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

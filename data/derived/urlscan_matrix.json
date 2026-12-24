@@ -1,0 +1,599 @@
+{
+ "sites": {
+  "amazon": {
+   "vendors": {
+    "tiktok": 8,
+    "meta": 5,
+    "google_ads": 2,
+    "google_cm": 8,
+    "pinterest": 0,
+    "snapchat": 0,
+    "reddit": 0,
+    "microsoft": 0,
+    "x": 0,
+    "linkedin": 0,
+    "criteo": 0,
+    "ttd": 1,
+    "amazon_ads": 1552,
+    "gtm": 8,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 2059
+  },
+  "walmart": {
+   "vendors": {
+    "tiktok": 0,
+    "meta": 2,
+    "google_ads": 2,
+    "google_cm": 2,
+    "pinterest": 0,
+    "snapchat": 0,
+    "reddit": 2,
+    "microsoft": 1,
+    "x": 2,
+    "linkedin": 0,
+    "criteo": 28,
+    "ttd": 0,
+    "amazon_ads": 2,
+    "gtm": 2,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 140
+  },
+  "ulta": {
+   "vendors": {
+    "tiktok": 6,
+    "meta": 6,
+    "google_ads": 2,
+    "google_cm": 7,
+    "pinterest": 6,
+    "snapchat": 6,
+    "reddit": 6,
+    "microsoft": 6,
+    "x": 0,
+    "linkedin": 0,
+    "criteo": 6,
+    "ttd": 6,
+    "amazon_ads": 0,
+    "gtm": 8,
+    "adobe_launch": 0,
+    "tealium": 8
+   },
+   "scans": 8
+  },
+  "shein": {
+   "vendors": {
+    "tiktok": 0,
+    "meta": 6,
+    "google_ads": 5,
+    "google_cm": 5,
+    "pinterest": 6,
+    "snapchat": 6,
+    "reddit": 6,
+    "microsoft": 6,
+    "x": 6,
+    "linkedin": 6,
+    "criteo": 6,
+    "ttd": 1,
+    "amazon_ads": 0,
+    "gtm": 6,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 31
+  },
+  "temu": {
+   "vendors": {
+    "tiktok": 0,
+    "meta": 21,
+    "google_ads": 0,
+    "google_cm": 0,
+    "pinterest": 0,
+    "snapchat": 0,
+    "reddit": 0,
+    "microsoft": 0,
+    "x": 0,
+    "linkedin": 0,
+    "criteo": 0,
+    "ttd": 0,
+    "amazon_ads": 0,
+    "gtm": 0,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 809
+  },
+  "nike": {
+   "vendors": {
+    "tiktok": 10,
+    "meta": 10,
+    "google_ads": 8,
+    "google_cm": 10,
+    "pinterest": 10,
+    "snapchat": 9,
+    "reddit": 6,
+    "microsoft": 10,
+    "x": 0,
+    "linkedin": 0,
+    "criteo": 1,
+    "ttd": 7,
+    "amazon_ads": 4,
+    "gtm": 10,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 37
+  },
+  "wayfair": {
+   "vendors": {
+    "tiktok": 3,
+    "meta": 3,
+    "google_ads": 3,
+    "google_cm": 3,
+    "pinterest": 3,
+    "snapchat": 3,
+    "reddit": 3,
+    "microsoft": 3,
+    "x": 3,
+    "linkedin": 0,
+    "criteo": 0,
+    "ttd": 3,
+    "amazon_ads": 0,
+    "gtm": 12,
+    "adobe_launch": 0,
+    "tealium": 0
+   },
+   "scans": 41
+  },
+  "hellofresh": {
+   "vendors": {
+    "tiktok": 5,
+    "meta": 5,
+    "google_ads": 0,
+    "google_cm": 0,
+    "pinterest": 0
+   },
+   "scans": 5
+  }
+ },
+ "meta": {
+  "source": "urlscan.io public search API, scans from the last 30 days, page.status:200 only",
+  "collected": "2026-12-22",
+  "sites": [
+   {
+    "key": "amazon",
+    "name": "Amazon",
+    "hosts": [
+     "www.amazon.com"
+    ],
+    "category": "零售电商",
+    "rank": 1
+   },
+   {
+    "key": "walmart",
+    "name": "Walmart",
+    "hosts": [
+     "www.walmart.com"
+    ],
+    "category": "零售电商",
+    "rank": 2
+   },
+   {
+    "key": "target",
+    "name": "Target",
+    "hosts": [
+     "www.target.com"
+    ],
+    "category": "零售电商",
+    "rank": 4
+   },
+   {
+    "key": "vinted",
+    "name": "Vinted",
+    "hosts": [
+     "www.vinted.com"
+    ],
+    "category": "零售电商",
+    "rank": 7
+   },
+   {
+    "key": "dollartree",
+    "name": "Dollar Tree",
+    "hosts": [
+     "www.dollartree.com"
+    ],
+    "category": "零售电商",
+    "rank": 11
+   },
+   {
+    "key": "ulta",
+    "name": "Ulta Beauty",
+    "hosts": [
+     "www.ulta.com"
+    ],
+    "category": "零售电商",
+    "rank": 12
+   },
+   {
+    "key": "lego",
+    "name": "Lego",
+    "hosts": [
+     "www.lego.com"
+    ],
+    "category": "零售电商",
+    "rank": 15
+   },
+   {
+    "key": "apple",
+    "name": "Apple",
+    "hosts": [
+     "www.apple.com"
+    ],
+    "category": "零售电商",
+    "rank": 19
+   },
+   {
+    "key": "heb",
+    "name": "H-E-B",
+    "hosts": [
+     "www.heb.com"
+    ],
+    "category": "零售电商",
+    "rank": 22
+   },
+   {
+    "key": "samsung",
+    "name": "Samsung",
+    "hosts": [
+     "www.samsung.com"
+    ],
+    "category": "零售电商",
+    "rank": 23
+   },
+   {
+    "key": "sephora",
+    "name": "Sephora",
+    "hosts": [
+     "www.sephora.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "shein",
+    "name": "Shein",
+    "hosts": [
+     "us.shein.com",
+     "www.shein.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "temu",
+    "name": "Temu",
+    "hosts": [
+     "www.temu.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "nike",
+    "name": "Nike",
+    "hosts": [
+     "www.nike.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "crocs",
+    "name": "Crocs",
+    "hosts": [
+     "www.crocs.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "gymshark",
+    "name": "Gymshark",
+    "hosts": [
+     "www.gymshark.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "fashionnova",
+    "name": "Fashion Nova",
+    "hosts": [
+     "www.fashionnova.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "wayfair",
+    "name": "Wayfair",
+    "hosts": [
+     "www.wayfair.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "hellofresh",
+    "name": "HelloFresh",
+    "hosts": [
+     "www.hellofresh.com"
+    ],
+    "category": "零售电商",
+    "rank": null
+   },
+   {
+    "key": "libertymutual",
+    "name": "Liberty Mutual",
+    "hosts": [
+     "www.libertymutual.com"
+    ],
+    "category": "金融保险",
+    "rank": 3
+   },
+   {
+    "key": "allstate",
+    "name": "Allstate",
+    "hosts": [
+     "www.allstate.com"
+    ],
+    "category": "金融保险",
+    "rank": 6
+   },
+   {
+    "key": "capitalone",
+    "name": "Capital One",
+    "hosts": [
+     "www.capitalone.com"
+    ],
+    "category": "金融保险",
+    "rank": 18
+   },
+   {
+    "key": "statefarm",
+    "name": "State Farm",
+    "hosts": [
+     "www.statefarm.com"
+    ],
+    "category": "金融保险",
+    "rank": 20
+   },
+   {
+    "key": "adobe",
+    "name": "Adobe",
+    "hosts": [
+     "www.adobe.com"
+    ],
+    "category": "软件科技",
+    "rank": 5
+   },
+   {
+    "key": "disneyplus",
+    "name": "Disney+",
+    "hosts": [
+     "www.disneyplus.com"
+    ],
+    "category": "媒体娱乐",
+    "rank": 8
+   },
+   {
+    "key": "supercell",
+    "name": "Supercell",
+    "hosts": [
+     "supercell.com"
+    ],
+    "category": "游戏",
+    "rank": 21
+   },
+   {
+    "key": "keytruda",
+    "name": "Keytruda",
+    "hosts": [
+     "www.keytruda.com"
+    ],
+    "category": "医药",
+    "rank": 9
+   },
+   {
+    "key": "att",
+    "name": "AT&T",
+    "hosts": [
+     "www.att.com"
+    ],
+    "category": "电信",
+    "rank": 10
+   },
+   {
+    "key": "verizon",
+    "name": "Verizon",
+    "hosts": [
+     "www.verizon.com"
+    ],
+    "category": "电信",
+    "rank": 17
+   },
+   {
+    "key": "mcdonalds",
+    "name": "McDonald's",
+    "hosts": [
+     "www.mcdonalds.com"
+    ],
+    "category": "餐饮外卖",
+    "rank": 24
+   },
+   {
+    "key": "doordash",
+    "name": "DoorDash",
+    "hosts": [
+     "www.doordash.com"
+    ],
+    "category": "餐饮外卖",
+    "rank": 25
+   },
+   {
+    "key": "uber",
+    "name": "Uber",
+    "hosts": [
+     "www.uber.com"
+    ],
+    "category": "餐饮外卖",
+    "rank": null
+   }
+  ],
+  "vendors": [
+   {
+    "key": "tiktok",
+    "name": "TikTok",
+    "group": "ad",
+    "domains": [
+     "analytics.tiktok.com"
+    ]
+   },
+   {
+    "key": "meta",
+    "name": "Meta",
+    "group": "ad",
+    "domains": [
+     "connect.facebook.net"
+    ]
+   },
+   {
+    "key": "google_ads",
+    "name": "Google Ads",
+    "group": "ad",
+    "domains": [
+     "googleads.g.doubleclick.net",
+     "www.googleadservices.com"
+    ]
+   },
+   {
+    "key": "google_cm",
+    "name": "Google CM360/Floodlight",
+    "group": "ad",
+    "domains": [
+     "ad.doubleclick.net"
+    ]
+   },
+   {
+    "key": "pinterest",
+    "name": "Pinterest",
+    "group": "ad",
+    "domains": [
+     "ct.pinterest.com",
+     "s.pinimg.com"
+    ]
+   },
+   {
+    "key": "snapchat",
+    "name": "Snapchat",
+    "group": "ad",
+    "domains": [
+     "tr.snapchat.com",
+     "sc-static.net"
+    ]
+   },
+   {
+    "key": "reddit",
+    "name": "Reddit",
+    "group": "ad",
+    "domains": [
+     "alb.reddit.com",
+     "www.redditstatic.com",
+     "pixel-config.reddit.com"
+    ]
+   },
+   {
+    "key": "microsoft",
+    "name": "Microsoft Ads",
+    "group": "ad",
+    "domains": [
+     "bat.bing.com"
+    ]
+   },
+   {
+    "key": "x",
+    "name": "X (Twitter)",
+    "group": "ad",
+    "domains": [
+     "static.ads-twitter.com",
+     "analytics.twitter.com"
+    ]
+   },
+   {
+    "key": "linkedin",
+    "name": "LinkedIn",
+    "group": "ad",
+    "domains": [
+     "snap.licdn.com",
+     "px.ads.linkedin.com"
+    ]
+   },
+   {
+    "key": "criteo",
+    "name": "Criteo",
+    "group": "ad",
+    "domains": [
+     "static.criteo.net",
+     "dynamic.criteo.com",
+     "gum.criteo.com",
+     "sslwidget.criteo.com"
+    ]
+   },
+   {
+    "key": "ttd",
+    "name": "The Trade Desk",
+    "group": "ad",
+    "domains": [
+     "js.adsrvr.org",
+     "insight.adsrvr.org",
+     "match.adsrvr.org"
+    ]
+   },
+   {
+    "key": "amazon_ads",
+    "name": "Amazon Ads",
+    "group": "ad",
+    "domains": [
+     "s.amazon-adsystem.com",
+     "c.amazon-adsystem.com"
+    ]
+   },
+   {
+    "key": "gtm",
+    "name": "Google Tag Manager / gtag",
+    "group": "tms",
+    "domains": [
+     "www.googletagmanager.com"
+    ]
+   },
+   {
+    "key": "adobe_launch",
+    "name": "Adobe Launch",
+    "group": "tms",
+    "domains": [
+     "assets.adobedtm.com"
+    ]
+   },
+   {
+    "key": "tealium",
+    "name": "Tealium",
+    "group": "tms",
+    "domains": [
+     "tags.tiqcdn.com"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1014 @@
+[
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:00.276",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:00.286",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:00.288",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&ae=g&auid=863663224.1798040340&dt=Nike.%20Just%20Do%20It.%20Nike.com&en=page_view&dl=https%3A%2F%2Fwww.nike.com%2F&scrsrc=www.nike.com&rnd=380883",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4171764",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:03.916",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&auid=863663224.1798040340&dt=Nike.%20Just%20Do%20It.%20Nike.com&tid=DC-4171764&en=page_view&dl=https%3A%2F%2Fwww.nike.com%2F&scrsrc=www.nike.com&r",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": "PAGE_VIEW",
+  "account": "33a360ef-51f9-46b3-93f1-3859a357fd3f",
+  "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+  "user_keys": [
+   "u_c1",
+   "u_hem",
+   "u_sclid",
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {
+   "e_tid": "",
+   "e_ni": "0",
+   "e_pr": "0",
+   "e_iids": "",
+   "e_cur": "USD",
+   "e_ic": ""
+  },
+  "flags": [],
+  "time": "15:39:05.016",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p?pid=33a360ef-51f9-46b3-93f1-3859a357fd3f&ev=PAGE_VIEW&intg=gtm&e_tid=&u_hem=&e_ni=0&cdid=e4d8b37a-02ca-4421-ba38-c763a36f4d24&e_pr=0&e_iids=&e_cur=USD&pids=33a360ef-51f9-46b3",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.584",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126za20szb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=972698815&_eu=AA",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.587",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126za20szb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=972698815&_eu=AA",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_emea",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.589",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=97269",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_apac",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.591",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=97269",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_na",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.592",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=97269",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "misc_payload_global",
+  "account": "G-QTVTHYLBQS",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.594",
+  "status": 200,
+  "url": "https://collect.nike.com/g/collect?v=2&tid=G-QTVTHYLBQS&gtm=45g92e6cg1v885602126z8831367757za20kzb831367757zd831367757xf4&_p=1798040333592&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dNWVlNT&ecid=97269",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:05.729",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "reddit",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:06.743",
+  "status": 200,
+  "url": "https://pixel-config.reddit.com/pixels/t2_1rfhkf4r/config",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_1rfhkf4r",
+  "event_id": "c6929d8490c8df4544521e89bd28d88ad2198c6228616223150051cdc888b1f2",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "c6929d8490c8df4544521e89bd28d88ad2198c6228616223150051cdc888b1f2"
+  },
+  "flags": [],
+  "time": "15:39:06.746",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_1rfhkf4r&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.026",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "d46fa717-eb5b-4686-bc57-24b0221fde95",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.030",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=d46fa717-eb5b-4686-bc57-24b0221fde95&event=PageView&content_type=product_group&contents=%5B%5D&currency=USD&gtmVersion=3.5&ts=1798040347027&eventSource=amzn.js&uu",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.031",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "947143981",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.179",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/947143981/?random=866250235&fst=1798040347175&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z99258402944za20kzb831367757zd831367",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "1019013699",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "jwGxCMWNm1sQw9Tz5QM",
+   "data": "ecomm_prodid=;ecomm_totalvalue=0"
+  },
+  "flags": [],
+  "time": "15:39:07.180",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1019013699/?random=110025235&fst=1798040347175&cv=10&fmt=8&label=jwGxCMWNm1sQw9Tz5QM&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z99258402",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "947143981",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.180",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/947143981/?random=866250235&fst=1798040347175&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v885602126z8831367757z992584",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "1019013699",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "label": "jwGxCMWNm1sQw9Tz5QM",
+   "data": "ecomm_prodid=;ecomm_totalvalue=0"
+  },
+  "flags": [],
+  "time": "15:39:07.181",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1019013699/?random=110025235&fst=1798040347175&cv=10&fmt=3&label=jwGxCMWNm1sQw9Tz5QM&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "floodlight",
+  "event": "None/None",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:07.182",
+  "status": 0,
+  "url": "https://ad.doubleclick.net/activity;src=4171764;type=category;cat=pdppages;qty=1;gtm=45g91e6cg1v885602126z8831367757z99258402944za20kzb831367757zd831367757xf4;dc_pre=1;u1=us;u2=en_us;u3=homepage;u4=%2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:10.214",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:39:10.424",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=175017889&Ver=2&mid=28dde6e7-21b7-4d0a-867b-f5d419a58d26&bo=2&sid=ff4ad600fee611f18ab9418d48046268&vid=ff4b0f90fee611f1bc184b0ffb72f2de&vids=1&msclkid=N&clxid=N&evt=c",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:39:10.433",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=175017889&Ver=2&mid=28dde6e7-21b7-4d0a-867b-f5d419a58d26&bo=3&sid=ff4ad600fee611f18ab9418d48046268&vid=ff4b0f90fee611f1bc184b0ffb72f2de&vids=0&msclkid=N&clxid=N&pi=918",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "custom",
+  "account": "175017889",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {
+   "pagetype": "home"
+  },
+  "flags": [],
+  "time": "15:39:10.433",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=175017889&Ver=2&mid=28dde6e7-21b7-4d0a-867b-f5d419a58d26&bo=4&sid=ff4ad600fee611f18ab9418d48046268&vid=ff4b0f90fee611f1bc184b0ffb72f2de&vids=0&msclkid=N&clxid=N&pagety",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "d46fa717-eb5b-4686-bc57-24b0221fde95",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:10.797",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=d46fa717-eb5b-4686-bc57-24b0221fde95&event=PageView&content_type=product_group&contents=%5B%5D&currency=USD&gtmVersion=3.5&ts=1798040347027&eventSource=amzn.js&uu",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2616816324064",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:11.638",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2616816324064&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&cb=1798040351637&dep=2%2CPAGE_LOAD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2616816324064",
+  "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": [],
+     "product_category": ""
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:39:11.639",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A%22e4d8b37a-02ca-4421-ba38-c763a36f4d24%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2616816324064",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:11.641",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2616816324064&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&event=init&ad=%7B%22loc%22%3A%22https%3A%2F%2Fwww.nike.com%2F%22%2C%22ref%22%3A%22%22%2C",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "CCUOCJ3C77UDPV42FEH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1798040351941-2914584073649-CCUOCJ3C77UDPV42FEH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:39:11.941Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHRWX6006K4BZPH5C965P4P_.tt.1.1798040351936"
+    },
+    "pixel": {
+     "code": "CCUOCJ3C77UDPV42FEH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.nike.com/",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "fbd3de7b-fee6-11f1-97ae-02001701a044::wbAqr1meF6C7tbn5AcX1-CCUOCJ3C77UDPV42FEH0",
+    "pageview_id": "fbd3de7b-fee6-11f1-97ae-02001701a044-P93jb.0.0::fbd3b315-fee6-11f1-97ae-02001701a044-CCUOCJ3C77UDPV42FEH0",
+    "variation_id": "default",
+    "csid": "1798040351937::GmIesG6IgfAWUop856Ln",
+    "page_csid": "1798040351938::dLiq5RAL2Nqb83yxUdij",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:39:11.942",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CCUOCJ3C77UDPV42FEH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798040351939-7068531978813-CCUOCJ3C77UDPV42FEH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:39:11.939Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHRWX6006K4BZPH5C965P4P_.tt.1.1798040351936"
+    },
+    "pixel": {
+     "code": "CCUOCJ3C77UDPV42FEH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.nike.com/",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "fbd3de7b-fee6-11f1-97ae-02001701a044::wbAqr1meF6C7tbn5AcX1-CCUOCJ3C77UDPV42FEH0",
+    "pageview_id": "fbd3de7b-fee6-11f1-97ae-02001701a044-P93jb.0.0::fbd3b315-fee6-11f1-97ae-02001701a044-CCUOCJ3C77UDPV42FEH0",
+    "variation_id": "default",
+    "csid": "1798040351937::GmIesG6IgfAWUop856Ln",
+    "page_csid": "1798040351938::dLiq5RAL2Nqb83yxUdij",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 8500,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 400
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 3600
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 200
+       },
+       {
+        "id": 6,
+        "d": 200
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 1800
+       },
+       {
+        "id": 22,
+        "d": 900
+       },
+       {
+        "id": 3,
+        "d": 2800
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:39:11.942",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2616816324064",
+  "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+  "user_keys": [
+   "gtm_version",
+   "np"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": [],
+     "product_category": ""
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:39:12.119",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A%22e4d8b37a-02ca-4421-ba38-c763a36f4d24%22%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22p",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "753367016113185",
+  "event_id": "e4d8b37a-02ca-4421-ba38-c763a36f4d24",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:12.199",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=753367016113185&ev=PageView&dl=https%3A%2F%2Fwww.nike.com%2F&rl=&if=false&ts=1798040352195&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&ec=0&o=94237&aems=0%3B0&fbp=fb.1.1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:13.414",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:14.848",
+  "status": 0,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=fcx45do&cookie_sync=1&upv=3.0.0&upid=sseyzi1&ref=https%3A%2F%2Fwww.nike.com%2F",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:16.545",
+  "status": 200,
+  "url": "https://match.adsrvr.org/track/cei?advertiser_id=fcx45do&cookie_sync=1&upv=3.0.0&upid=sseyzi1&ref=https%3a%2f%2fwww.nike.com&redirect=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:39:16.846",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "CCUOCJ3C77UDPV42FEH0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {
+   "lpv_trigger_type": "duration_10s"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1798040361947-4865557104819-CCUOCJ3C77UDPV42FEH0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:39:21.947Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHRWX6006K4BZPH5C965P4P_.tt.1.1798040351936"
+    },
+    "pixel": {
+     "code": "CCUOCJ3C77UDPV42FEH0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.nike.com/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "fbd3de7b-fee6-11f1-97ae-02001701a044::wbAqr1meF6C7tbn5AcX1-CCUOCJ3C77UDPV42FEH0",
+    "pageview_id": "fbd3de7b-fee6-11f1-97ae-02001701a044-P93jb.0.0::fbd3b315-fee6-11f1-97ae-02001701a044-CCUOCJ3C77UDPV42FEH0",
+    "variation_id": "default",
+    "csid": "1798040351937::GmIesG6IgfAWUop856Ln",
+    "page_csid": "1798040351938::dLiq5RAL2Nqb83yxUdij",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3600
+     },
+     {
+      "id": 5,
+      "d": 100
+     }
+    ],
+    "vids": "76936273,77502531,77537398"
+   },
+   "properties": {
+    "lpv_trigger_type": "duration_10s"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:39:21.949",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

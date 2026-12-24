@@ -1,0 +1,3346 @@
+{
+ "crocs": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.crocs.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHP1Y2K1KCX2HD8AD63GN7Q_.tt.1.1798037370963",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037370964",
+   "fbp": true,
+   "pixels": [
+    "C0UJFC6F998V43B9CQH0"
+   ],
+   "requests": 409,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.crocs.com/p/classic-clog/10001.html",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHP1Y2K1KCX2HD8AD63GN7Q_.tt.1.1798037370963",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037370964",
+   "fbp": true,
+   "pixels": [
+    "C0UJFC6F998V43B9CQH0"
+   ],
+   "requests": 455,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 9,
+   "tiktok_events": [
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Download",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Quality Site Visit",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.crocs.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQB5WTYXMC4M7HY55ZXXE0_.tt.1.1798038722458",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "C0UJFC6F998V43B9CQH0"
+   ],
+   "requests": 55,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.crocs.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 211,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 207,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.crocs.com/p/classic-clog/10001.html",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 217,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 131,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.crocs.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHR634W1YEQN9YWT0FJP9QA_.tt.1.1798039604381",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "C0UJFC6F998V43B9CQH0"
+   ],
+   "requests": 473,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Download",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Quality Site Visit",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "fashionnova": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.fashionnova.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037503740",
+   "fbp": true,
+   "pixels": [
+    "CNAIAVBC77U398K7PQ10"
+   ],
+   "requests": 476,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 3,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037503740",
+   "fbp": true,
+   "pixels": [
+    "CNAIAVBC77U398K7PQ10"
+   ],
+   "requests": 481,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 7,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": [
+      "external_id"
+     ]
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": [
+      "external_id"
+     ]
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": [
+      "external_id"
+     ]
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": [
+      "external_id"
+     ]
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "gymshark": [
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.gymshark.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 160,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.gymshark.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 141,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-m-1b-accept",
+   "url": "https://www.gymshark.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPQPJW2NWHWCG1GQB4V4Z2_.tt.1.1798038084188",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798038084188",
+   "fbp": true,
+   "pixels": [
+    "C8PM4U59481U83L7JFP0"
+   ],
+   "requests": 92,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPQPJW2NWHWCG1GQB4V4Z2_.tt.1.1798038084188",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798038084188",
+   "fbp": true,
+   "pixels": [
+    "C8PM4U59481U83L7JFP0"
+   ],
+   "requests": 233,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.gymshark.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 3,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-3-deep",
+   "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 151,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.gymshark.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 161,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 158,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.gymshark.com/products/gymshark-training-straight-leg-legging-leggings-black-aw25",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": null,
+   "requests": 164,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 100,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "nike": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.nike.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHQ39FCAHC4D75MRED8TY2R_.tt.1.1798038463980",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798038463980",
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 313,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 7,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHQ39FCAHC4D75MRED8TY2R_.tt.1.1798038463980",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798038463980",
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 328,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep1-1-home",
+   "url": "https://www.nike.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 528,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep1-2-deep",
+   "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHRPRG2NGH9WNEQJTTYXD2R_.tt.1.1798040150530",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 322,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-1-home",
+   "url": "https://www.nike.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHRWX6006K4BZPH5C965P4P_.tt.1.1798040351936",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 321,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 7,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-2-deep",
+   "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHRWX6006K4BZPH5C965P4P_.tt.1.1798040351936",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 327,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-1-home",
+   "url": "https://www.nike.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHS2959ZWAVZJ02DXN4F5NB_.tt.1.1798040528041",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 322,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 7,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-2-deep",
+   "url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHS2959ZWAVZJ02DXN4F5NB_.tt.1.1798040528041",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CCUOCJ3C77UDPV42FEH0"
+   ],
+   "requests": 326,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "ViewContent",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "ViewContent",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "samsung": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.samsung.com/us/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 96,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-m-1b-accept",
+   "url": "https://www.samsung.com/us/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPY9T35A9A2HAZDNSXCAM8_.tt.1.1798038300483",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123",
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 338,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPY9T35A9A2HAZDNSXCAM8_.tt.1.1798038300483",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123",
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 536,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 95,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 3,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-3-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 192,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 98,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 97,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 196,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 165,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep1-1-home",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 99,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep1-1b-accept",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHT7H5PG2Y73AKPK0QW93GQ_.tt.1.1798041748662",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 379,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep1-2-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHT7H5PG2Y73AKPK0QW93GQ_.tt.1.1798041748662",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 567,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-1-home",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 95,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep2-1b-accept",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHTEC8YR4FA3817KMSGJNC0_.tt.1.1798041973022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 384,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-2-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHTEC8YR4FA3817KMSGJNC0_.tt.1.1798041973022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 571,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-1-home",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 99,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep3-1b-accept",
+   "url": "https://www.samsung.com/us/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 383,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-2-deep",
+   "url": "https://www.samsung.com/us/monitors/gaming/27-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls27hg802snxza/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHTNAZWGZYXTWBYQC75NRWR_.tt.1.1798042201084",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CG3RMEJC77UENQEJPDQ0"
+   ],
+   "requests": 563,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "Lead",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewContent",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "sephora": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.sephora.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHNS2WZ9YX1BFG6Y4BX2DJB_.tt.1.1798037080991",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123",
+   "fbp": true,
+   "pixels": [
+    "C4E2IGE9UAPKMTRVH0H0"
+   ],
+   "requests": 317,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.sephora.com/shop/makeup-cosmetics",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHNS2WZ9YX1BFG6Y4BX2DJB_.tt.1.1798037080991",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123",
+   "fbp": true,
+   "pixels": [
+    "C4E2IGE9UAPKMTRVH0H0"
+   ],
+   "requests": 148,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 6,
+   "tiktok_events": [
+    {
+     "event": "Click",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Lead",
+     "auto": false,
+     "event_id": true,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "SubscribedButtonClick",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    },
+    {
+     "event": "ViewCategory",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.sephora.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHP6QZYSNE3SBV39YF7S24G_.tt.1.1798037528575",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "C4E2IGE9UAPKMTRVH0H0"
+   ],
+   "requests": 347,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": true,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.sephora.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHP6QZYSNE3SBV39YF7S24G_.tt.1.1798037528575",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "C4E2IGE9UAPKMTRVH0H0"
+   ],
+   "requests": 0,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-2a-open",
+   "url": "https://www.sephora.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHP6QZYSNE3SBV39YF7S24G_.tt.1.1798037528575",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "C4E2IGE9UAPKMTRVH0H0"
+   ],
+   "requests": 29,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 6,
+   "tiktok_events": [
+    {
+     "event": "Click",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "SubscribedButtonClick",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.sephora.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 288,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 256,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.sephora.com/shop/makeup-cosmetics",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 6,
+   "blocked": true,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 6,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  }
+ ],
+ "statefarm": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.statefarm.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037680980",
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 276,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.statefarm.com/insurance/auto",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPBCTKWCQEBFP99GHV398V_.tt.1.1798037680979",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037680980",
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 249,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 7,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 283,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 0,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-2a-open",
+   "url": "https://www.statefarm.com/customer-care/privacy-security/privacy/california-privacy-rights/do-not-sell",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 220,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 6,
+   "tiktok_events": [
+    {
+     "event": "Click",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 94,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 91,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.statefarm.com/insurance/auto",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 99,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 51,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep1-1-home",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHS7FH44J3TBZW8X5D8540B_.tt.1.1798040698404",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 277,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep1-2-deep",
+   "url": "https://www.statefarm.com/insurance/auto",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHS7FH44J3TBZW8X5D8540B_.tt.1.1798040698404",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 250,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-1-home",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSCFA66C4E20BA9CKKZN62_.tt.1.1798040862022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 279,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-2-deep",
+   "url": "https://www.statefarm.com/insurance/auto",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSCFA66C4E20BA9CKKZN62_.tt.1.1798040862022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 248,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-1-home",
+   "url": "https://www.statefarm.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSH5PPEA9QATXX80QQZ136_.tt.1.1798041016022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 278,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 10,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Direct",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-2-deep",
+   "url": "https://www.statefarm.com/insurance/auto",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSH5PPEA9QATXX80QQZ136_.tt.1.1798041016022",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "D71VDJJC77U0RAFV66Q0"
+   ],
+   "requests": 248,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": false,
+     "fbc": false
+    },
+    {
+     "event": "PageView",
+     "ldu": true,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ],
+ "ulta": [
+  {
+   "step": "r3-m-1-land",
+   "url": "https://www.ulta.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPH0V12RGGJJEHE9BVHYXN_.tt.1.1798037865313",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037865314",
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 1222,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-m-2-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": true,
+   "width": 390,
+   "gpc_js": false,
+   "ttp": "01MAHPH0V12RGGJJEHE9BVHYXN_.tt.1.1798037865313",
+   "ttclid_cookie": "E.C.P.TESTCLICKID123.1798037865314",
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 735,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "test",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-1-land",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 686,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rej-2-after",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 13,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-2a-open",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 96,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 1,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-2b-confirm",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 31,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 4,
+   "tiktok_events": [
+    {
+     "event": "Click",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Click",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rej-3-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHQTF8M5WK9A7F6ZK30CDP3_.tt.1.1798039223572",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 774,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-gpc-1-land",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 454,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 439,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-gpc-2-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": true,
+   "ttp": null,
+   "ttclid_cookie": null,
+   "fbp": false,
+   "pixels": null,
+   "requests": 615,
+   "blocked": false,
+   "sdk_loaded": false,
+   "sec_gpc_requests": 509,
+   "tiktok_requests": 0,
+   "tiktok_events": [],
+   "tiktok_privacy_keys": [],
+   "meta_events": []
+  },
+  {
+   "step": "r3-rep1-1-home",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSP24S5RS2Y2KHRZ3FD3PD_.tt.1.1798041176217",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 734,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep1-2-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSP24S5RS2Y2KHRZ3FD3PD_.tt.1.1798041176217",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 1018,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-1-home",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 810,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep2-2-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 864,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-1-home",
+   "url": "https://www.ulta.com/",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHT1F67AX4WBRKZ26SY61Z0_.tt.1.1798041550023",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 645,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 8,
+   "tiktok_events": [
+    {
+     "event": "LandingPageView",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "EngagedSession",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  },
+  {
+   "step": "r3-rep3-2-deep",
+   "url": "https://www.ulta.com/shop/fragrance/all",
+   "mobile_ua": false,
+   "width": 1200,
+   "gpc_js": false,
+   "ttp": "01MAHT1F67AX4WBRKZ26SY61Z0_.tt.1.1798041550023",
+   "ttclid_cookie": null,
+   "fbp": true,
+   "pixels": [
+    "CQ2N213C77U8BDE394M0"
+   ],
+   "requests": 975,
+   "blocked": false,
+   "sdk_loaded": true,
+   "sec_gpc_requests": 0,
+   "tiktok_requests": 5,
+   "tiktok_events": [
+    {
+     "event": "Pageview",
+     "auto": false,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    },
+    {
+     "event": "Metadata",
+     "auto": true,
+     "event_id": false,
+     "click_id": "none",
+     "ids": []
+    }
+   ],
+   "tiktok_privacy_keys": [],
+   "meta_events": [
+    {
+     "event": "PageView",
+     "ldu": false,
+     "event_id": true,
+     "fbc": false
+    }
+   ]
+  }
+ ]
+}

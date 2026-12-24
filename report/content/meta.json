@@ -1,0 +1,250 @@
+{
+ "title": [
+  "TikTok 广告主网站埋点研究",
+  "TikTok Advertiser Website Tagging Study"
+ ],
+ "subtitle": [
+  "广告供应商分布、信号质量、合规环境、产品对标、证据分级与 TikTok 优化建议",
+  "Ad-vendor distribution, signal quality, compliance context, product benchmarks, evidence grades and TikTok optimisation priorities"
+ ],
+ "audience": [
+  "内部研究，不对外",
+  "Internal research, not for external distribution"
+ ],
+ "period": [
+  "采集时间：2026-12-22 至 2026-12-23",
+  "Data collected 22-23 December 2026"
+ ],
+ "ev": {
+  "N": [
+   "网络层",
+   "Network"
+  ],
+  "C": [
+   "调用层",
+   "Call level"
+  ],
+  "F": [
+   "容器配置",
+   "Config"
+  ],
+  "T": [
+   "第三方",
+   "Third-party"
+  ],
+  "I": [
+   "推断",
+   "Inferred"
+  ]
+ },
+ "evlong": {
+  "N": [
+   "美国数据中心 IP（洛杉矶）有头浏览器抓到的真实请求载荷",
+   "Real request payloads captured with a headed browser on a US data-centre IP (Los Angeles)"
+  ],
+  "C": [
+   "本地（上海 IP）读取各厂商 SDK 队列，得到站点代码传给 SDK 的调用和参数",
+   "Calls and arguments the site code passed to each vendor SDK, read from the SDK queues locally (Shanghai IP)"
+  ],
+  "F": [
+   "从公开 CDN 下载的标签管理容器代码（GTM、Adobe Launch、Tealium）",
+   "Tag-manager container code downloaded from public CDNs (GTM, Adobe Launch, Tealium)"
+  ],
+  "T": [
+   "urlscan.io、Semrush、AdCurrent、MediaRadar、Sensor Tower 的公开数据或估算",
+   "Public data or estimates from urlscan.io, Semrush, AdCurrent, MediaRadar, Sensor Tower"
+  ],
+  "I": [
+   "由以上证据推断，未直接观察到",
+   "Inferred from the evidence above, not directly observed"
+  ]
+ },
+ "conf": {
+  "high": [
+   "高",
+   "High"
+  ],
+  "medium": [
+   "中",
+   "Medium"
+  ],
+  "low": [
+   "低",
+   "Low"
+  ]
+ },
+ "status": {
+  "ok": [
+   "正常",
+   "OK"
+  ],
+  "warn": [
+   "有风险",
+   "Risk"
+  ],
+  "bad": [
+   "有问题",
+   "Issue"
+  ],
+  "na": [
+   "未测到",
+   "Not tested"
+  ]
+ },
+ "fstatus": {
+  "parity": [
+   "持平",
+   "Parity"
+  ],
+  "gap": [
+   "TikTok 落后",
+   "TikTok behind"
+  ],
+  "issue": [
+   "语义或参数问题",
+   "Semantics or parameters"
+  ],
+  "lead": [
+   "TikTok 更全",
+   "TikTok ahead"
+  ],
+  "na": [
+   "未测到",
+   "Not tested"
+  ]
+ },
+ "pri": {
+  "P1": [
+   "直接丢失信号",
+   "Signal lost outright"
+  ],
+  "P2": [
+   "信号质量下降",
+   "Signal degraded"
+  ],
+  "P3": [
+   "单点或方法层面",
+   "Single case or method"
+  ]
+ },
+ "own": {
+  "diag": [
+   "诊断工具",
+   "Diagnostics"
+  ],
+  "sdk": [
+   "像素与产品",
+   "Pixel & product"
+  ],
+  "partner": [
+   "合作伙伴集成",
+   "Partner integrations"
+  ],
+  "account": [
+   "客户方案团队",
+   "Account & solutions"
+  ]
+ },
+ "dims": [
+  {
+   "key": "load",
+   "t": [
+    "加载与同意",
+    "Loading & consent"
+   ]
+  },
+  {
+   "key": "clickid",
+   "t": [
+    "点击 ID",
+    "Click ID"
+   ]
+  },
+  {
+   "key": "identity",
+   "t": [
+    "用户标识",
+    "Identifiers"
+   ]
+  },
+  {
+   "key": "eventid",
+   "t": [
+    "event_id",
+    "event_id"
+   ]
+  },
+  {
+   "key": "coverage",
+   "t": [
+    "事件覆盖",
+    "Event coverage"
+   ]
+  },
+  {
+   "key": "params",
+   "t": [
+    "参数质量",
+    "Parameters"
+   ]
+  },
+  {
+   "key": "checkout",
+   "t": [
+    "结账阶段",
+    "Checkout"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "key": "landing",
+   "t": [
+    "落地页",
+    "Landing"
+   ]
+  },
+  {
+   "key": "search",
+   "t": [
+    "搜索",
+    "Search"
+   ]
+  },
+  {
+   "key": "category",
+   "t": [
+    "品类页",
+    "Category"
+   ]
+  },
+  {
+   "key": "pdp",
+   "t": [
+    "商品页",
+    "Product page"
+   ]
+  },
+  {
+   "key": "atc",
+   "t": [
+    "加购",
+    "Add to cart"
+   ]
+  },
+  {
+   "key": "cart",
+   "t": [
+    "购物车",
+    "Cart"
+   ]
+  },
+  {
+   "key": "checkout",
+   "t": [
+    "结账起点",
+    "Checkout start"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+  "collected": "2026-12-22",
+  "exit_ip": {
+    "ip": "144.168.61.6",
+    "city": "Los Angeles",
+    "region": "California",
+    "org": "AS25820 IT7 Networks Inc",
+    "type": "datacenter"
+  },
+  "method_note": "Playwright headed, 26s wait before consent + 9s after consent click; generic consent selectors; ~5 sites (sephora/ulta/lego/wayfair/doordash/etc) blocked or slow-loading; tiktok=false for slow-loading sites is not proof of absence (Sephora 45s headed shows TikTok).",
+  "sites": {
+    "allstate.com": {
+      "url": "https://www.allstate.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "stale-12s",
+      "noconsent": {
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "consent": {
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "tiktok_urls": []
+    },
+    "amazon.com": {
+      "url": "https://www.amazon.com/",
+      "status": "ok",
+      "http": 202,
+      "note": "no consent button matched",
+      "scan": "stale-12s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "apple.com": {
+      "url": "https://www.apple.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "att.com": {
+      "url": "https://www.att.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "meta": true,
+        "google_ads": true,
+        "google_cm": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "consent": {
+        "meta": true,
+        "google_ads": true,
+        "google_cm": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "tiktok_urls": []
+    },
+    "capitalone.com": {
+      "url": "https://www.capitalone.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "gtm": true,
+        "tealium": true
+      },
+      "consent": {
+        "gtm": true,
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "crocs.com": {
+      "url": "https://www.crocs.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "tiktok": true,
+        "meta": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "linkedin": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "linkedin": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "tiktok_urls": [
+        "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C0UJFC6F998V43B9CQH0&lib=ttq"
+      ]
+    },
+    "dollartree.com": {
+      "url": "https://www.dollartree.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "tealium": true
+      },
+      "consent": {
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "doordash.com": {
+      "url": "https://www.doordash.com/",
+      "status": "ok",
+      "http": 403,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "fashionnova.com": {
+      "url": "https://www.fashionnova.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "snapchat": true,
+        "gtm": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "snapchat": true,
+        "gtm": true
+      },
+      "tiktok_urls": [
+        "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CNAIAVBC77U398K7PQ10&lib=ttq",
+        "https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5MQ.js"
+      ]
+    },
+    "gymshark.com": {
+      "url": "https://www.gymshark.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "",
+      "scan": "26s",
+      "noconsent": {
+        "meta": true,
+        "google_ads": true,
+        "gtm": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "pinterest": true,
+        "reddit": true,
+        "microsoft": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "tiktok_urls": []
+    },
+    "heb.com": {
+      "url": "https://www.heb.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "stale-12s",
+      "noconsent": {
+        "gtm": true
+      },
+      "consent": {
+        "gtm": true
+      },
+      "tiktok_urls": []
+    },
+    "hellofresh.com": {
+      "url": "https://www.hellofresh.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "",
+      "scan": "26s",
+      "noconsent": {
+        "tiktok": true,
+        "meta": true,
+        "snapchat": true,
+        "microsoft": true,
+        "criteo": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "snapchat": true,
+        "microsoft": true,
+        "criteo": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "tiktok_urls": [
+        "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C5DGLHNGE0M3SF4IE89G&lib=ttq",
+        "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js"
+      ]
+    },
+    "lego.com": {
+      "url": "https://www.lego.com/",
+      "status": "ok",
+      "http": 403,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "libertymutual.com": {
+      "url": "https://www.libertymutual.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "meta": true,
+        "google_ads": true,
+        "snapchat": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "consent": {
+        "meta": true,
+        "google_ads": true,
+        "snapchat": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "nike.com": {
+      "url": "https://www.nike.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "microsoft": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "tiktok_urls": [
+        "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CCUOCJ3C77UDPV42FEH0&lib=ttq"
+      ]
+    },
+    "samsung.com": {
+      "url": "https://www.samsung.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "",
+      "scan": "26s",
+      "noconsent": {
+        "adobe_launch": true
+      },
+      "consent": {
+        "google_ads": true,
+        "x": true,
+        "criteo": true,
+        "ttd": true,
+        "gtm": true,
+        "adobe_launch": true,
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "sephora.com": {
+      "url": "https://www.sephora.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "shein.com": {
+      "url": "https://www.shein.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "stale-12s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "statefarm.com": {
+      "url": "https://www.statefarm.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "google_cm": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "consent": {
+        "tiktok": true,
+        "meta": true,
+        "google_ads": true,
+        "google_cm": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true
+      },
+      "tiktok_urls": [
+        "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=D71VDJJC77U0RAFV66Q0&lib=ttq",
+        "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MA.js"
+      ]
+    },
+    "target.com": {
+      "url": "https://www.target.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "google_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "consent": {
+        "google_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "tiktok_urls": []
+    },
+    "temu.com": {
+      "url": "https://www.temu.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "uber.com": {
+      "url": "https://www.uber.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "",
+      "scan": "26s",
+      "noconsent": {
+        "tealium": true
+      },
+      "consent": {
+        "meta": true,
+        "google_ads": true,
+        "microsoft": true,
+        "ttd": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "ulta.com": {
+      "url": "https://www.ulta.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "",
+      "scan": "26s",
+      "noconsent": {
+        "tealium": true
+      },
+      "consent": {
+        "google_ads": true,
+        "gtm": true,
+        "tealium": true
+      },
+      "tiktok_urls": []
+    },
+    "us.shein.com": {
+      "url": "https://www.us.shein.com/",
+      "status": "blocked",
+      "http": null,
+      "note": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.us.shein.com/\nCall log:\n  - navigating to \"https://www.us.shein.com/\", waiting until \"domcontentload",
+      "scan": "stale-12s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "verizon.com": {
+      "url": "https://www.verizon.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "meta": true,
+        "google_ads": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "x": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "consent": {
+        "meta": true,
+        "google_ads": true,
+        "pinterest": true,
+        "snapchat": true,
+        "reddit": true,
+        "x": true,
+        "ttd": true,
+        "amazon_ads": true,
+        "gtm": true,
+        "adobe_launch": true
+      },
+      "tiktok_urls": []
+    },
+    "vinted.com": {
+      "url": "https://www.vinted.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    },
+    "walmart.com": {
+      "url": "https://www.walmart.com/",
+      "status": "ok",
+      "http": 200,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {
+        "criteo": true
+      },
+      "consent": {
+        "criteo": true
+      },
+      "tiktok_urls": []
+    },
+    "wayfair.com": {
+      "url": "https://www.wayfair.com/",
+      "status": "ok",
+      "http": 429,
+      "note": "no consent button matched",
+      "scan": "26s",
+      "noconsent": {},
+      "consent": {},
+      "tiktok_urls": []
+    }
+  }
+}

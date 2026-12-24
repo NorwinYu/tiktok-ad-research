@@ -1,0 +1,1548 @@
+{
+  "as_of": "2026-11-01",
+  "collected": "2026-12-22",
+  "source": "Semrush overview page (free, Playwright rendered, 2026-12-22)",
+  "source_url_template": "https://www.semrush.com/website/{domain}/overview/",
+  "note": "Estimates from Semrush. visits = estimate for 2026-11; device shares from 2026-11-01; top_sources = Semrush trafficJourney INBOUND hosts for 2026-11-15 (share within listed inbound items; not the full channel mix). Channel split (organic/paid/social/email) is not exposed on the free overview page.",
+  "sites": {
+    "amazon.com": {
+      "global_rank": "16",
+      "country_rank": "4",
+      "authority_score": "100",
+      "visits": 1679973603,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 1679973603,
+      "desktop_visits": 1034837867,
+      "mobile_visits": 645135736,
+      "desktop_share": 0.616,
+      "mobile_share": 0.384,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 1273708201,
+          "share": 0.7582
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 41292781,
+          "share": 0.0246
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 21422030,
+          "share": 0.0128
+        },
+        {
+          "cc": "BR",
+          "name": "Brazil",
+          "traffic": 19816212,
+          "share": 0.0118
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 17629171,
+          "share": 0.0105
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.54035657,
+          "value": 559181439
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.09618071,
+          "value": 99531431
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00821846,
+          "value": 8504770
+        },
+        {
+          "host": "youtube.com",
+          "share": 0.00619542,
+          "value": 6411254
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00467835,
+          "value": 4841330
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/amazon.com/overview/"
+    },
+    "apple.com": {
+      "global_rank": "32",
+      "country_rank": "16",
+      "authority_score": "100",
+      "visits": 1013058276,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 1013058276,
+      "desktop_visits": 615610573,
+      "mobile_visits": 397447703,
+      "desktop_share": 0.6077,
+      "mobile_share": 0.3923,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 395967437,
+          "share": 0.3909
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 53310296,
+          "share": 0.0526
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 50976452,
+          "share": 0.0503
+        },
+        {
+          "cc": "JP",
+          "name": "Japan",
+          "traffic": 38269183,
+          "share": 0.0378
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 34784575,
+          "share": 0.0343
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.54819825,
+          "value": 337476633
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.13542887,
+          "value": 83371439
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.01167435,
+          "value": 7186853
+        },
+        {
+          "host": "chatgpt.com",
+          "share": 0.00678432,
+          "value": 4176495
+        },
+        {
+          "host": "stripecdn.com",
+          "share": 0.00585531,
+          "value": 3604588
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/apple.com/overview/"
+    },
+    "att.com": {
+      "global_rank": "607",
+      "country_rank": "138",
+      "authority_score": "83",
+      "visits": 61875739,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 61875739,
+      "desktop_visits": 17985196,
+      "mobile_visits": 43890543,
+      "desktop_share": 0.2907,
+      "mobile_share": 0.7093,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 59387477,
+          "share": 0.9598
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 388923,
+          "share": 0.0063
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 279716,
+          "share": 0.0045
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 244763,
+          "share": 0.004
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 136123,
+          "share": 0.0022
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.49451827,
+          "value": 8894008
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.10369451,
+          "value": 1864966
+        },
+        {
+          "host": "att.net",
+          "share": 0.07939113,
+          "value": 1427865
+        },
+        {
+          "host": "mail.yahoo.com",
+          "share": 0.01555808,
+          "value": 279815
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/att.com/overview/"
+    },
+    "capitalone.com": {
+      "global_rank": "437",
+      "country_rank": "102",
+      "authority_score": "84",
+      "visits": 80115118,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 80115118,
+      "desktop_visits": 28366788,
+      "mobile_visits": 51748330,
+      "desktop_share": 0.3541,
+      "mobile_share": 0.6459,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 76899634,
+          "share": 0.9599
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 1522343,
+          "share": 0.019
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 198726,
+          "share": 0.0025
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 130073,
+          "share": 0.0016
+        },
+        {
+          "cc": "PR",
+          "name": "Puerto Rico",
+          "traffic": 122117,
+          "share": 0.0015
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.5190176,
+          "value": 14722862
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.09276906,
+          "value": 2631560
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.01993695,
+          "value": 565547
+        },
+        {
+          "host": "discover.com",
+          "share": 0.0150255,
+          "value": 426225
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/capitalone.com/overview/"
+    },
+    "crocs.com": {
+      "global_rank": "2628",
+      "country_rank": "636",
+      "authority_score": "68",
+      "visits": 18250463,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 18250463,
+      "desktop_visits": 3522001,
+      "mobile_visits": 14728462,
+      "desktop_share": 0.193,
+      "mobile_share": 0.807,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 17457286,
+          "share": 0.9565
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 159335,
+          "share": 0.0087
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 89739,
+          "share": 0.0049
+        },
+        {
+          "cc": "PR",
+          "name": "Puerto Rico",
+          "traffic": 47127,
+          "share": 0.0026
+        },
+        {
+          "cc": "DO",
+          "name": "Dominican Republic",
+          "traffic": 35357,
+          "share": 0.0019
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.48330538,
+          "value": 1702202
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.0657453,
+          "value": 231555
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00714566,
+          "value": 25167
+        },
+        {
+          "host": "capitaloneshopping.com",
+          "share": 0.00467405,
+          "value": 16462
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/crocs.com/overview/"
+    },
+    "dollartree.com": {
+      "global_rank": "1509",
+      "country_rank": "349",
+      "authority_score": "79",
+      "visits": 28880203,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 28880203,
+      "desktop_visits": 3099521,
+      "mobile_visits": 25780682,
+      "desktop_share": 0.1073,
+      "mobile_share": 0.8927,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 28350744,
+          "share": 0.9817
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 264795,
+          "share": 0.0092
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 101628,
+          "share": 0.0035
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 29976,
+          "share": 0.001
+        },
+        {
+          "cc": "CN",
+          "name": "China",
+          "traffic": 18427,
+          "share": 0.0006
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.35323007,
+          "value": 1094844
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.12426566,
+          "value": 385164
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00653263,
+          "value": 20248
+        },
+        {
+          "host": "search.yahoo.com",
+          "share": 0.00512789,
+          "value": 15894
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/dollartree.com/overview/"
+    },
+    "fashionnova.com": {
+      "global_rank": "2193",
+      "country_rank": "649",
+      "authority_score": "65",
+      "visits": 21097652,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 21097652,
+      "desktop_visits": 4209709,
+      "mobile_visits": 16887943,
+      "desktop_share": 0.1995,
+      "mobile_share": 0.8005,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 17194630,
+          "share": 0.815
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 963404,
+          "share": 0.0457
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 521280,
+          "share": 0.0247
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 390013,
+          "share": 0.0185
+        },
+        {
+          "cc": "AU",
+          "name": "Australia",
+          "traffic": 245302,
+          "share": 0.0116
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.46679925,
+          "value": 1965089
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.09481511,
+          "value": 399144
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.01421286,
+          "value": 59832
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00570396,
+          "value": 24012
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/fashionnova.com/overview/"
+    },
+    "gymshark.com": {
+      "global_rank": "1971",
+      "country_rank": "1574",
+      "authority_score": "76",
+      "visits": 23054818,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 23054818,
+      "desktop_visits": 8129367,
+      "mobile_visits": 14925451,
+      "desktop_share": 0.3526,
+      "mobile_share": 0.6474,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 8820345,
+          "share": 0.3826
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 3327452,
+          "share": 0.1443
+        },
+        {
+          "cc": "FR",
+          "name": "France",
+          "traffic": 2160181,
+          "share": 0.0937
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 1416673,
+          "share": 0.0614
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 1409066,
+          "share": 0.0611
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.37543932,
+          "value": 3052084
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.20066323,
+          "value": 1631265
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00939188,
+          "value": 76350
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00517642,
+          "value": 42081
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/gymshark.com/overview/"
+    },
+    "heb.com": {
+      "global_rank": "4597",
+      "country_rank": "1160",
+      "authority_score": "75",
+      "visits": 11304315,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 11304315,
+      "desktop_visits": 3386914,
+      "mobile_visits": 7917401,
+      "desktop_share": 0.2996,
+      "mobile_share": 0.7004,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 11040652,
+          "share": 0.9767
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 62744,
+          "share": 0.0056
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 39046,
+          "share": 0.0035
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 24587,
+          "share": 0.0022
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 21794,
+          "share": 0.0019
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.50342111,
+          "value": 1705044
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.16260171,
+          "value": 550718
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00581769,
+          "value": 19704
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00495732,
+          "value": 16790
+        },
+        {
+          "host": "search.yahoo.com",
+          "share": 0.00414596,
+          "value": 14042
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/heb.com/overview/"
+    },
+    "hellofresh.com": {
+      "global_rank": "5176",
+      "country_rank": "1387",
+      "authority_score": "66",
+      "visits": 10144656,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 10144656,
+      "desktop_visits": 1123862,
+      "mobile_visits": 9020794,
+      "desktop_share": 0.1108,
+      "mobile_share": 0.8892,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 9635910,
+          "share": 0.9499
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 129581,
+          "share": 0.0128
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 71661,
+          "share": 0.0071
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 50042,
+          "share": 0.0049
+        },
+        {
+          "cc": "SG",
+          "name": "Singapore",
+          "traffic": 34857,
+          "share": 0.0034
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.48498304,
+          "value": 545054
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.07459724,
+          "value": 83837
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.0137339,
+          "value": 15435
+        },
+        {
+          "host": "linkedin.com",
+          "share": 0.01240989,
+          "value": 13947
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/hellofresh.com/overview/"
+    },
+    "lego.com": {
+      "global_rank": "346",
+      "country_rank": "389",
+      "authority_score": "92",
+      "visits": 96349952,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 96349952,
+      "desktop_visits": 23731316,
+      "mobile_visits": 72618636,
+      "desktop_share": 0.2463,
+      "mobile_share": 0.7537,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 25874681,
+          "share": 0.2685
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 10174975,
+          "share": 0.1056
+        },
+        {
+          "cc": "FR",
+          "name": "France",
+          "traffic": 7627758,
+          "share": 0.0792
+        },
+        {
+          "cc": "IT",
+          "name": "Italy",
+          "traffic": 7330033,
+          "share": 0.0761
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 5567130,
+          "share": 0.0578
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.35465341,
+          "value": 8416392
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.12596141,
+          "value": 2989230
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00458926,
+          "value": 108909
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00410724,
+          "value": 97470
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/lego.com/overview/"
+    },
+    "libertymutual.com": {
+      "global_rank": "7339",
+      "country_rank": "1995",
+      "authority_score": "65",
+      "visits": 7355619,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 7355619,
+      "desktop_visits": 1906029,
+      "mobile_visits": 5449590,
+      "desktop_share": 0.2591,
+      "mobile_share": 0.7409,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 7244839,
+          "share": 0.9849
+        },
+        {
+          "cc": "PH",
+          "name": "Philippines",
+          "traffic": 19773,
+          "share": 0.0027
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 13074,
+          "share": 0.0018
+        },
+        {
+          "cc": "SG",
+          "name": "Singapore",
+          "traffic": 11362,
+          "share": 0.0015
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 6553,
+          "share": 0.0009
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.4845068,
+          "value": 923484
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.09816903,
+          "value": 187113
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.02354319,
+          "value": 44874
+        },
+        {
+          "host": "safeco.com",
+          "share": 0.00862946,
+          "value": 16448
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/libertymutual.com/overview/"
+    },
+    "nike.com": {
+      "global_rank": "196",
+      "country_rank": "136",
+      "authority_score": "98",
+      "visits": 157825721,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 157825721,
+      "desktop_visits": 64208129,
+      "mobile_visits": 93617592,
+      "desktop_share": 0.4068,
+      "mobile_share": 0.5932,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 60805133,
+          "share": 0.3853
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 8947095,
+          "share": 0.0567
+        },
+        {
+          "cc": "FR",
+          "name": "France",
+          "traffic": 7861346,
+          "share": 0.0498
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 5756188,
+          "share": 0.0365
+        },
+        {
+          "cc": "IT",
+          "name": "Italy",
+          "traffic": 4557208,
+          "share": 0.0289
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.5222813,
+          "value": 33534705
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.08524303,
+          "value": 5473295
+        },
+        {
+          "host": "l.facebook.com",
+          "share": 0.00384245,
+          "value": 246716
+        },
+        {
+          "host": "sng.link",
+          "share": 0.00323411,
+          "value": 207656
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/nike.com/overview/"
+    },
+    "samsung.com": {
+      "global_rank": "71",
+      "country_rank": "94",
+      "authority_score": "100",
+      "visits": 400312031,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 400312031,
+      "desktop_visits": 77130196,
+      "mobile_visits": 323181835,
+      "desktop_share": 0.1927,
+      "mobile_share": 0.8073,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 83403738,
+          "share": 0.2083
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 34420168,
+          "share": 0.086
+        },
+        {
+          "cc": "BR",
+          "name": "Brazil",
+          "traffic": 20811563,
+          "share": 0.052
+        },
+        {
+          "cc": "DE",
+          "name": "Germany",
+          "traffic": 19128622,
+          "share": 0.0478
+        },
+        {
+          "cc": "KR",
+          "name": "South Korea",
+          "traffic": 14322390,
+          "share": 0.0358
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.45727311,
+          "value": 35269564
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.1442759,
+          "value": 11128028
+        },
+        {
+          "host": "bing.com",
+          "share": 0.00491187,
+          "value": 378853
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00439815,
+          "value": 339230
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/samsung.com/overview/"
+    },
+    "sephora.com": {
+      "global_rank": "333",
+      "country_rank": "91",
+      "authority_score": "82",
+      "visits": 100098719,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 100098719,
+      "desktop_visits": 55912184,
+      "mobile_visits": 44186535,
+      "desktop_share": 0.5586,
+      "mobile_share": 0.4414,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 85351180,
+          "share": 0.8527
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 9798746,
+          "share": 0.0979
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 505093,
+          "share": 0.005
+        },
+        {
+          "cc": "BR",
+          "name": "Brazil",
+          "traffic": 329655,
+          "share": 0.0033
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 304877,
+          "share": 0.003
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.65353802,
+          "value": 36540738
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.04043645,
+          "value": 2260890
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.01301409,
+          "value": 727646
+        },
+        {
+          "host": "macys.com",
+          "share": 0.00618295,
+          "value": 345702
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/sephora.com/overview/"
+    },
+    "statefarm.com": {
+      "global_rank": "2744",
+      "country_rank": "642",
+      "authority_score": "70",
+      "visits": 17575038,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 17575038,
+      "desktop_visits": 3932547,
+      "mobile_visits": 13642491,
+      "desktop_share": 0.2238,
+      "mobile_share": 0.7762,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 17329424,
+          "share": 0.986
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 34557,
+          "share": 0.002
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 26507,
+          "share": 0.0015
+        },
+        {
+          "cc": "SG",
+          "name": "Singapore",
+          "traffic": 17100,
+          "share": 0.001
+        },
+        {
+          "cc": "PH",
+          "name": "Philippines",
+          "traffic": 17024,
+          "share": 0.001
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.50963028,
+          "value": 2004145
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.13736925,
+          "value": 540211
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.03573156,
+          "value": 140516
+        },
+        {
+          "host": "mail.yahoo.com",
+          "share": 0.00842508,
+          "value": 33132
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/statefarm.com/overview/"
+    },
+    "target.com": {
+      "global_rank": "162",
+      "country_rank": "44",
+      "authority_score": "97",
+      "visits": 194445620,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 194445620,
+      "desktop_visits": 92502309,
+      "mobile_visits": 101943311,
+      "desktop_share": 0.4757,
+      "mobile_share": 0.5243,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 184020722,
+          "share": 0.9464
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 1332068,
+          "share": 0.0069
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 795198,
+          "share": 0.0041
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 711256,
+          "share": 0.0037
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 606068,
+          "share": 0.0031
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.58939108,
+          "value": 54520035
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.08193106,
+          "value": 7578812
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.02261246,
+          "value": 2091704
+        },
+        {
+          "host": "walmart.com",
+          "share": 0.00747194,
+          "value": 691171
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/target.com/overview/"
+    },
+    "uber.com": {
+      "global_rank": "327",
+      "country_rank": "255",
+      "authority_score": "86",
+      "visits": 101285755,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 101285755,
+      "desktop_visits": 24442011,
+      "mobile_visits": 76843744,
+      "desktop_share": 0.2413,
+      "mobile_share": 0.7587,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 36391367,
+          "share": 0.3593
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 9668576,
+          "share": 0.0955
+        },
+        {
+          "cc": "BR",
+          "name": "Brazil",
+          "traffic": 8628755,
+          "share": 0.0852
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 5517536,
+          "share": 0.0545
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 5124849,
+          "share": 0.0506
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.42349253,
+          "value": 10351009
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.08896376,
+          "value": 2174453
+        },
+        {
+          "host": "ubereats.com",
+          "share": 0.06246479,
+          "value": 1526765
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.02565019,
+          "value": 626942
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/uber.com/overview/"
+    },
+    "ulta.com": {
+      "global_rank": "447",
+      "country_rank": "99",
+      "authority_score": "80",
+      "visits": 79273357,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 79273357,
+      "desktop_visits": 46847145,
+      "mobile_visits": 32426212,
+      "desktop_share": 0.591,
+      "mobile_share": 0.409,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 77961682,
+          "share": 0.9835
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 235765,
+          "share": 0.003
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 124296,
+          "share": 0.0016
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 115269,
+          "share": 0.0015
+        },
+        {
+          "cc": "BR",
+          "name": "Brazil",
+          "traffic": 73515,
+          "share": 0.0009
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.64302071,
+          "value": 30123684
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.02191884,
+          "value": 1026835
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.01483066,
+          "value": 694774
+        },
+        {
+          "host": "sephora.com",
+          "share": 0.00894275,
+          "value": 418942
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/ulta.com/overview/"
+    },
+    "verizon.com": {
+      "global_rank": "563",
+      "country_rank": "117",
+      "authority_score": "84",
+      "visits": 66600587,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 66600587,
+      "desktop_visits": 27204680,
+      "mobile_visits": 39395907,
+      "desktop_share": 0.4085,
+      "mobile_share": 0.5915,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 64833593,
+          "share": 0.9735
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 275255,
+          "share": 0.0041
+        },
+        {
+          "cc": "SG",
+          "name": "Singapore",
+          "traffic": 139286,
+          "share": 0.0021
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 123701,
+          "share": 0.0019
+        },
+        {
+          "cc": "GB",
+          "name": "United Kingdom",
+          "traffic": 90025,
+          "share": 0.0014
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.68770521,
+          "value": 18708800
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.06595612,
+          "value": 1794315
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00905054,
+          "value": 246217
+        },
+        {
+          "host": "verizonwireless.com",
+          "share": 0.00372598,
+          "value": 101364
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/verizon.com/overview/"
+    },
+    "walmart.com": {
+      "global_rank": "69",
+      "country_rank": "18",
+      "authority_score": "100",
+      "visits": 406265227,
+      "visits_diff_pct": null,
+      "device_date": "2026-11-01",
+      "device_visits": 406265227,
+      "desktop_visits": 159815769,
+      "mobile_visits": 246449458,
+      "desktop_share": 0.3934,
+      "mobile_share": 0.6066,
+      "countries": [
+        {
+          "cc": "US",
+          "name": "United States",
+          "traffic": 368917639,
+          "share": 0.9081
+        },
+        {
+          "cc": "CA",
+          "name": "Canada",
+          "traffic": 6336045,
+          "share": 0.0156
+        },
+        {
+          "cc": "MX",
+          "name": "Mexico",
+          "traffic": 6143482,
+          "share": 0.0151
+        },
+        {
+          "cc": "IN",
+          "name": "India",
+          "traffic": 2635928,
+          "share": 0.0065
+        },
+        {
+          "cc": "CN",
+          "name": "China",
+          "traffic": 1622228,
+          "share": 0.004
+        }
+      ],
+      "top_sources": [
+        {
+          "host": "Direct",
+          "share": 0.53001535,
+          "value": 84704810
+        },
+        {
+          "host": "google.com__Google organic",
+          "share": 0.10208905,
+          "value": 16315440
+        },
+        {
+          "host": "amazon.com",
+          "share": 0.01779943,
+          "value": 2844628
+        },
+        {
+          "host": "mail.google.com",
+          "share": 0.00836478,
+          "value": 1336823
+        }
+      ],
+      "journey_date": "2026-11-15",
+      "source_url": "https://www.semrush.com/website/walmart.com/overview/"
+    }
+  },
+  "channels": {
+    "attempted": "2026-12-23",
+    "source": "Similarweb website overview (free page)",
+    "source_url_template": "https://www.similarweb.com/website/{domain}/",
+    "status": "unavailable",
+    "reason": "HTTP 403 ERROR — CloudFront Request blocked, for all 11 domains (agent-browser headed, 12s wait, text 513 bytes)",
+    "sites": {
+      "sephora.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/sephora.com/",
+        "text_file": "toolkit/out/similarweb/sephora.com.txt"
+      },
+      "crocs.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/crocs.com/",
+        "text_file": "toolkit/out/similarweb/crocs.com.txt"
+      },
+      "gymshark.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/gymshark.com/",
+        "text_file": "toolkit/out/similarweb/gymshark.com.txt"
+      },
+      "fashionnova.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/fashionnova.com/",
+        "text_file": "toolkit/out/similarweb/fashionnova.com.txt"
+      },
+      "samsung.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/samsung.com/",
+        "text_file": "toolkit/out/similarweb/samsung.com.txt"
+      },
+      "nike.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/nike.com/",
+        "text_file": "toolkit/out/similarweb/nike.com.txt"
+      },
+      "ulta.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/ulta.com/",
+        "text_file": "toolkit/out/similarweb/ulta.com.txt"
+      },
+      "walmart.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/walmart.com/",
+        "text_file": "toolkit/out/similarweb/walmart.com.txt"
+      },
+      "target.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/target.com/",
+        "text_file": "toolkit/out/similarweb/target.com.txt"
+      },
+      "hellofresh.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/hellofresh.com/",
+        "text_file": "toolkit/out/similarweb/hellofresh.com.txt"
+      },
+      "statefarm.com": {
+        "status": "unavailable",
+        "http": 403,
+        "source_url": "https://www.similarweb.com/website/statefarm.com/",
+        "text_file": "toolkit/out/similarweb/statefarm.com.txt"
+      }
+    }
+  }
+}

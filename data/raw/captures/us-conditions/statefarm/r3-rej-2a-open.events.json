@@ -1,0 +1,1649 @@
+[
+ {
+  "vendor": "tiktok",
+  "event": "Click",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798039065776-6163509068385",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:17:45.776Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35::5oWNZzpZ0CN5FvASwehr",
+    "pageview_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35-_loJA.0.0::d815b086-fee3-11f1-8ec2-cae9b9cdeb35",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1798039002730::5FTrUvT7LLF3C3EykfJi",
+      "page_csid": "1798039002730::S11ZXYarivXvUS6pt2gY",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3600
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-45045.0::63042.1.481.7623::63005.1.6948"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Click",
+   "auto_collected_properties": {
+    "page_trigger": "Click",
+    "trigger_element": {
+     "tag": "A",
+     "attributes": {
+      "class": "-oneX-link--block--variant2-oneX-link-tertiary",
+      "destination": "https://www.statefarm.com/customer-care/privacy-security/privacy/california-privacy-rights/do-not-sell"
+     },
+     "inner_text": "Do Not Sell or Share My PersonalInformation",
+     "xpath": "/HTML/body[1]/div[2]/footer[1]/div[2]/div[1]/section[2]/div[2]/a[3]",
+     "num_child_buttons": 0,
+     "timestamp": "2026-12-23T15:17:45.772Z",
+     "position": {
+      "x": 364.328125,
+      "y": 664.828125
+     },
+     "filter_version": "v1"
+    },
+    "intent_data": [
+     {
+      "destination": "https://www.statefarm.com/customer-care/privacy-security/privacy/california-privacy-rights/do-not-sell",
+      "inner_text": "Do Not Sell or Share My PersonalInformation",
+      "from": "composedPath"
+     }
+    ]
+   }
+  },
+  "time": "15:17:45.777",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:45.794",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.819",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.1.1.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.824",
+  "status": 200,
+  "url": "https://js.adsrvr.org/up_loader.1.1.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.830",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&ae=g&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&en=page_view&dl=https%3A%2F%2Fwww.statefarm.com%2",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.844",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1054996086/?random=1798039073838&cv=11&fst=1798039073838&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v899888248za20ozb84",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.844",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1054996086/?random=1798039073838&cv=11&fst=1798039073838&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v899888248za20ozb849799669zd849799669xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.845",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-1054996086&en=page_view&dl=https%3A%2F%2Fwww.st",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.861",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16704690769/?random=1798039073856&cv=11&fst=1798039073856&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213758225za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.862",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16704690769/?random=1798039073856&cv=11&fst=1798039073856&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213758225za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.863",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-16704690769&en=page_view&dl=https%3A%2F%2Fwww.st",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.876",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/473928795/?random=1798039073871&cv=11&fst=1798039073871&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9196257029za20ozb84",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.876",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/473928795/?random=1798039073871&cv=11&fst=1798039073871&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9196257029za20ozb849799669zd849799669xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.878",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-473928795&en=page_view&dl=https%3A%2F%2Fwww.stat",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.891",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/863397898/?random=1798039073886&cv=11&fst=1798039073886&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v883346223za20ozb849",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.892",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/863397898/?random=1798039073886&cv=11&fst=1798039073886&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v883346223za20ozb849799669zd849799669xecxf1&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.893",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-863397898&en=page_view&dl=https%3A%2F%2Fwww.stat",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.907",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10985678050/?random=1798039073901&cv=11&fst=1798039073901&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9192847189za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.907",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/10985678050/?random=1798039073901&cv=11&fst=1798039073901&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9192847189za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.908",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-10985678050&en=page_view&dl=https%3A%2F%2Fwww.st",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.921",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/978444974/?random=1798039073917&cv=11&fst=1798039073917&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v886252758za20ozb849",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.922",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/978444974/?random=1798039073917&cv=11&fst=1798039073917&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v886252758za20ozb849799669zd849799669xecxf1&gcd=1",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.923",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-978444974&en=page_view&dl=https%3A%2F%2Fwww.stat",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-4520290",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.934",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=DC-4520290&en=page_view&dl=https%3A%2F%2Fwww.statef",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.947",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1042761797/?random=1798039073942&cv=11&fst=1798039073942&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213039540za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.947",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1042761797/?random=1798039073942&cv=11&fst=1798039073942&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213039540za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.948",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-1042761797&en=page_view&dl=https%3A%2F%2Fwww.sta",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11227412",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.959",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=DC-11227412&en=page_view&dl=https%3A%2F%2Fwww.stat",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.972",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1026860104/?random=1798039073967&cv=11&fst=1798039073967&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9101167249za20ozb8",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.972",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1026860104/?random=1798039073967&cv=11&fst=1798039073967&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9101167249za20ozb849799669zd849799669xecxf1&gcd",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.973",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-1026860104&en=page_view&dl=https%3A%2F%2Fwww.st",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.986",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11248472729/?random=1798039073981&cv=11&fst=1798039073981&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9181801948za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:53.986",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11248472729/?random=1798039073981&cv=11&fst=1798039073981&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9181801948za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:53.988",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-11248472729&en=page_view&dl=https%3A%2F%2Fwww.s",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.000",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11220053904/?random=1798039073996&cv=11&fst=1798039073996&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164041519za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.001",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11220053904/?random=1798039073996&cv=11&fst=1798039073996&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164041519za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.003",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16907958140/?random=1798039074001&cv=11&fst=1798039074001&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164041519za20ozb",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.004",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/16907958140/?random=1798039074001&cv=11&fst=1798039074001&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164041519za20ozb849799669zd849799669xecxf1&gc",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-11220053904",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.005",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-11220053904&en=page_view&dl=https%3A%2F%2Fwww.s",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.019",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/897895752/?random=1798039074014&cv=11&fst=1798039074014&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9101168021za20ozb84",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.019",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/897895752/?random=1798039074014&cv=11&fst=1798039074014&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9101168021za20ozb849799669zd849799669xecxf1&gcd=",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-897895752",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.020",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-897895752&en=page_view&dl=https%3A%2F%2Fwww.sta",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.034",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1038041437/?random=1798039074029&cv=11&fst=1798039074029&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8e_AW-1038041437za",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:54.034",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/1038041437/?random=1798039074029&cv=11&fst=1798039074029&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8e_AW-1038041437za20ozb849799669zd849799669xecx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.036",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=AW-1038041437&en=page_view&dl=https%3A%2F%2Fwww.sta",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-3WRNTYXP84",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.054",
+  "status": 200,
+  "url": "https://sst.statefarm.com/g/collect?v=2&tid=G-3WRNTYXP84&gtm=45je6cg1v9178161793z8849799669za20gzb849799669zd849799669xf1&_p=1798039069077&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=770471933&_eu=EAAAAGQ&_fplc",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "DC-11264551",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.069",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=0&auid=87439938.1798038979&dt=California%20Do%20Not%20Sell%20Notice%20-%20State%20Farm%C2%AE&tid=DC-11264551&en=page_view&dl=https%3A%2F%2Fwww.state",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_36kqcuu7",
+  "event_id": "fbe6d75994b15606de4d9ad12947884a18b8479f5f45838f8fdb7814fbd7932e",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.conversionId": "fbe6d75994b15606de4d9ad12947884a18b8479f5f45838f8fdb7814fbd7932e"
+  },
+  "flags": [],
+  "time": "15:17:54.084",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_36kqcuu7&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "1936962093151750",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.102",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=1936962093151750&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=https%3A%2F%2Fwww.statefarm.com&if=false&ts=1798039074099&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": "PAGE_VIEW",
+  "account": "2f0ca4be-e310-4347-a688-421e70cfc0e5",
+  "event_id": "@-0d2fb497-723c-4a01-a418-5cce36d445b4",
+  "user_keys": [
+   "u_c1",
+   "u_sclid",
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.110",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p?pid=2f0ca4be-e310-4347-a688-421e70cfc0e5&ev=PAGE_VIEW&intg=gtm&pids=2f0ca4be-e310-4347-a688-421e70cfc0e5&u_c1=b9d7f828-2d25-4594-b838-082edad0070c&cdid=%40-0d2fb497-723c-4a01",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.117",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "528857779805042",
+  "event_id": "15497504262981.918",
+  "user_keys": [],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.122",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/?id=528857779805042&ev=PageView&dl=https%3A%2F%2Fwww.statefarm.com&rl=https%3A%2F%2Fwww.statefarm.com&if=false&ts=1798039074122&iw=false&sw=1470&sh=956&v=2.9.451&r=stable&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.125",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=ijc4snf&cookie_sync=1&upv=3.0.0&upid=9nilek2&ref=https%3A%2F%2Fwww.statefarm.com%2Fcustomer-care%2Fprivacy-security%2Fprivacy%2Fcalifornia-privacy-ri",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.312",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.312",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=PageView&gtmVersion=3.5&ts=1798039074312&eventSource=amzn.js&uuid=03390f57-3f73-4507-957c-63631ea22c05&asi=amzn1.1.1798",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.312",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.313",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=1adb93dd-a1f7-467e-8eb4-83b9ab3ae08b&event=SFPageView&gtmVersion=3.5&ts=1798039074312&eventSource=amzn.js&uuid=03faced2-1d84-4f57-b475-3a9d3bfb7dac&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "SFPageView",
+  "account": "33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.313",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=33a3a11a-cf16-4bf8-b7f3-9501dd4b6e7c&event=SFPageView&gtmVersion=3.5&ts=1798039074312&eventSource=amzn.js&uuid=d99e0c43-ebdb-4cc0-8d8f-7d7ab47d994d&asi=amzn1.1.17",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:54.313",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1798039074933-6091991088671-D71VDJJC77U0RAFV66Q0",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:17:54.933Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/customer-care/privacy-security/privacy/california-privacy-rights/do-not-sell",
+     "referrer": "https://www.statefarm.com/",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35::5oWNZzpZ0CN5FvASwehr-D71VDJJC77U0RAFV66Q0",
+    "pageview_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35-eynQL.1.0::0691c50d-fee4-11f1-8231-aaed4a08368b-D71VDJJC77U0RAFV66Q0",
+    "variation_id": "default",
+    "csid": "1798039002730::5FTrUvT7LLF3C3EykfJi",
+    "page_csid": "1798039002730::S11ZXYarivXvUS6pt2gY",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 7,
+      "d": 11100,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 3200
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 1200
+       },
+       {
+        "id": 6,
+        "d": 2300
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 100
+       },
+       {
+        "id": 4,
+        "d": 3200
+       },
+       {
+        "id": 22,
+        "d": 900
+       },
+       {
+        "id": 3,
+        "d": 4100
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.63064.72201::63042.1.481.7623::63005.1.6948"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:17:54.934",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "D71VDJJC77U0RAFV66Q0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers",
+   "ttclid not attached"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1798039075145-5623201065320",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T15:17:55.145Z",
+   "context": {
+    "ad": {
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAHQKQK633SSB85HZW22FJ70_.tt.1.1798039002726"
+    },
+    "pixel": {
+     "code": "D71VDJJC77U0RAFV66Q0",
+     "runtime": "1",
+     "codes": "D71VDJJC77U0RAFV66Q0"
+    },
+    "page": {
+     "url": "https://www.statefarm.com/customer-care/privacy-security/privacy/california-privacy-rights/do-not-sell",
+     "referrer": "https://www.statefarm.com/",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35::5oWNZzpZ0CN5FvASwehr",
+    "pageview_id": "d815c570-fee3-11f1-8ec2-cae9b9cdeb35-eynQL.1.0::0691c50d-fee4-11f1-8231-aaed4a08368b",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1798039002730::5FTrUvT7LLF3C3EykfJi",
+      "page_csid": "1798039002730::S11ZXYarivXvUS6pt2gY",
+      "csct": 1,
+      "pixel_code": "D71VDJJC77U0RAFV66Q0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 1400
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.63064.72201::63042.1.481.7623::63005.1.6948"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/SF_Logo_Red_Standard_Horzintal.png\",\"og:title\":\"California Do Not Sell Notice\",\"og:site_name\":\"State Farm\",\"og:type\":\"website\",\"og:description\":\"California Do Not Sell Notice\",\"twitter:image\":\"https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/state-farm/SF_Logo_Red_Standard_Horzintal.png\",\"twitter:card\":\"summary_large_image\",\"twitter:title\":\"California Do Not Sell Notice\",\"twitter:description\":\"California Do Not Sell Notice\",\"twitter:site\":\"@@StateFarm\"}",
+     "microdata": "[{\"dimensions\":{\"h\":24,\"w\":1139},\"properties\":{},\"subscopes\":[{\"dimensions\":{\"h\":24,\"w\":118},\"properties\":{\"item\":\"/customer-care\",\"name\":\"Customer Care\",\"position\":\"1\"},\"subscopes\":[],\"type\":\"http://schema.org/ListItem\"},{\"dimensions\":{\"h\":24,\"w\":151},\"properties\":{\"item\":\"/customer-care/privacy-security\",\"name\":\"Privacy and Security\",\"position\":\"2\"},\"subscopes\":[],\"type\":\"http://schema.org/ListItem\"},{\"dimensions\":{\"h\":24,\"w\":169},\"properties\":{\"item\":\"/customer-care/privacy-security/privacy\",\"name\":\"Notice of Privacy Policy\",\"position\":\"3\"},\"subscopes\":[],\"type\":\"http://schema.org/ListItem\"},{\"dimensions\":{\"h\":24,\"w\":174},\"properties\":{\"item\":\"/customer-care/privacy-security/privacy/california-privacy-rights\",\"name\":\"California Privacy Rights\",\"position\":\"4\"},\"subscopes\":[],\"type\":\"http://schema.org/ListItem\"},{\"dimensions\":{\"h\":24,\"w\":68},\"properties\":{\"item\":\"\",\"name\":\"Do Not Sell\",\"position\":\"5\"},\"subscopes\":[],\"type\":\"http://schema.org/ListItem\"}],\"type\":\"http://schema.org/BreadcrumbList\"}]",
+     "json_ld": "[]",
+     "meta": "{\"title\":\"California Do Not Sell Notice - State Farm®\",\"meta:description\":\"California Do Not Sell Notice\"}"
+    }
+   }
+  },
+  "time": "15:17:55.145",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:56.123",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16704690769",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.473",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16704690769/?random=1798039073856&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213758225za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1054996086",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.475",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1054996086/?random=1798039073838&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v899888248za20ozb849799669zd849799669xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "473928795",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.476",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/473928795/?random=1798039073871&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9196257029za20ozb849799669zd849799669xecx",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "10985678050",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.478",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/10985678050/?random=1798039073901&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9192847189za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "863397898",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.480",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/863397898/?random=1798039073886&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v883346223za20ozb849799669zd849799669xecxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1042761797",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.481",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1042761797/?random=1798039073942&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9213039540za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1026860104",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.482",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1026860104/?random=1798039073967&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9101167249za20ozb849799669zd849799669xec",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "978444974",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.482",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/978444974/?random=1798039073917&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v886252758za20ozb849799669zd849799669xecxf",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "16907958140",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.914",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/16907958140/?random=1798039074001&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9164041519za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "11248472729",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.914",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11248472729/?random=1798039073981&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9181801948za20ozb849799669zd849799669xe",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "gtag.config",
+  "account": "1038041437",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=gtag.config"
+  },
+  "flags": [],
+  "time": "15:17:56.914",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/1038041437/?random=1798039074029&cv=11&fst=1798038000000&fmt=3&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1z8e_AW-1038041437za20ozb849799669zd849799",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:17:57.890",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ }
+]

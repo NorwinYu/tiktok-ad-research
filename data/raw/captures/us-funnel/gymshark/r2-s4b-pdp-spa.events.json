@@ -1,0 +1,2996 @@
+[
+ {
+  "vendor": "microsoft",
+  "event": "consent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:21:55.244",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=286e60e6-41b1-4cad-aeaf-f93767a796a4&bo=4&sid=6bdd57d0fe1b11f18bc02b279c2addfd&vid=6bdd4380fe1b11f18611772e37fdf36d&vids=1&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:21:55.245",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=286e60e6-41b1-4cad-aeaf-f93767a796a4&bo=5&sid=6bdd57d0fe1b11f18bc02b279c2addfd&vid=6bdd4380fe1b11f18611772e37fdf36d&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:55.300",
+  "status": 200,
+  "url": "https://match.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3a%2f%2fwww.gymshark.com&redirect=1",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:55.390",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": null,
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:55.925",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&cb=1797952915924&dep=2%2CPAGE_LOAD",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1588663722,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "event_id": 1588663722,
+   "sku": 39798361522378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806739714250
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:21:55.927",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A1588663722%2C%22sku%22%3A39798361522378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22pr",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 214300316,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798361522378,
+     "inStock": true,
+     "inventoryQuantity": 236,
+     "price": 56,
+     "size": "xs",
+     "sku": "A6B1E-BB2J-XS",
+     "barcode": "5063699549118"
+    },
+    {
+     "id": 39798324134090,
+     "inStock": true,
+     "inventoryQuantity": 931,
+     "price": 56,
+     "size": "s",
+     "sku": "A6B1E-BB2J-S",
+     "barcode": "5063699547633"
+    },
+    {
+     "id": 39798338289866,
+     "inStock": true,
+     "inventoryQuantity": 2209,
+     "price": 56,
+     "size": "m",
+     "sku": "A6B1E-BB2J-M",
+     "barcode": "5063699537207"
+    },
+    {
+     "id": 39798379708618,
+     "inStock": true,
+     "inventoryQuantity": 1773,
+     "price": 56,
+     "size": "l",
+     "sku": "A6B1E-BB2J-L",
+     "barcode": "5063699537290"
+    },
+    {
+     "id": 39798301655242,
+     "inStock": true,
+     "inventoryQuantity": 531,
+     "price": 56,
+     "size": "xl",
+     "sku": "A6B1E-BB2J-XL",
+     "barcode": "5063699547367"
+    },
+    {
+     "id": 39798391701706,
+     "inStock": true,
+     "inventoryQuantity": 81,
+     "price": 56,
+     "size": "xxl",
+     "sku": "A6B1E-BB2J-XXL",
+     "barcode": "5063699547381"
+    },
+    {
+     "id": 39798311518410,
+     "inStock": true,
+     "inventoryQuantity": 59,
+     "price": 56,
+     "size": "3xl",
+     "sku": "A6B1E-BB2J-3XL",
+     "barcode": "5063699537252"
+    }
+   ],
+   "event_id": 214300316,
+   "currency": "USD",
+   "value": 56,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:21:55.927",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22sku%22%3A%5B%7B%22id%22%3A39798361522378%2C%22inStock%22%3Atrue%2C%22inventoryQuantity%22%3A236%2C%22price%22%3A56%2C%22size%22%3A%22xs%22%2C%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "init",
+  "account": "2618098611272",
+  "event_id": null,
+  "user_keys": [
+   "gtm_version",
+   "np"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:56.015",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?tid=2618098611272&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%7D&event=init&ad=%7B%22loc%22%3A%22https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-cos",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"variant_variant-link__wSXIy skeleton_global-skeleton-animation__1TP2C\",\"destination\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"id\":\"\",\"imageUrl\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2_3840x.jpg?v=1794234753\",\"innerText\":\"\",\"numChildButtons\":0,\"tag\":\"a\",\"type\":null,\"name\":\"\"}",
+   "cd[buttonText]": "Cosy Luxe Cuffed Joggers in Shadow Blue",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Black | Gymshark\"}"
+  },
+  "flags": [],
+  "time": "15:21:56.017",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"variant_variant-link__wSXIy skeleton_global-skeleton-animation__1TP2C\",\"destination\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"id\":\"\",\"imageUrl\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2_3840x.jpg?v=1794234753\",\"innerText\":\"\",\"numChildButtons\":0,\"tag\":\"a\",\"type\":null,\"name\":\"\"}",
+   "cd[buttonText]": "Cosy Luxe Cuffed Joggers in Shadow Blue",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Black | Gymshark\"}"
+  },
+  "flags": [],
+  "time": "15:21:56.017",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1797952916061-5266179779778-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:21:56.061Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.0::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-179694.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:21:56.062",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797952916059-5884270536392-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:21:56.059Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.0::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 13000,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 3700
+       },
+       {
+        "id": 18,
+        "d": 100
+       },
+       {
+        "id": 15,
+        "d": 0
+       },
+       {
+        "id": 7,
+        "d": 300
+       },
+       {
+        "id": 6,
+        "d": 4800
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 200
+       },
+       {
+        "id": 4,
+        "d": 6400
+       },
+       {
+        "id": 22,
+        "d": 1000
+       },
+       {
+        "id": 3,
+        "d": 7500
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-179694.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:21:56.062",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "823557903",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:21:56.071",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/823557903/?random=1797952911670&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "933026149",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "ads_data_redaction=false"
+  },
+  "flags": [],
+  "time": "15:21:56.071",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/933026149/?random=1797952911673&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r3r3r3r",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952916277-6808151123817",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:21:56.277Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "referrer": "",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.0::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 0,
+    "sessions": [
+     {
+      "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+      "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 3400,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.-179694.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Black\",\"og:description\":\"Shop the Cosy Luxe Cuffed Joggers in black. With next day delivery and free returns, shop online today at Gymshark.\",\"og:type\":\"website\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Black\",\"twitter:description\":\"Shop the Cosy Luxe Cuffed Joggers in black. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$56\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806739714250\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-19T00:37:49.000+00:00\",\"description\":\"The sweats feel and look great. They’re comfortable, stylish, and can go with a lot of outfits\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"black\",\"category\":\"pants\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"xs\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699549118\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"s\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699547633\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"m\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699537207\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"l\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699537290\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"xl\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699547367\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"xxl\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699547381\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-BB2J\",\"size\":\"3xl\",\"sku\":\"A6B1E-BB2J\",\"mpn\":\"A6B1E-BB2J-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Black_A6B1E_BB2J_2.jpg?v=1794233063\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&amp;utm_medium=paid_social&amp;utm_campaign=se_research_test&amp;ttclid=E.C.P.TESTCLICKID123\",\"gtin\":\"5063699537252\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Black | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Cuffed Joggers in black. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:21:56.278",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1588663722,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1588663722,
+   "sku": 39798361522378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806739714250
+    }
+   ]
+  },
+  "flags": [],
+  "time": "15:21:56.480",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A1588663722%2C%22sku%22%3A39798361522378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22prod",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 214300316,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798361522378,
+     "inStock": true,
+     "inventoryQuantity": 236,
+     "price": 56,
+     "size": "xs",
+     "sku": "A6B1E-BB2J-XS",
+     "barcode": "5063699549118"
+    },
+    {
+     "id": 39798324134090,
+     "inStock": true,
+     "inventoryQuantity": 931,
+     "price": 56,
+     "size": "s",
+     "sku": "A6B1E-BB2J-S",
+     "barcode": "5063699547633"
+    },
+    {
+     "id": 39798338289866,
+     "inStock": true,
+     "inventoryQuantity": 2209,
+     "price": 56,
+     "size": "m",
+     "sku": "A6B1E-BB2J-M",
+     "barcode": "5063699537207"
+    },
+    {
+     "id": 39798379708618,
+     "inStock": true,
+     "inventoryQuantity": 1773,
+     "price": 56,
+     "size": "l",
+     "sku": "A6B1E-BB2J-L",
+     "barcode": "5063699537290"
+    },
+    {
+     "id": 39798301655242,
+     "inStock": true,
+     "inventoryQuantity": 531,
+     "price": 56,
+     "size": "xl",
+     "sku": "A6B1E-BB2J-XL",
+     "barcode": "5063699547367"
+    },
+    {
+     "id": 39798391701706,
+     "inStock": true,
+     "inventoryQuantity": 81,
+     "price": 56,
+     "size": "xxl",
+     "sku": "A6B1E-BB2J-XXL",
+     "barcode": "5063699547381"
+    },
+    {
+     "id": 39798311518410,
+     "inStock": true,
+     "inventoryQuantity": 59,
+     "price": 56,
+     "size": "3xl",
+     "sku": "A6B1E-BB2J-3XL",
+     "barcode": "5063699537252"
+    }
+   ],
+   "event_id": 214300316,
+   "currency": "USD",
+   "value": 56,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy"
+  },
+  "flags": [],
+  "time": "15:21:56.481",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmb/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:56.895",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmb/generic?ttd_pid=r2kbify&ttd_puid=esid%3D14060%3BMPID%3D-2502176707753179623%3BKey%3Deu1-ebd2cad076757c498ce604d818b0d8ae%3Benv%3D2&ttd_tpi=1&domain=www.gymshark.com",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/generic",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:57.345",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=pubmatic",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/google",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:57.559",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/google?g_uuid=&gdpr=0&gdpr_consent=&ttd_tdid=08d12e87-2ab0-4538-972c-d643de9e9227&google_error=15",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:21:58.360",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cmf/appnexus",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.284",
+  "status": 0,
+  "url": "https://match.adsrvr.org/track/cmf/appnexus?ttd=1&anid=3057268134898409319&ttd_tdid=08d12e87-2ab0-4538-972c-d643de9e9227",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "PageVisit",
+  "account": "t2_av89e34j",
+  "event_id": "c70adf71-d66a-4c31-ae64-84b28b471116",
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.293",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=PageVisit",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/up_loader.3.0.0.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.294",
+  "status": 304,
+  "url": "https://js.adsrvr.org/up_loader.3.0.0.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1084240669,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1084240669,
+   "sku": 39798361522378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806739714250
+    }
+   ],
+   "aem_product_id": [
+    "6806739714250"
+   ]
+  },
+  "flags": [],
+  "time": "15:22:00.316",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=pagevisit&ed=%7B%22event_id%22%3A1084240669%2C%22sku%22%3A39798361522378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22pr",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {
+   "lpv_trigger_type": "second_jump"
+  },
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1797952920326-8435668968918-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.326Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {
+    "lpv_trigger_type": "second_jump"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:22:00.327",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "",
+   "message_id": "messageId-1797952920326-1100108572245-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.326Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "tf": "hc",
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 3400
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 5,
+      "d": 0
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:22:00.329",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "pagevisit",
+  "account": "2618098611272",
+  "event_id": 1084240669,
+  "user_keys": [
+   "aem_facebook_id",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "event_id": 1084240669,
+   "sku": 39798361522378,
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "line_items": [
+    {
+     "product_id": 6806739714250
+    }
+   ],
+   "aem_product_id": [
+    "6806739714250"
+   ]
+  },
+  "flags": [],
+  "time": "15:22:00.338",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/?event=pagevisit&ed=%7B%22event_id%22%3A1084240669%2C%22sku%22%3A39798361522378%2C%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22line_items%22%3A%5B%7B%22prod",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.339",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.340",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797952911664&eventSource=amzn.js&uuid=86fa360b-a2c1-416a-88de-b5f20b9d2d2f&asi=amzn1.1.1797952920000.9874d",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/amzn.js",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.340",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/amzn.js",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.340",
+  "status": 0,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797952920294&eventSource=amzn.js&uuid=f9658a90-056c-4a5b-917d-aa211729279e&asi=amzn1.1.1797952920000.9874d",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "/aat/allowlist/allowlist.json",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:00.340",
+  "status": 200,
+  "url": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "reddit",
+  "event": "ViewContent",
+  "account": "t2_av89e34j",
+  "event_id": "ea43abc604a5f197466d094d2f67192c0b79fd29c9408bf893065315e8d64b8f",
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "m.products": "[{\"id\":\"6806738796746\",\"name\":\"cosy luxe cuffed joggers\",\"category\":\"mens>apparel>pants>joggers\"}]",
+   "m.conversionId": "ea43abc604a5f197466d094d2f67192c0b79fd29c9408bf893065315e8d64b8f"
+  },
+  "flags": [],
+  "time": "15:22:00.534",
+  "status": 200,
+  "url": "https://alb.reddit.com/rp?id=t2_av89e34j&event=ViewContent",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "view_item",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {
+   "gc": "USD",
+   "pagetype": "product",
+   "prodid": "6806738796746"
+  },
+  "flags": [],
+  "time": "15:22:00.570",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=134606084&tm=gtm002&Ver=2&mid=286e60e6-41b1-4cad-aeaf-f93767a796a4&bo=6&sid=6bdd57d0fe1b11f18bc02b279c2addfd&vid=6bdd4380fe1b11f18611772e37fdf36d&vids=0&msclkid=N&clxi",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 426569498,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798381609162,
+     "inStock": true,
+     "inventoryQuantity": 79,
+     "price": 56,
+     "size": "xs",
+     "sku": "A6B1E-UFG8-XS",
+     "barcode": "5063699546711"
+    },
+    {
+     "id": 39798388981962,
+     "inStock": true,
+     "inventoryQuantity": 318,
+     "price": 56,
+     "size": "s",
+     "sku": "A6B1E-UFG8-S",
+     "barcode": "5063699537689"
+    },
+    {
+     "id": 39798338912458,
+     "inStock": true,
+     "inventoryQuantity": 778,
+     "price": 56,
+     "size": "m",
+     "sku": "A6B1E-UFG8-M",
+     "barcode": "5063699539348"
+    },
+    {
+     "id": 39798297952458,
+     "inStock": true,
+     "inventoryQuantity": 619,
+     "price": 56,
+     "size": "l",
+     "sku": "A6B1E-UFG8-L",
+     "barcode": "5063699548852"
+    },
+    {
+     "id": 39798351495370,
+     "inStock": true,
+     "inventoryQuantity": 171,
+     "price": 56,
+     "size": "xl",
+     "sku": "A6B1E-UFG8-XL",
+     "barcode": "5063699546667"
+    },
+    {
+     "id": 39798304047306,
+     "inStock": true,
+     "inventoryQuantity": 30,
+     "price": 56,
+     "size": "xxl",
+     "sku": "A6B1E-UFG8-XXL",
+     "barcode": "5063699537597"
+    },
+    {
+     "id": 39798373581002,
+     "inStock": true,
+     "inventoryQuantity": 25,
+     "price": 56,
+     "size": "3xl",
+     "sku": "A6B1E-UFG8-3XL",
+     "barcode": "5063699545455"
+    }
+   ],
+   "event_id": 426569498,
+   "currency": "USD",
+   "value": 56,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "aem_product_id": [
+    "6806738796746"
+   ]
+  },
+  "flags": [],
+  "time": "15:22:00.574",
+  "status": 200,
+  "url": "https://ct.pinterest.com/user/?event=viewcontent&ed=%7B%22sku%22%3A%5B%7B%22id%22%3A39798381609162%2C%22inStock%22%3Atrue%2C%22inventoryQuantity%22%3A79%2C%22price%22%3A56%2C%22size%22%3A%22xs%22%2C%2",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "cosy luxe cuffed joggers",
+   "cd[content_category]": "mens>apparel>pants>joggers",
+   "cd[content_ids]": "[6806738796746]",
+   "cd[content_type]": "product",
+   "cd[value]": "56.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:22:00.576",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "293240424340622",
+  "event_id": null,
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[content_name]": "cosy luxe cuffed joggers",
+   "cd[content_category]": "mens>apparel>pants>joggers",
+   "cd[content_ids]": "[6806738796746]",
+   "cd[content_type]": "product",
+   "cd[value]": "56.00",
+   "cd[currency]": "USD"
+  },
+  "flags": [],
+  "time": "15:22:00.577",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "c04ebb1f-9df2-4693-93c5-8e252a34bf2d",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806738796746\"]",
+   "cd[contents]": "[{\"id\":\"6806738796746\",\"quantity\":1,\"name\":\"Cosy Luxe Cuffed Joggers\",\"brand\":\"Gymshark\",\"category\":\"Mens>Apparel>Pants>joggers\",\"item_price\":56}]",
+   "cd[value]": "56"
+  },
+  "flags": [],
+  "time": "15:22:00.578",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "293240424340622",
+  "event_id": "c04ebb1f-9df2-4693-93c5-8e252a34bf2d",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,C0002,C0003,C0004",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806738796746\"]",
+   "cd[contents]": "[{\"id\":\"6806738796746\",\"quantity\":1,\"name\":\"Cosy Luxe Cuffed Joggers\",\"brand\":\"Gymshark\",\"category\":\"Mens>Apparel>Pants>joggers\",\"item_price\":56}]",
+   "cd[value]": "56"
+  },
+  "flags": [],
+  "time": "15:22:00.579",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "pinterest",
+  "event": "viewcontent",
+  "account": "2618098611272",
+  "event_id": 426569498,
+  "user_keys": [
+   "aem_eligible_list",
+   "aem_facebook_id",
+   "aem_fn",
+   "aem_ga_client_id",
+   "aem_source",
+   "external_id",
+   "gtm_version",
+   "np",
+   "pin_unauth"
+  ],
+  "click_id": null,
+  "params": {
+   "sku": [
+    {
+     "id": 39798381609162,
+     "inStock": true,
+     "inventoryQuantity": 79,
+     "price": 56,
+     "size": "xs",
+     "sku": "A6B1E-UFG8-XS",
+     "barcode": "5063699546711"
+    },
+    {
+     "id": 39798388981962,
+     "inStock": true,
+     "inventoryQuantity": 318,
+     "price": 56,
+     "size": "s",
+     "sku": "A6B1E-UFG8-S",
+     "barcode": "5063699537689"
+    },
+    {
+     "id": 39798338912458,
+     "inStock": true,
+     "inventoryQuantity": 778,
+     "price": 56,
+     "size": "m",
+     "sku": "A6B1E-UFG8-M",
+     "barcode": "5063699539348"
+    },
+    {
+     "id": 39798297952458,
+     "inStock": true,
+     "inventoryQuantity": 619,
+     "price": 56,
+     "size": "l",
+     "sku": "A6B1E-UFG8-L",
+     "barcode": "5063699548852"
+    },
+    {
+     "id": 39798351495370,
+     "inStock": true,
+     "inventoryQuantity": 171,
+     "price": 56,
+     "size": "xl",
+     "sku": "A6B1E-UFG8-XL",
+     "barcode": "5063699546667"
+    },
+    {
+     "id": 39798304047306,
+     "inStock": true,
+     "inventoryQuantity": 30,
+     "price": 56,
+     "size": "xxl",
+     "sku": "A6B1E-UFG8-XXL",
+     "barcode": "5063699537597"
+    },
+    {
+     "id": 39798373581002,
+     "inStock": true,
+     "inventoryQuantity": 25,
+     "price": 56,
+     "size": "3xl",
+     "sku": "A6B1E-UFG8-3XL",
+     "barcode": "5063699545455"
+    }
+   ],
+   "event_id": 426569498,
+   "currency": "USD",
+   "value": 56,
+   "order_quantity": "1",
+   "np": "gtm",
+   "gtm_version": "legacy",
+   "aem_product_id": [
+    "6806738796746"
+   ]
+  },
+  "flags": [],
+  "time": "15:22:00.644",
+  "status": 200,
+  "url": "https://ct.pinterest.com/v3/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:03.642",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797952920294&eventSource=amzn.js&uuid=f9658a90-056c-4a5b-917d-aa211729279e&asi=amzn1.1.1797952920000.9874d",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "amazon_ads",
+  "event": "PageView",
+  "account": "792282f1-f7c2-4637-8571-a5f2dc0a44e0",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:03.923",
+  "status": 200,
+  "url": "https://s.amazon-adsystem.com/iu3?pid=792282f1-f7c2-4637-8571-a5f2dc0a44e0&event=PageView&ts=1797952911664&eventSource=amzn.js&uuid=86fa360b-a2c1-416a-88de-b5f20b9d2d2f&asi=amzn1.1.1797952920000.9874d",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "ViewContent",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {
+   "content_id": 6806738796746,
+   "content_type": "product_group",
+   "content_name": "cosy luxe cuffed joggers",
+   "quantity": 1,
+   "price": "56.00",
+   "value": "56.00",
+   "currency": "USD"
+  },
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "ViewContent",
+   "event_id": "",
+   "message_id": "messageId-1797952924450-1699304520637-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:04.450Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051",
+     "external_id": "GA1.1.2056998887.1797952770",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [
+     {
+      "id": 10,
+      "d": 1300
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 1600
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 10,
+      "d": 1500
+     },
+     {
+      "id": 12,
+      "d": 0
+     },
+     {
+      "id": 2,
+      "d": 2900
+     },
+     {
+      "id": 3,
+      "d": 400
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::4810.2.0"
+   },
+   "properties": {
+    "content_id": 6806738796746,
+    "content_type": "product_group",
+    "content_name": "cosy luxe cuffed joggers",
+    "quantity": 1,
+    "price": "56.00",
+    "value": "56.00",
+    "currency": "USD"
+   },
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:22:04.451",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952920641-7634417776297",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.641Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+      "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 2900,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "d": 300
+     },
+     {
+      "id": 4,
+      "d": 200
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:type\":\"website\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$56\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\",\"og:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"og:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"twitter:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"twitter:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806738796746\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-19T00:37:49.000+00:00\",\"description\":\"The sweats feel and look great. They’re comfortable, stylish, and can go with a lot of outfits\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"blue\",\"category\":\"pants\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xs\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546711\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"s\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537689\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"m\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699539348\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"l\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699548852\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546667\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xxl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537597\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"3xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699545455\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:22:04.452",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EnrichAM",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "EnrichAM",
+   "event_id": "",
+   "message_id": "messageId-1797952924453-6531841087032-C8PM4U59481U83L7JFP0",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:04.453Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051",
+     "external_id": "GA1.1.2056998887.1797952770",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op-C8PM4U59481U83L7JFP0",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2-C8PM4U59481U83L7JFP0",
+    "variation_id": "default",
+    "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+    "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1797952916052",
+    "ppf": [
+     {
+      "id": 6,
+      "d": 1600,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::4810.2.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "15:22:04.454",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "/api/v2/pixel",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:04.454",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel?analytics_message=eyJldmVudCI6IkVucmljaEFNIiwiZXZlbnRfaWQiOiIiLCJtZXNzYWdlX2lkIjoibWVzc2FnZUlkLTE3OTc5NTI5MjQ0NTMtNjUzMTg0MTA4NzAzMi1DOFBNNFU1OTQ4MVU4M0w3SkZQ",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952920641-7634417776297",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.641Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+      "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 2900,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "d": 300
+     },
+     {
+      "id": 4,
+      "d": 200
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:type\":\"website\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$56\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\",\"og:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"og:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"twitter:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"twitter:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806738796746\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-19T00:37:49.000+00:00\",\"description\":\"The sweats feel and look great. They’re comfortable, stylish, and can go with a lot of outfits\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"blue\",\"category\":\"pants\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xs\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546711\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"s\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537689\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"m\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699539348\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"l\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699548852\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546667\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xxl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537597\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"3xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699545455\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:22:04.654",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952920641-7634417776297",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.641Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+      "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 2900,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "d": 300
+     },
+     {
+      "id": 4,
+      "d": 200
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:type\":\"website\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$56\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\",\"og:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"og:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"twitter:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"twitter:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806738796746\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-19T00:37:49.000+00:00\",\"description\":\"The sweats feel and look great. They’re comfortable, stylish, and can go with a lot of outfits\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"blue\",\"category\":\"pants\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xs\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546711\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"s\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537689\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"m\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699539348\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"l\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699548852\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546667\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xxl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537597\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"3xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699545455\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:22:04.858",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:04.928",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/cei",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:04.931",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/cei?advertiser_id=09zxz1y&cookie_sync=1&upv=3.0.0&upid=2glib5n&ref=https%3A%2F%2Fwww.gymshark.com%2Fproducts%2Fgymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Metadata",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id",
+   "no advanced-matching identifiers"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952920641-7634417776297",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:00.641Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1,
+    "sessions": [
+     {
+      "csid": "1797952916057::7ssbvLTRe4GYOsvLzIAm",
+      "page_csid": "1797952916058::iDFDumJQh6IgdvvCFMOf",
+      "csct": 1,
+      "pixel_code": "C8PM4U59481U83L7JFP0"
+     }
+    ]
+   },
+   "_inspection": {
+    "ppf": [
+     {
+      "id": 6,
+      "d": 2900,
+      "f": [
+       {
+        "id": 25,
+        "d": 0
+       },
+       {
+        "id": 25,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 1,
+      "d": 300
+     },
+     {
+      "id": 4,
+      "d": 200
+     }
+    ],
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::0.0.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Metadata",
+   "auto_collected_properties": {
+    "page_trigger": "PageView",
+    "content_data": {
+     "open_graph": "{\"og:url\":\"https://www.gymshark.com\",\"og:site_name\":\"Gymshark\",\"og:type\":\"website\",\"twitter:site\":\"@\",\"twitter:card\":\"product\",\"twitter:label1\":\"Price\",\"twitter:data1\":\"$56\",\"twitter:label2\":\"Brand\",\"twitter:data2\":\"Gymshark | We Do Gym.\",\"og:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"og:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"og:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"og:image:secure_url\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"twitter:title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue\",\"twitter:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\",\"twitter:image\":\"http://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"}",
+     "microdata": "[]",
+     "json_ld": "[{\"@context\":\"https://schema.org\",\"@type\":\"ProductGroup\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"brand\":{\"@type\":\"Brand\",\"name\":\"Gymshark | We Do Gym\"},\"productGroupID\":\"6806738796746\",\"variesBy\":[\"https://schema.org/size\"],\"image\":[\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\"],\"aggregateRating\":{\"@type\":\"AggregateRating\",\"ratingValue\":5,\"reviewCount\":2,\"bestRating\":5,\"worstRating\":1},\"review\":[{\"@type\":\"Review\",\"author\":{\"@type\":\"Person\"},\"datePublished\":\"2026-12-19T00:37:49.000+00:00\",\"description\":\"The sweats feel and look great. They’re comfortable, stylish, and can go with a lot of outfits\",\"reviewRating\":{\"@type\":\"Rating\",\"bestRating\":5,\"worstRating\":1,\"ratingValue\":5}}],\"color\":\"blue\",\"category\":\"pants\",\"hasVariant\":[{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xs\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XS\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546711\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"s\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-S\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537689\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"m\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-M\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699539348\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"l\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-L\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699548852\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699546667\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"xxl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-XXL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699537597\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}},{\"@type\":\"Product\",\"name\":\"Cosy Luxe Cuffed Joggers\",\"description\":\"YOUR ULTIMATE REST DAY\\n\\nMade with our bestselling CosyFeel™️ fabric, this collection’s got seriously soft, cosy fleece inside, super smooth fabric on the outside, and effortless boxy silhouettes that hold their shape wear after wear. You’ll find it hard to choose anything else on your days off.\\n\\n\\nPlush, premium CosyFeel™ material that feels lightweight but still keeps you warm\\n\\nSeriously soft, cosy fleece inside\\n\\nSuper smooth fabric on the outside\\n\\nEasy to style with minimal branding and an oversized silhouette\\n\\n2 side pockets and 1 back pocket to hold your things\\nStructured shape with elasticated cuffs\\nSIZE &amp;amp; FIT\\nOversized fit\\nModel is 5&apos;10&quot; and wears size M\\nMATERIALS &amp;amp; CARE\\nMade from CosyFeel™ fabric\\n\\n54% Recycled Polyester, 46% Cotton\\n\\n265gsm\\nSKU: A6B1E-UFG8\",\"size\":\"3xl\",\"sku\":\"A6B1E-UFG8\",\"mpn\":\"A6B1E-UFG8-3XL\",\"image\":\"https://cdn.shopify.com/s/files/1/0156/6146/files/Cosy_Luxe_Cuffed_Jogger_GS_Shadow_Blue_A6B1E_UFG8_2.jpg?v=1794234753\",\"url\":\"https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26\",\"gtin\":\"5063699545455\",\"offers\":{\"@type\":\"Offer\",\"priceCurrency\":\"USD\",\"price\":56,\"itemCondition\":\"https://schema.org/NewCondition\",\"availability\":\"https://schema.org/InStock\",\"seller\":{\"@type\":\"Organization\",\"name\":\"Gymshark | We Do Gym\"}}}]}]",
+     "meta": "{\"title\":\"Gymshark Cosy Luxe Cuffed Joggers - Shadow Blue | Gymshark\",\"meta:description\":\"Shop the Cosy Luxe Cuffed Joggers in shadow blue. With next day delivery and free returns, shop online today at Gymshark.\"}"
+    }
+   }
+  },
+  "time": "15:22:05.060",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "/api/v2/pixel/act",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:05.061",
+  "status": 0,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/act?analytics_message=eyJldmVudF9pZCI6IiIsIm1lc3NhZ2VfaWQiOiJtZXNzYWdlSWQtMTc5Nzk1MjkyMDY0MS03NjM0NDE3Nzc2Mjk3IiwiaXNfb25zaXRlIjpmYWxzZSwidGltZXN0YW1wIjoiMjAy",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pf",
+  "account": "C8PM4U59481U83L7JFP0",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "email",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1797952916050",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event_id": "",
+   "message_id": "messageId-1797952926060-9820225544083",
+   "is_onsite": false,
+   "timestamp": "2026-12-22T15:22:06.060Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1797952916050",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "pc"
+    },
+    "user": {
+     "anonymous_id": "01MAF5GJJK06S65FME44JM82TQ_.tt.1.1797952916051",
+     "external_id": "GA1.1.2056998887.1797952770",
+     "email": "56515b4823df94824d94de8d27c2696d00cc7931848c331687f6e4a56da8f54c"
+    },
+    "pixel": {
+     "code": "C8PM4U59481U83L7JFP0",
+     "runtime": "1",
+     "codes": "C8PM4U59481U83L7JFP0"
+    },
+    "page": {
+     "url": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-blue-aw26",
+     "referrer": "https://www.gymshark.com/products/gymshark-cosy-luxe-cuffed-jogger-pants-black-aw26?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123",
+     "load_progress": "2"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "6be63c5a-fe1b-11f1-b284-16791963dde2::h37YeopszQgUUokqL0Op",
+    "pageview_id": "6be63c5a-fe1b-11f1-b284-16791963dde2-JVamm.0.1::6be62149-fe1b-11f1-b284-16791963dde2",
+    "variation_id": "default",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "index": 1
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "plain_email",
+      "plain_mdn_email"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "vids": "76936273,77502531,77537398",
+    "inter_id": "1.4245.0::0.0.0.0::4810.2.0"
+   },
+   "properties": {},
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "valid",
+     "abnormal_types": [
+      "domain_typo"
+     ],
+     "suggested_values": [
+      "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4"
+     ]
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   },
+   "action": "Pf",
+   "auto_collected_properties": {
+    "action_event": "twt",
+    "inter": {
+     "ct": 0,
+     "st": 1
+    },
+    "page_inter": {
+     "metrics_type": "ct|st",
+     "ct": 0,
+     "st": 1
+    }
+   }
+  },
+  "time": "15:22:06.061",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "ttd",
+  "event": "/track/realtimeconversion",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:06.923",
+  "status": 200,
+  "url": "https://insight.adsrvr.org/track/realtimeconversion",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:10.813",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "gtmConsent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:22:10.959",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=286e60e6-41b1-4cad-aeaf-f93767a796a4&bo=7&sid=6bdd57d0fe1b11f18bc02b279c2addfd&vid=6bdd4380fe1b11f18611772e37fdf36d&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "microsoft",
+  "event": "gtmConsent",
+  "account": "134606084",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": "N",
+  "params": {},
+  "flags": [],
+  "time": "15:22:10.962",
+  "status": 204,
+  "url": "https://bat.bing.com/actionp/0?ti=134606084&tm=gtm002&Ver=2&mid=286e60e6-41b1-4cad-aeaf-f93767a796a4&bo=8&sid=6bdd57d0fe1b11f18bc02b279c2addfd&vid=6bdd4380fe1b11f18611772e37fdf36d&vids=0&msclkid=N&clx",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806725820618,6806739714250,6806743679178,6805481717962,6804846346442,6806832382154,6805581955274,6806900375754,6806689448138,6806501130442"
+  },
+  "flags": [],
+  "time": "15:22:10.971",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797952930965&cv=11&fst=1797952930965&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb776",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806725820618,6806739714250,6806743679178,6805481717962,6804846346442,6806832382154,6805581955274,6806900375754,6806689448138,6806501130442"
+  },
+  "flags": [],
+  "time": "15:22:10.972",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797952930965&cv=11&fst=1797952930965&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "56.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806738796746"
+  },
+  "flags": [],
+  "time": "15:22:10.975",
+  "status": 200,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11110630210/?random=1797952930974&cv=11&fst=1797952930974&fmt=4&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb776",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "56.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806738796746"
+  },
+  "flags": [],
+  "time": "15:22:10.976",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/11110630210/?random=1797952930974&cv=11&fst=1797952930974&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&gcd=13r",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item_list",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:10.983",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&ae=g&auid=325624993.1797952912&dt=Gymshark%20Cosy%20Luxe%20Cuffed%20Joggers%20-%20Shadow%20Blue%20%7C%20Gymshark&tid=AW-11110630210&en=view_item_",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "view_item",
+  "account": "AW-11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:10.983",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&ae=g&auid=325624993.1797952912&dt=Gymshark%20Cosy%20Luxe%20Cuffed%20Joggers%20-%20Shadow%20Blue%20%7C%20Gymshark&tid=AW-11110630210&en=view_item&",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "value": "56.00",
+   "data": "event=view_item;ads_data_redaction=false;id=6806738796746"
+  },
+  "flags": [],
+  "time": "15:22:12.866",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797952930974&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "11110630210",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item_list;ads_data_redaction=false;id=6806725820618,6806739714250,6806743679178,6805481717962,6804846346442,6806832382154,6805581955274,6806900375754,6806689448138,6806501130442"
+  },
+  "flags": [],
+  "time": "15:22:12.866",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/11110630210/?random=1797952930965&cv=11&fst=1797951600000&fmt=3&bg=ffffff&guid=ON&async=1&gtm=45892e6cg1v9104319011z877603973za20kzb77603973zd77603973xeaxf4&",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:15.813",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "15:22:16.212",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ }
+]

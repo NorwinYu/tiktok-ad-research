@@ -1,0 +1,74 @@
+[
+  {
+    "step": "init",
+    "t": "2026-12-22T12:53:03.329Z",
+    "kind": "server_tag",
+    "name": "PageView",
+    "eid": "UGFnZVZpZXc=-ec431619-cb8a-4e2b-96b7-4279099984a8-16049.0000",
+    "raw": "{\"pageUrl\":\"https://www.fashionnova.com/?utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123\",\"pageTitle\":\"Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes\",\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,"
+  },
+  {
+    "step": "s4-pdp",
+    "t": "2026-12-22T12:53:18.851Z",
+    "kind": "server_tag",
+    "name": "ViewContent",
+    "eid": "Vmlld0NvbnRlbnQ=-6a3a000e-939d-4058-87b7-87fd8488379e-3664.7000",
+    "raw": "{\"pageUrl\":\"https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white&utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123\",\"pageTitle\":\"Erin Contrast Ruched Maxi Dress | Fashion Nova\",\"userAgent\":\"Mozilla/5.0 (Macintosh; Int"
+  },
+  {
+    "step": "s4-pdp",
+    "t": "2026-12-22T12:53:18.851Z",
+    "kind": "server_tag",
+    "name": "PageView",
+    "eid": "UGFnZVZpZXc=-9a0dcb18-6135-44bb-8b53-89e93bfb53ee-3666.5000",
+    "raw": "{\"pageUrl\":\"https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white&utm_source=tiktok&utm_medium=paid_social&utm_campaign=se_research_test&ttclid=E.C.P.TESTCLICKID123\",\"pageTitle\":\"Erin Contrast Ruched Maxi Dress | Fashion Nova\",\"userAgent\":\"Mozilla/5.0 (Macintosh; Int"
+  },
+  {
+    "step": "s4-pdp",
+    "t": "2026-12-22T12:53:31.477Z",
+    "kind": "pixel",
+    "name": "LandingPageView",
+    "eid": null,
+    "raw": "{\"event\":\"LandingPageView\",\"event_id\":\"\",\"message_id\":\"messageId-1797944011472-8662896366156-CNAIAVBC77U398K7PQ10\",\"is_onsite\":false,\"timestamp\":\"2026-12-22T12:53:31.472Z\",\"context\":{\"ad\":{\"callback\":\"E.C.P.TESTCLICKID123.1797944010690\",\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"}"
+  },
+  {
+    "step": "s4-pdp",
+    "t": "2026-12-22T12:53:31.477Z",
+    "kind": "pixel",
+    "name": "ViewContent",
+    "eid": "Vmlld0NvbnRlbnQ=-6a3a000e-939d-4058-87b7-87fd8488379e-3664.7000",
+    "raw": "{\"event\":\"ViewContent\",\"event_id\":\"Vmlld0NvbnRlbnQ=-6a3a000e-939d-4058-87b7-87fd8488379e-3664.7000\",\"message_id\":\"messageId-1797944011466-7956142762443-CNAIAVBC77U398K7PQ10\",\"is_onsite\":false,\"timestamp\":\"2026-12-22T12:53:31.466Z\",\"context\":{\"ad\":{\"callback\":\"E.C.P.TESTCLICKID123.1797944010690\",\"sdk"
+  },
+  {
+    "step": "s4-pdp",
+    "t": "2026-12-22T12:53:31.477Z",
+    "kind": "pixel",
+    "name": "Pageview",
+    "eid": "UGFnZVZpZXc=-9a0dcb18-6135-44bb-8b53-89e93bfb53ee-3666.5000",
+    "raw": "{\"event\":\"Pageview\",\"event_id\":\"UGFnZVZpZXc=-9a0dcb18-6135-44bb-8b53-89e93bfb53ee-3666.5000\",\"message_id\":\"messageId-1797944011473-1463141857872-CNAIAVBC77U398K7PQ10\",\"is_onsite\":false,\"timestamp\":\"2026-12-22T12:53:31.473Z\",\"context\":{\"ad\":{\"callback\":\"E.C.P.TESTCLICKID123.1797944010690\",\"sdk_env\":\""
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:53:41.485Z",
+    "kind": "pixel",
+    "name": "EngagedSession",
+    "eid": null,
+    "raw": "{\"event\":\"EngagedSession\",\"event_id\":\"\",\"message_id\":\"messageId-1797944021478-7831851125690-CNAIAVBC77U398K7PQ10\",\"is_onsite\":false,\"timestamp\":\"2026-12-22T12:53:41.478Z\",\"context\":{\"ad\":{\"callback\":\"E.C.P.TESTCLICKID123.1797944010690\",\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},"
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:53:52.273Z",
+    "kind": "server_tag",
+    "name": "PageView",
+    "eid": "UGFnZVZpZXc=-8c25d205-a617-470a-8ee5-86623beb0c2e-4220.1000",
+    "raw": "{\"pageUrl\":\"https://www.fashionnova.com/cart\",\"pageTitle\":\"Your Shopping Cart | Fashion Nova\",\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"referrer\":\"\",\"search\":\"\",\"locale\":\"en-US\",\"sdkVersion\":\"1.50.1\",\"eventNam"
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:53:55.002Z",
+    "kind": "pixel",
+    "name": "Pageview",
+    "eid": "UGFnZVZpZXc=-8c25d205-a617-470a-8ee5-86623beb0c2e-4220.1000",
+    "raw": "{\"event\":\"Pageview\",\"event_id\":\"UGFnZVZpZXc=-8c25d205-a617-470a-8ee5-86623beb0c2e-4220.1000\",\"message_id\":\"messageId-1797944035000-9612159475120-CNAIAVBC77U398K7PQ10\",\"is_onsite\":false,\"timestamp\":\"2026-12-22T12:53:55.000Z\",\"context\":{\"ad\":{\"callback\":\"E.C.P.TESTCLICKID123.1797944010690\",\"ad_info_st"
+  }
+]

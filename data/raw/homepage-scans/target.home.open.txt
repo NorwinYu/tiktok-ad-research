@@ -1,0 +1,4 @@
+✓ Target : Expect More. Pay Less.
+  https://www.target.com/
+WebMCP tools are available on this page (experimental)
+Run `agent-browser webmcp list` to view them

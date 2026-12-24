@@ -1,0 +1,30 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "4983738d-3c14-4a2b-9b3a-945e99702559",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[utm_medium]": "paid_social",
+   "cd[utm_campaign]": "se_research_test",
+   "cd[utm_source]": "tiktok",
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806739714250\"]",
+   "cd[contents]": "[{\"id\":\"6806739714250\",\"quantity\":1,\"name\":\"Cosy Luxe Cuffed Joggers\",\"brand\":\"Gymshark\",\"category\":\"Mens>Apparel>Pants>joggers\",\"item_price\":56}]",
+   "cd[value]": "56"
+  },
+  "flags": [],
+  "time": "15:19:30.747",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

@@ -1,0 +1,352 @@
+{
+ "adobe": {
+  "requests": 197,
+  "title": "Adobe: Creative, marketing and document management solutions",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "allstate": {
+  "requests": 5,
+  "title": "Allstate Insurance Company",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "amazon": {
+  "requests": 154,
+  "title": "Amazon.com. Spend less. Smile more.",
+  "vendors": [
+   "amazon_ads"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "apple": {
+  "requests": 51,
+  "title": "Apple",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "att": {
+  "requests": 287,
+  "title": "AT&T Official Site | Our Best Wireless & Internet Service",
+  "vendors": [
+   "meta",
+   "google_ads",
+   "google_cm",
+   "pinterest",
+   "snapchat",
+   "reddit",
+   "microsoft",
+   "ttd",
+   "amazon_ads",
+   "gtm",
+   "adobe_launch"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "capitalone": {
+  "requests": 356,
+  "title": "Capital One | Credit Cards, Checking, Savings & Auto Loans",
+  "vendors": [
+   "google_ads",
+   "google_cm",
+   "gtm",
+   "tealium"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "crocs": {
+  "requests": 305,
+  "title": "Crocs",
+  "vendors": [
+   "tiktok",
+   "meta",
+   "google_ads",
+   "google_cm",
+   "pinterest",
+   "snapchat",
+   "reddit",
+   "microsoft",
+   "linkedin",
+   "ttd",
+   "amazon_ads",
+   "gtm",
+   "tealium"
+  ],
+  "ttq": "object",
+  "pixels": [
+   "C0UJFC6F998V43B9CQH0"
+  ]
+ },
+ "disneyplus": {
+  "requests": 77,
+  "title": "Sorry, Disney+ is not available in your region.",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "dollartree": {
+  "requests": 224,
+  "title": "Glass Vases, Party Supplies, Cleaning & More",
+  "vendors": [
+   "tealium"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "doordash": {
+  "requests": 12,
+  "title": "DoorDash",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "fashionnova": {
+  "requests": 434,
+  "title": "Fashion Nova | Trendy Clothes for Women, Men & Plus Sizes",
+  "vendors": [
+   "tiktok",
+   "meta",
+   "google_ads",
+   "google_cm",
+   "snapchat",
+   "gtm"
+  ],
+  "ttq": "object",
+  "pixels": [
+   "CNAIAVBC77U398K7PQ10"
+  ]
+ },
+ "gymshark": {
+  "requests": 247,
+  "title": "Gymshark Official Store - Gym Clothes & Workout Clothes",
+  "vendors": [
+   "tiktok",
+   "meta",
+   "google_ads",
+   "google_cm",
+   "pinterest",
+   "reddit",
+   "microsoft",
+   "ttd",
+   "amazon_ads",
+   "gtm"
+  ],
+  "ttq": "object",
+  "pixels": [
+   "C8PM4U59481U83L7JFP0"
+  ]
+ },
+ "heb": {
+  "requests": 6,
+  "title": "",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "hellofresh": {
+  "requests": 19,
+  "title": "\u8bf7\u7a0d\u5019\u2026",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "keytruda": {
+  "requests": 101,
+  "title": "KEYTRUDA\u00ae (pembrolizumab) & KEYTRUDA QLEX\u2122 (pembrolizumab an",
+  "vendors": [
+   "gtm"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "lego": {
+  "requests": 137,
+  "title": "Home | Official LEGO\u00ae Shop US",
+  "vendors": [
+   "adobe_launch"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "libertymutual": {
+  "requests": 114,
+  "title": "Liberty Mutual | Trusted Insurance for Over 100 Years",
+  "vendors": [
+   "meta",
+   "google_ads",
+   "google_cm",
+   "snapchat",
+   "ttd",
+   "amazon_ads",
+   "gtm",
+   "tealium"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "mcdonalds": {
+  "requests": 71,
+  "title": "McDonald's: Burgers, Fries & More. Quality Ingredients.",
+  "vendors": [
+   "google_ads",
+   "google_cm",
+   "gtm",
+   "adobe_launch"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "nike": {
+  "requests": 138,
+  "title": "Page not found. Nike.com",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "samsung": {
+  "requests": 361,
+  "title": "Samsung US | Mobile | TV | Home Electronics | Home Appliance",
+  "vendors": [
+   "tiktok",
+   "meta",
+   "google_ads",
+   "google_cm",
+   "microsoft",
+   "x",
+   "criteo",
+   "ttd",
+   "gtm",
+   "adobe_launch",
+   "tealium"
+  ],
+  "ttq": "object",
+  "pixels": [
+   "CG3RMEJC77UENQEJPDQ0"
+  ]
+ },
+ "sephora": {
+  "requests": 319,
+  "title": "Makeup, Skincare, Fragrance, Hair & Beauty Products | Sephor",
+  "vendors": [
+   "tiktok",
+   "meta",
+   "google_ads",
+   "google_cm",
+   "pinterest",
+   "snapchat",
+   "reddit",
+   "microsoft",
+   "gtm",
+   "adobe_launch"
+  ],
+  "ttq": "object",
+  "pixels": [
+   "C4E2IGE9UAPKMTRVH0H0"
+  ]
+ },
+ "shein": {
+  "requests": 7,
+  "title": "outOfService",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "statefarm": {
+  "requests": 2,
+  "title": "",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "supercell": {
+  "requests": 154,
+  "title": "Supercell",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "target": {
+  "requests": 245,
+  "title": "Target : Expect More. Pay Less.",
+  "vendors": [
+   "google_ads",
+   "google_cm",
+   "gtm",
+   "adobe_launch"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "temu": {
+  "requests": 155,
+  "title": "Temu | \u6ca1\u6709\u4e92\u8054\u7f51\u8fde\u63a5",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "uber": {
+  "requests": 10,
+  "title": "\u8bf7\u7a0d\u5019\u2026",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "ulta": {
+  "requests": 5,
+  "title": "Access Denied",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "verizon": {
+  "requests": 325,
+  "title": "Verizon: Wireless, Internet, TV and Phone Services | Officia",
+  "vendors": [
+   "meta",
+   "google_ads",
+   "google_cm",
+   "pinterest",
+   "snapchat",
+   "reddit",
+   "microsoft",
+   "x",
+   "linkedin",
+   "ttd",
+   "amazon_ads",
+   "gtm",
+   "adobe_launch"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "vinted": {
+  "requests": 9,
+  "title": "Vinted",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "walmart": {
+  "requests": 354,
+  "title": "Walmart | Save Money. Live better.",
+  "vendors": [
+   "google_ads",
+   "criteo"
+  ],
+  "ttq": "undefined",
+  "pixels": null
+ },
+ "wayfair": {
+  "requests": 21,
+  "title": "Access to this page has been denied",
+  "vendors": [],
+  "ttq": "undefined",
+  "pixels": null
+ }
+}

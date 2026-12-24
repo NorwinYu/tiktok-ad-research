@@ -1,0 +1,21 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/s4-pdp.har  entries=475  landing=https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress?color=black-white&utm_source=tiktok&utm_medium=paid  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+12:59:08.669 google_ads page_view                    None                   200 None                        | 
+12:59:09.991 snap       None                         None                   200 None                       ["u_scsid"] | 
+12:59:10.673 google_ads page_view                    AW-964745028           200 None                        | 
+12:59:17.036 ga4        optimizely-decision-fs       G-CHPZC04957           200 None                        | 
+12:59:17.039 ga4        view_item                    G-CHPZC04957           200 None                        | 
+12:59:17.046 ga4        page_view                    G-CHPZC04957           200 None                        | 
+12:59:17.410 ga4        None                         G-CHPZC04957           204 None                        | 
+12:59:17.733 google_ads remarketing                  964745028              200 None                        | {"data": "event=view_item"}
+12:59:17.734 google_ads remarketing                  17897115191            200 None                        | {"data": "event=view_item"}
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 14, 'snap': 3, 'ga4': 4}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/fashionnova/s4-pdp.events.json

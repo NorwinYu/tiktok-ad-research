@@ -1,0 +1,55 @@
+{
+  "domain": "hellofresh.com",
+  "url": "https://www.hellofresh.com/",
+  "collected": "2026-12-22T12:20:54.073Z",
+  "status": "ok",
+  "title": "HelloFresh® Meal Kits | Free KitchenAid Go® Cordless Hand Blender + 10 Free Meals",
+  "noconsent": {
+    "tiktok": true,
+    "meta": true,
+    "google_ads": false,
+    "google_cm": false,
+    "pinterest": false,
+    "snapchat": true,
+    "reddit": false,
+    "microsoft": true,
+    "x": false,
+    "linkedin": false,
+    "criteo": true,
+    "ttd": true,
+    "amazon_ads": true,
+    "gtm": true,
+    "adobe_launch": false,
+    "tealium": false
+  },
+  "consent": {
+    "tiktok": true,
+    "meta": true,
+    "google_ads": false,
+    "google_cm": false,
+    "pinterest": false,
+    "snapchat": true,
+    "reddit": false,
+    "microsoft": true,
+    "x": false,
+    "linkedin": false,
+    "criteo": true,
+    "ttd": true,
+    "amazon_ads": true,
+    "gtm": true,
+    "adobe_launch": false,
+    "tealium": false
+  },
+  "note": "",
+  "http": 200,
+  "tiktok_urls": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C5DGLHNGE0M3SF4IE89G&lib=ttq",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js"
+  ],
+  "title2": "HelloFresh® Meal Kits | Free KitchenAid Go® Cordless Hand Blender + 10 Free Meals",
+  "tiktok_urls_all": [
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C5DGLHNGE0M3SF4IE89G&lib=ttq",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"
+  ]
+}

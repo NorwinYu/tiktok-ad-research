@@ -1,0 +1,46 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out-r3/ulta/r3-rep2-2-deep.har  entries=864  landing=https://www.ulta.com/shop/fragrance/all  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:56:33.551 google_ads gtag.config                  17936534270            200 None                        | {"data": "event=gtag.config"}
+15:56:33.552 google_ads page_view                    AW-17936534270         200 None                        | 
+15:56:34.281 google_ads gtag.config                  1063988350             200 None                        | {"data": "event=gtag.config"}
+15:56:34.286 google_ads page_view                    1063988350             200 None                        | {"data": "event=page_view"}
+15:56:34.308 google_ads gtag.config                  992679742              200 None                        | {"data": "event=gtag.config"}
+15:56:34.311 floodlight None/None                    None                     0 None                        | 
+15:56:34.325 google_ads gtag.config                  16956474286            200 None                        | {"data": "event=gtag.config;enable_event_matching_conversions=false"}
+15:56:34.354 google_ads page_view                    AW-1063988350          200 None                        | 
+15:56:34.354 microsoft  None                         4025993                204 None                        | 
+15:56:34.354 google_ads page_view                    AW-992679742           200 None                        | 
+15:56:34.355 google_ads page_view                    AW-16956474286         200 None                        | 
+15:56:39.240 snap       None                         None                   200 None                       ["u_scsid"] | 
+15:56:40.297 google_ads page_view                    DC-9596862             200 None                        | 
+15:56:40.421 reddit     None                         None                   200 None                        | 
+15:56:40.424 reddit     PageVisit                    t2_2rdfd0ht            200 6e01dfb8-4d06-4464-854f-3b…  | 
+15:56:42.930 google_ads page_view                    DC-4675007             200 None                        | 
+15:56:43.665 google_ads page_view                    DC-1957541             200 None                        | 
+15:56:45.387 google_ads page_view                    DC-4728858             200 None                        | 
+15:56:46.109 google_ads page_view                    DC-14666520            200 None                        | 
+15:56:48.357 pinterest  None                         2620892613526          200 None                       ["country", "np", "opt_out_type", "pin_unauth", "st"] | 
+15:56:48.359 pinterest  PageVisit                    2620892613526          200 pin_view_1798041393412_554…  | {"currency": "USD", "event_id": "pin_view_1798041393412_554358155"}
+15:56:48.362 pinterest  init                         2620892613526          200 None                       ["country", "np", "opt_out_type", "pin_unauth", "st"] | 
+15:56:48.428 tiktok     Pageview                     CQ2N213C77U8BDE394M0   200                            ["anonymous_id"] | 
+15:56:48.433 meta       PageView                     558224355430197        200 fcf4f50112ebea2ec1f6243c78…  | 
+15:56:48.658 tiktok     Metadata                     CQ2N213C77U8BDE394M0   200                            ["anonymous_id"] | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 24, 'ttd': 8, 'floodlight': 44, 'microsoft': 1, 'snap': 3, 'reddit': 2, 'pinterest': 4, 'tiktok': 2, 'meta': 1, 'criteo': 5}
+
+TikTok events: 2
+  Pageview               pixel=CQ2N213C77U8BDE394M0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "Pageview", "event_id": "", "message_id": "messageId-1798041408428-6185525996214-CQ2N213C77U8BDE394M0", "is_onsite": false, "timestamp": "2026-12-23T15:56:48.428Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599"}, "pixel": {"code": "CQ2N213C77U8BDE394M0", "runtime": "1"}, "page": {"url": "https://www.ulta.com/shop/fragrance/all", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce::9kXkXFHqJXmFdPHbecOS-CQ2N213C77U8BDE394M0", "pageview_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce-AKo29.1.0::714ac5a0-fee9-11f1-9755-5e6520c744dd-CQ2N213C77U8BDE394M0", "variation_id": "default", "csid": "1798041343604::butOPR9m34kH0sua7B0O", "page_csid": "1798041343604::GfqBaNi5DJlSI9bSxWQ-", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"ppf": [{"id": 7, "d": 14700, "f": [{"id": 19, "d": 0}, {"id": 1, "d": 200}, {"id": 19, "d": 0}, {"id": 2, "d": 1200}, {"id": 18, "d": 0}, {"id": 15, "d": 600}, {"id": 24, "d": 0}, {"id": 6, "d": 11200}, {"id": 8, "d": 0}, {"id": 9, "d": 0}, {"id": 11, "d": 100}, {"id": 4, "d": 11800}, {"id": 22, "d": 500}, {"id": 3, "d": 12500}, {"id": 19, "d": 0}, {"id": 16, "d": 0}, {"id": 17, "d": 0}]}], "vids": "76936273,77502531,77537398", "inter_id": "1.38009.64823::0.0.0.0::0.0.0"}, "properties": {}, "partner": "Tealium", "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+  Metadata               pixel=CQ2N213C77U8BDE394M0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event_id": "", "message_id": "messageId-1798041408657-6655043565153", "is_onsite": false, "timestamp": "2026-12-23T15:56:48.657Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHSV5KF153D95YYS2SS3Z95_.tt.1.1798041343599"}, "pixel": {"code": "CQ2N213C77U8BDE394M0", "runtime": "1", "codes": "CQ2N213C77U8BDE394M0"}, "page": {"url": "https://www.ulta.com/shop/fragrance/all", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce::9kXkXFHqJXmFdPHbecOS", "pageview_id": "4855c1f8-fee9-11f1-a975-86a75c1a40ce-AKo29.1.0::714ac5a0-fee9-11f1-9755-5e6520c744dd", "variation_id": "default", "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36", "index": 1, "sessions": [{"csid": "1798041343604::butOPR9m34kH0sua7B0O", "page_csid": "1798041343604::GfqBaNi5DJlSI9bSxWQ-", "csct": 1, "pixel_code": "CQ2N213C77U8BDE394M0"}]}, "_inspection": {"ppf": [{"id": 6, "d": 800, "f": [{"id": 25, "d": 0}]}], "vids": "76936273,77502531,77537398", "inter_id": "1.38009.64823::0.0.0.0::0.0.0"}, "properties": {}, "partner": "Tealium", "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}, "action": "Metadata", "auto_collected_properties": {"page_trigger": "PageView", "content_data": {"open_graph": "{\"og:title\":\"Shop All Fragrance - 3142 Products | Ulta Beauty\",\"og:description\":\"Shop all Fragrance products at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join ULTAmate Rewards To Earn Points.\"}", "microdata": "[]", "json_ld": "[{\"@context\":\"http://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.ulta.com/\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"name\":\"Fragrance\"}}]}]", "meta": "{\"title\":\"Shop All Fragrance, Perfume & Cologne | Ulta Beauty\",\"meta:description\":\"Shop all Fragrance products at Ulta Beauty. Free Shipping Offers & Free Store Pickup Available Same Day. Join Ulta Beauty Rewards To Earn Points.\"}"}}}
+wrote /Users/binghong/tiktok-ad-research/toolkit/out-r3/ulta/r3-rep2-2-deep.events.json

@@ -1,0 +1,27 @@
+[
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "1263319854288554",
+  "event_id": "d15e5224-4cf3-454e-8b9a-6a2411a627de",
+  "user_keys": [],
+  "click_id": null,
+  "params": {
+   "cd[store]": "us",
+   "cd[cookie_consent_status]": "C0001,",
+   "cd[source]": "Web",
+   "cd[currency]": "USD",
+   "cd[content_name]": "eCommerce - ViewDetail",
+   "cd[content_ids]": "[\"6806366224586\"]",
+   "cd[contents]": "[{\"id\":\"6806366224586\",\"quantity\":1,\"name\":\"Training Straight Leg Regular Leggings\",\"brand\":\"Gymshark\",\"category\":\"Womens>Apparel>Leggings>full_length\",\"item_price\":42}]",
+   "cd[value]": "42"
+  },
+  "flags": [],
+  "time": "15:19:07.481",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ }
+]

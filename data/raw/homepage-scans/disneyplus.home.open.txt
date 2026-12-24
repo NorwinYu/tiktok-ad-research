@@ -1,0 +1,3 @@
+[agent-browser] launched browser
+✓ Sorry, Disney+ is not available in your region.
+  https://www.disneyplus.com/welcome/unavailable

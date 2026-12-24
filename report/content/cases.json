@@ -1,0 +1,1295 @@
+{
+ "cases": [
+  {
+   "key": "sephora",
+   "deep": true,
+   "stack": [
+    "Adobe Launch（179 条规则，其中 9 条 TikTok）",
+    "Adobe Launch (179 rules, 9 for TikTok)"
+   ],
+   "good": [
+    {
+     "t": [
+      "广告主事件都带 event_id，并与 Meta、Pinterest 共用同一个 id。",
+      "Advertiser events all carry an event_id shared with Meta and Pinterest."
+     ],
+     "ev": [
+      "N",
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "ttclid 在整段会话中保持，事件带 callback。",
+      "ttclid persists through the session and events carry the callback."
+     ],
+     "ev": [
+      "N",
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "开启 GPC 后首页不加载任何广告标签。",
+      "With GPC on the homepage loads no ad tag."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "external_id 是空字符串的 SHA-256（e3b0c442…b855）。匿名访客的 profileID 为空，仍被哈希后上报，商品页和加购各一次。",
+      "external_id is the SHA-256 of an empty string (e3b0c442…b855). The profileID is empty for anonymous visitors but is still hashed and sent, once on the product page and once on add-to-cart."
+     ],
+     "ev": [
+      "C",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "品类页事件用 SubmitForm，线上被改名为 Lead，value 为 \"0.00\"，quantity 为 0。",
+      "The category event uses SubmitForm, renamed to Lead on the wire, with value \"0.00\" and quantity 0."
+     ],
+     "ev": [
+      "N",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "搜索页和购物车页只有 Pageview；同页 Meta 发 Search 和 ViewCart，Pinterest 发 Search。",
+      "Search and basket pages send only Pageview; on the same pages Meta gets Search and ViewCart and Pinterest gets Search."
+     ],
+     "ev": [
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "Pageview 带 value 和 content_type（首页为 \"0.00\"，商品页为商品价格）。",
+      "Pageview carries value and content_type (\"0.00\" on home, the product price on product pages)."
+     ],
+     "ev": [
+      "N",
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "AddToCart 没有 currency；Pinterest 的同一事件有。",
+      "AddToCart has no currency; Pinterest's version of the same event has it."
+     ],
+     "ev": [
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "容器里 TikTok 没有 Search、AddToWishlist、InitiateCheckout、AddPaymentInfo，而 Meta、Reddit、Snap 有。",
+      "The container has no TikTok Search, AddToWishlist, InitiateCheckout or AddPaymentInfo, while Meta, Reddit and Snap have them."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "有 3 条 CompletePayment 规则，可能重复计数；从不传手机号。",
+      "Three CompletePayment rules exist, a possible double count; phone is never passed."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "Meta 的 9 个请求都带 LDU，TikTok 的载荷没有任何隐私字段。",
+      "All 9 Meta requests carry LDU; TikTok payloads carry no privacy field."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "SDK 自动采集点击，带元素的文字、目标地址和路径。",
+      "The SDK captures clicks automatically, with element text, destination and path."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "结账与支付（点击 Checkout 后站点报错）；商品页之后的网络层载荷（美国 IP 下商品页未渲染）。",
+    "Checkout and payment (site error on Checkout click); network payloads after the product page (the product page did not render on the US IP)."
+   ],
+   "x": {
+    "context": [
+     "美妆零售商，不在 AdCurrent 前 25 名单内。2026 年 9 月在 TikTok Shop 开店（Sephora 新闻稿），TikTok 对它既是广告渠道也是销售渠道。TikTok Shop 内的成交不经过网页像素，官网像素衡量的是被引到 sephora.com 的那部分。",
+     "Beauty retailer, not on AdCurrent's top-25 list. It opened a TikTok Shop storefront in September 2026 (Sephora newsroom), so TikTok is both an ad channel and a sales channel. Sales inside TikTok Shop never touch the web pixel; the site pixel measures only traffic sent to sephora.com."
+    ],
+    "impact": [
+     "按本报告的模型，最大的可修复项是商品页和加购事件上的标识（R1），以及把品类浏览记成 Lead（R6）。标识问题影响换浏览器和 cookie 过期后的归因。购买事件没有测到，所以不给出成本数字。合规上，它是样本中唯一有 CCPA 处罚记录的站点，而 TikTok 没有像 Meta 那样拿到 LDU。",
+     "Under this report's model the largest fixable items are identifiers on product-page and add-to-cart events (R1) and category views recorded as Lead (R6). The identifier defect affects attribution after a browser switch or cookie expiry. No purchase event was observed, so no cost figure is given. On compliance it is the only sampled site with a CCPA penalty on record, and TikTok does not get the LDU flag Meta gets."
+    ],
+    "actions": [
+     [
+      "profileID 为空时不调用 identify；已登录用户同时传哈希后的邮箱和手机号。",
+      "Skip identify when profileID is empty; for logged-in users also pass hashed email and phone."
+     ],
+     [
+      "品类页事件改为 ViewContent 或自定义事件。修改前先确认账户里没有以 Lead 为目标的广告组。",
+      "Move the category event to ViewContent or a custom event. First confirm no ad group in the account optimises to Lead."
+     ],
+     [
+      "参照同容器内 Meta 的规则，补上 Search、ViewCart、InitiateCheckout、AddPaymentInfo、AddToWishlist。",
+      "Following Meta's rules in the same container, add Search, ViewCart, InitiateCheckout, AddPaymentInfo and AddToWishlist."
+     ],
+     [
+      "AddToCart 加上 currency；Pageview 去掉 value。",
+      "Add currency to AddToCart; remove value from Pageview."
+     ],
+     [
+      "合并三条 CompletePayment 规则，或确认它们互斥。",
+      "Merge the three CompletePayment rules or confirm they are mutually exclusive."
+     ],
+     [
+      "GPC 已测：站点不再加载广告标签。仍建议参照对 Meta 的做法给 TikTok 加上 LDU，作用是合规对齐。",
+      "GPC has been tested: the site stops loading ad tags. Adding LDU for TikTok as is done for Meta is still advised, for compliance parity."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "crocs",
+   "deep": true,
+   "stack": [
+    "Tealium iQ 官方 TikTok 模板",
+    "Tealium iQ official TikTok template"
+   ],
+   "good": [
+    {
+     "t": [
+      "13 个事件映射，是同一容器内标准事件覆盖最宽的厂商（Meta 为 9 个）。",
+      "13 event mappings, the widest standard-event coverage of any vendor in the container (Meta has 9)."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "每个广告主事件带 md5 event_id，并写入 utag.globals 供服务端去重。",
+      "Every advertiser event carries an md5 event_id, also written to utag.globals for server-side dedup."
+     ],
+     "ev": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "同一会话内 ttclid 和 callback 保持；Search 和 ViewContent 参数完整。",
+      "ttclid and callback persist within one session; Search and ViewContent parameters are complete."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "站点事件全部带去重 id；像素载荷带 Tealium 的合作伙伴标记。",
+      "Every site event carries a dedup id; the pixel payload carries Tealium's partner marker."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "开启 GPC 后两个页面都不加载广告标签。",
+      "With GPC on neither page loads an ad tag."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "identify 传空对象；同一页面上 Meta 和 Reddit 的 init 都拿到同一个 external_id（uuid）。",
+      "identify sends an empty object; on the same page Meta and Reddit init both receive the same external_id (a uuid)."
+     ],
+     "ev": [
+      "N",
+      "C"
+     ]
+    },
+    {
+     "t": [
+      "停留型信号 qualityTraffic 被映射为标准事件 Download。",
+      "The engaged-visit signal qualityTraffic is mapped to the standard event Download."
+     ],
+     "ev": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "手机号在哈希前只去掉非数字字符，没有加国家码。",
+      "Phone is hashed after stripping non-digits, without adding a country code."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "没有注册或订阅事件，而 Meta 有 Lead，Snap 有 SUBSCRIBE。",
+      "No registration or subscription event, while Meta has Lead and Snap has SUBSCRIBE."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "SDK 读取了站点的 GTM 数据层：7 次加载都上报检测到数据层里的 transaction_id。",
+      "The SDK read the site's GTM data layer: all 7 loads report detecting transaction_id in it."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "容器里有 Meta 的 LDU 逻辑，但 14 个 Meta 请求都没有带 LDU。",
+      "The container has LDU logic for Meta, but none of the 14 Meta requests carried LDU."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "加购及之后的步骤（两个 IP 下自动化都被站点拒绝）；Tealium EventStream 是否向 Events API 发送。",
+    "Add-to-cart and later steps (automation refused on both IPs); whether Tealium EventStream sends to the Events API."
+   ],
+   "x": {
+    "context": [
+     "鞋类品牌。公开数据显示它是 TikTok Shop 上销售额最高的鞋类卖家，截至 2026 年 4 月的 12 个月约 5240 万美元（Charm 数据，Yahoo Finance 报道）。相当一部分由 TikTok 带来的成交发生在 TikTok Shop 内，不经过 crocs.com 的像素。",
+     "Footwear brand. Public data ranks it the top footwear seller on TikTok Shop, with about $52.4M in the 12 months to April 2026 (Charm data reported by Yahoo Finance). A good part of TikTok-driven sales therefore closes inside TikTok Shop and never touches the crocs.com pixel."
+    ],
+    "impact": [
+     "实施质量在样本中靠前。可修复项成本很低：把已经传给 Meta 和 Reddit 的 uuid 作为 external_id 传给 TikTok。Download 的映射如果是有意作为互动目标，用途可以保留，但应换成不会与真实下载混淆的事件。",
+     "Implementation quality is among the best in the sample. The fix is cheap: pass TikTok the uuid already given to Meta and Reddit as external_id. If the Download mapping is a deliberate engagement goal, the purpose can stay but the event should be one that cannot be confused with a real download."
+    ],
+    "actions": [
+     [
+      "identify 传入 external_id（已有的 uuid）；已登录用户加上哈希后的邮箱。",
+      "Pass external_id (the existing uuid) in identify; add hashed email for logged-in users."
+     ],
+     [
+      "手机号先加国家码再哈希。",
+      "Add the country code to the phone before hashing."
+     ],
+     [
+      "确认 EventStream 的 TikTok 连接器已启用，且 event_id 映射与 516 号标签一致。",
+      "Confirm the TikTok connector in EventStream is active and its event_id mapping matches tag 516."
+     ],
+     [
+      "qualityTraffic 改用自定义事件，或确认账户确实以它为优化目标。",
+      "Move qualityTraffic to a custom event, or confirm the account really optimises to it."
+     ],
+     [
+      "补上注册或订阅事件。",
+      "Add a registration or subscription event."
+     ],
+     [
+      "由人工在普通浏览器中测试加购到结账。",
+      "Have a person test add-to-cart through checkout in a normal browser."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "gymshark",
+   "deep": true,
+   "stack": [
+    "GTM（6 个自定义 HTML 标签），OneTrust，Shopify 结账",
+    "GTM (six custom-HTML tags), OneTrust, Shopify checkout"
+   ],
+   "good": [
+    {
+     "t": [
+      "同意后 ttclid 和 callback 保持。",
+      "ttclid and callback persist after consent."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "AddToCart 参数完整（content_id、价格、币种、数量）。",
+      "AddToCart parameters are complete (content_id, price, currency, quantity)."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "点击“只接受必要 cookie”后，TikTok 和 Meta 都不再发送。",
+      "After Accept only essential cookies, neither TikTok nor Meta sends anything."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "加州出口下，同意前没有任何 TikTok 请求，而 Meta 的 ViewContent 在同意前已发出。",
+      "From a California exit there is no TikTok request before consent, while Meta's ViewContent already fires before consent."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "同意后整页加载商品页仍会丢 ViewContent：ee-productView 早于 OptanonLoaded 时标签被拦截且不重放。美国 3 次丢 1 次，本地 3 次丢 3 次。",
+      "After consent, full-load product pages still lose ViewContent: when ee-productView precedes OptanonLoaded the tag is blocked and never replayed. Lost 1 of 3 from the US and 3 of 3 locally."
+     ],
+     "ev": [
+      "N",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "所有事件的 event_id 为空。",
+      "event_id is empty on every event."
+     ],
+     "ev": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "匿名访客带占位邮箱 no@email.com 的哈希；external_id 是未哈希的 _ga cookie；配置把 customerId 填进 phone_number。",
+      "Anonymous visitors carry the hash of the placeholder no@email.com; external_id is the unhashed _ga cookie; the config puts customerId into phone_number."
+     ],
+     "ev": [
+      "N",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "Shopify 结账域没有 ttq，没有 InitiateCheckout；Meta 的 InitiateCheckout 正常触发。",
+      "The Shopify checkout domain has no ttq and no InitiateCheckout; Meta's InitiateCheckout fires."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "ViewContent 用商品 id 和 product_group，AddToCart 用变体 id 和 product，层级不一致。",
+      "ViewContent uses the product id with product_group while AddToCart uses the variant id with product."
+     ],
+     "ev": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "SDK 的诊断标签把占位邮箱判为 valid，同时标出域名拼写错误并给出修正建议。SDK 收到的是明文邮箱，由它自行哈希（22 个载荷，其中事件端点 10 个）。",
+      "The SDK's diagnostic label rates the placeholder email valid while flagging a domain typo and suggesting corrections. The SDK received the email in plain text and hashed it itself (22 payloads, 10 of them on the event endpoint)."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "移动端浏览器标识下整页加载商品页，TikTok 只有 Pageview，Meta 有 ViewContent。",
+      "On a full load of a product page under a mobile user agent TikTok gets Pageview only while Meta gets ViewContent."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "支付与 Purchase；其他州或地区的同意默认值。",
+    "Payment and Purchase; consent defaults in other states or regions."
+   ],
+   "x": {
+    "context": [
+     "英国健身服饰 DTC 品牌。主站是自建前端，结账在 Shopify 的独立域名 us.checkout.gymshark.com，数据经 mParticle 分发给各平台。主站、结账、数据平台三段分离，是 TikTok 信号问题最集中的一类架构。",
+     "UK fitness-apparel DTC brand. The storefront is a custom front end, checkout runs on Shopify's separate domain us.checkout.gymshark.com, and data is distributed to platforms through mParticle. This split of storefront, checkout and data platform is where TikTok signal problems concentrate."
+    ],
+    "impact": [
+     "发现服务端通道后，重心从事件缺失转为两条通道对不上：浏览器端没有 event_id，服务端没有用户标识和 _ttp。如果 mParticle 确实在转发，浏览器端丢掉的 ViewContent 已被补上，但成功发出的那部分会被记两次。",
+     "With the server path found, the weight moves from missing events to two paths that do not line up: no event_id in the browser, no user identity or _ttp on the server. If mParticle does forward, the ViewContent lost in the browser is covered, but the ones that did fire are counted twice."
+    ],
+    "actions": [
+     [
+      "在事件管理工具中确认 mParticle 转发了哪些事件，并按来源拆分数量。",
+      "Confirm in Events Manager which events mParticle forwards and split counts by source."
+     ],
+     [
+      "在数据层生成一个事件 id，同时传给 ttq 和 mParticle，使两边一致；或者让两条通道发不同的事件。",
+      "Generate one event id in the data layer and pass it to both ttq and mParticle so the two match; or have the two paths send different events."
+     ],
+     [
+      "去掉占位邮箱；phone_number 不再填 customerId；external_id 改用哈希后的客户 id。",
+      "Remove the placeholder email; stop putting customerId into phone_number; use the hashed customer id as external_id."
+     ],
+     [
+      "在 mParticle 批次中带上 _ttp 和已登录用户的邮箱，并让每个事件都带 TikTok.Callback。",
+      "Include _ttp and the logged-in user's email in mParticle batches and put TikTok.Callback on every event."
+     ],
+     [
+      "用像素的同意模式替代在 GTM 里拦截标签，解决时序丢失。",
+      "Replace tag blocking in GTM with the pixel's consent mode to end the timing loss."
+     ],
+     [
+      "确认 Shopify 结账域的 Purchase 由哪条通道发送；没有的话通过 Shopify 的 Customer Events 安装。",
+      "Confirm which path sends Purchase from the Shopify checkout domain; if none, install through Shopify Customer Events."
+     ],
+     [
+      "统一 ViewContent 和 AddToCart 的 content_id 层级，与商品目录一致。",
+      "Use one content_id level on ViewContent and AddToCart, matching the catalog."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "fashionnova",
+   "deep": true,
+   "stack": [
+    "自有服务端端点 ldpsh.fashionnova.com（EdgeTag 模式），Shopify 结账",
+    "First-party server endpoint ldpsh.fashionnova.com (EdgeTag pattern), Shopify checkout"
+   ],
+   "good": [
+    {
+     "t": [
+      "ViewContent、AddToCart、Pageview 在 TikTok 像素、自有服务端端点、Snap、Meta 网关使用同一个 event_id。",
+      "ViewContent, AddToCart and Pageview use the same event_id on the TikTok pixel, the first-party server endpoint, Snap and the Meta gateway."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "参数完整：content_id、value、currency、quantity。",
+      "Parameters complete: content_id, value, currency, quantity."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "匿名访客有稳定的 external_id，ttclid 保持。",
+      "Anonymous visitors get a stable external_id and ttclid persists."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "结账页没有 ttq，也没有自有服务端端点请求，未观察到 InitiateCheckout。",
+      "The checkout page has no ttq and no first-party endpoint request; InitiateCheckout was not observed."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "结账页填入测试邮箱后没有任何 TikTok 请求，邮箱没有进入匹配。",
+      "No TikTok request after a test email is entered at checkout, so the email never reaches matching."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "一次首屏加载完全没有 TikTok，刷新后恢复。 条件测试中移动端落地页约 50 秒内 TikTok 和 Meta 都没有发事件，下一页恢复。",
+      "One first load had no TikTok at all and recovered on reload. In the condition tests the mobile landing page sent no TikTok or Meta event within about 50 s, and the next page recovered."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "支付与 Purchase；服务端是否发送结账事件（浏览器不可见）。",
+    "Payment and Purchase; whether a server sends checkout events (not visible from the browser)."
+   ],
+   "x": {
+    "context": [
+     "快时尚 DTC 品牌，Shopify 结账，数据经 EdgeTag 的自有域名端点分发。2022 年因隐藏差评被 FTC 罚 420 万美元，与追踪无关，但说明它在监管视野内。",
+     "Fast-fashion DTC brand on Shopify checkout, with data distributed through EdgeTag's first-party endpoint. In 2022 the FTC fined it $4.2M for suppressing negative reviews; unrelated to tracking, but it shows the company is on regulators' radar."
+    ],
+    "impact": [
+     "样本中去重做得最完整的站点。需要核实的只有结账阶段：如果服务端的 Purchase 带邮箱和 ttclid，这个站点没有明显的信号缺口。",
+     "The site with the most complete deduplication in the sample. Only the checkout stage needs verifying: if the server-side Purchase carries email and ttclid, there is no obvious signal gap here."
+    ],
+    "actions": [
+     [
+      "在事件管理工具中确认 InitiateCheckout 和 Purchase 来自服务器，并带邮箱和 ttclid。",
+      "Confirm in Events Manager that InitiateCheckout and Purchase arrive from the server with email and ttclid."
+     ],
+     [
+      "排查首屏偶发不加载的原因。",
+      "Investigate the occasional first-load failure."
+     ],
+     [
+      "用开启 GPC 的浏览器重测，观察 /consent 接口如何影响转发。",
+      "Test with GPC switched on and observe how the /consent route affects forwarding."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "samsung",
+   "deep": true,
+   "stack": [
+    "Adobe Launch（146 条规则，TikTok 1 条），Tealium EventStream，TrustArc",
+    "Adobe Launch (146 rules, 1 for TikTok), Tealium EventStream, TrustArc"
+   ],
+   "good": [
+    {
+     "t": [
+      "ttclid 和 _ttp 写入 Tealium Collect 数据，服务端可以用于归因。",
+      "ttclid and _ttp are written into the Tealium Collect data, so the server side can use them for attribution."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "商品页的 Tealium 数据带 es_view_item 和 es_tiktok_content_type。",
+      "Tealium data on the product page carries es_view_item and es_tiktok_content_type."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "选择只保留必要 cookie 或开启 GPC 后，TikTok 和 Meta 都不再发送。",
+      "After choosing required cookies only, or with GPC on, neither TikTok nor Meta sends anything."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "浏览器端商品页只有 Pageview；Meta 同页发 ViewContent 和 Lead。TikTok 的 ViewContent 依赖服务端，是否送达不可见。 4 次加载（含移动端浏览器标识）结果一致。",
+      "The browser sends only Pageview on the product page; Meta gets ViewContent and Lead there. TikTok's ViewContent depends on the server side and its delivery is not visible. The same in four condition-test loads, one of them under a mobile user agent."
+     ],
+     "ev": [
+      "N",
+      "I"
+     ]
+    },
+    {
+     "t": [
+      "浏览器 Pageview 没有 event_id，而服务端也有 es_page_view，存在重复计数风险。",
+      "The browser Pageview has no event_id while the server side also has es_page_view, a double-count risk."
+     ],
+     "ev": [
+      "N",
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "Launch 规则的生效日期到 2026-12-31 截止，之后基础像素不再加载。",
+      "The Launch rule's date range ends on 2026-12-31, after which the base pixel stops loading."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "同容器规则数：Meta 6、Google Ads 5、Floodlight 4、Criteo 3、TikTok 1。",
+      "Rule counts in the same container: Meta 6, Google Ads 5, Floodlight 4, Criteo 3, TikTok 1."
+     ],
+     "ev": [
+      "F"
+     ]
+    },
+    {
+     "t": [
+      "Meta 的 10 个请求都带 LDU，其中 8 个带去重 id。TikTok 既没有隐私字段也没有去重 id。",
+      "All 10 Meta requests carry LDU and 8 carry a dedup id. TikTok gets neither a privacy field nor a dedup id."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "加购和结账。",
+    "Add-to-cart and checkout."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 23。samsung.com 是全球域名，美国访问占 21%。Meta 的转化 API 网关部署在自有子域名上，说明服务端回传在这家是成熟做法。",
+     "Ranked 23 by AdCurrent. samsung.com is a global domain with 21% US traffic. A Meta Conversions API Gateway runs on its own subdomain, which shows server-side reporting is established practice here."
+    ],
+    "impact": [
+     "最紧迫的是 12 月 31 日到期的规则（R8）。其次是 Pageview 的重复计数。商品页事件很可能已经走服务端，“落后于 Meta”主要是浏览器端的表象。",
+     "Most urgent is the rule expiring on 31 December (R8), then double counting of Pageview. Product-page events probably already go server-side, so trailing Meta is mostly a browser-side appearance."
+    ],
+    "actions": [
+     [
+      "12 月 31 日前确认规则续期。",
+      "Confirm renewal of the rule before 31 December."
+     ],
+     [
+      "浏览器 Pageview 加上 event_id，或只保留一条通道发 Pageview。",
+      "Add event_id to the browser Pageview, or send Pageview on one path only."
+     ],
+     [
+      "确认 EventStream 的 ViewContent 已送达并带 ttclid 和 _ttp。",
+      "Confirm EventStream's ViewContent is delivered with ttclid and _ttp."
+     ],
+     [
+      "已登录用户加上 identify。",
+      "Add identify for logged-in users."
+     ],
+     [
+      "用像素的同意模式保留同意前的事件。",
+      "Use the pixel's consent mode to keep events from before consent."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "nike",
+   "deep": false,
+   "stack": [
+    "GTM",
+    "GTM"
+   ],
+   "good": [
+    {
+     "t": [
+      "商品页 ViewContent 带 uuid event_id、content_id、content_merch_id、value 220 USD。",
+      "Product-page ViewContent carries a uuid event_id, content_id, content_merch_id and value 220 USD."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "3 次全新会话：商品页上 TikTok 和 Meta 都有 ViewContent。",
+      "Three fresh sessions: both TikTok and Meta get ViewContent on the product page."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "只有 anonymous_id；Pageview 的 event_id 为空。",
+      "anonymous_id only; Pageview has an empty event_id."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "加购及之后。",
+    "Add-to-cart and later steps."
+   ],
+   "x": {
+    "context": [
+     "不在 AdCurrent 前 25 名单内。会员体系和应用是 Nike 直营的核心，官网只是转化路径之一。",
+     "Not on AdCurrent's top-25 list. Membership and apps are the core of Nike's direct business; the website is one conversion path among several."
+    ],
+    "impact": [
+     "已测的部分没有问题。会员登录后的标识是最大的潜在增量，没有测到。",
+     "Nothing wrong in what was tested. Identifiers after member login are the largest potential gain and were not tested."
+    ],
+    "actions": [
+     [
+      "测试加购到结账。",
+      "Test add-to-cart through checkout."
+     ],
+     [
+      "确认会员登录后是否传哈希后的邮箱。",
+      "Confirm whether hashed email is passed after member login."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "statefarm",
+   "deep": false,
+   "stack": [
+    "GTM，自有服务端端点 sst.statefarm.com",
+    "GTM, first-party endpoint sst.statefarm.com"
+   ],
+   "good": [
+    {
+     "t": [
+      "像素不点同意即加载，事件带 callback。",
+      "The pixel loads without a consent click and events carry the callback."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "开启 GPC 后不加载任何广告标签，标签管理器也不加载。",
+      "With GPC on no ad tag loads, and neither does the tag manager."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "首页和车险页只有 Pageview，没有带业务含义的事件。 3 次全新会话一致；同页 Meta 也只有 PageView。",
+      "Only Pageview on home and auto page; no business event. Identical in three fresh sessions; Meta also gets PageView only on those pages."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "Meta 的 4 个请求中 2 个带 LDU 和去重 id，TikTok 都没有。Google 增强转化已开启。SDK 有表单可见检测。",
+      "Two of 4 Meta requests carry LDU and a dedup id; TikTok gets neither. Google Enhanced Conversions is switched on. The SDK shows form-visibility detection."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "点击页脚的“请勿出售或共享”链接时，自动点击采集把链接文字和目标地址上报给了 TikTok。",
+      "When the Do Not Sell or Share link in the footer was clicked, automatic click capture reported its text and destination to TikTok."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "报价流程。",
+    "The quote flow."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 20，是金融保险类头部广告主中唯一有 TikTok 像素的。",
+     "Ranked 20 by AdCurrent and the only top spender in finance and insurance with the TikTok pixel."
+    ],
+    "impact": [
+     "测到的页面只有 Pageview。如果报价流程里没有 Lead 或 SubmitApplication 之类的事件，账户只能按点击或落地页浏览优化。这一点没有测到。",
+     "Only Pageview on the pages tested. If the quote flow has no event such as Lead or SubmitApplication, the account can optimise only to clicks or landing-page views. This was not tested."
+    ],
+    "actions": [
+     [
+      "测试报价流程，确认是否有业务事件以及走哪条通道。",
+      "Test the quote flow and confirm whether business events exist and on which path."
+     ],
+     [
+      "确认报价页的自动高级匹配是否关闭，改用手动方式。",
+      "Confirm Automatic Advanced Matching is off on quote pages and use the manual method."
+     ],
+     [
+      "把它的做法整理为受监管行业的参考案例。",
+      "Document its setup as the reference case for regulated sectors."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "ulta",
+   "deep": false,
+   "stack": [
+    "GTM + Tealium",
+    "GTM + Tealium"
+   ],
+   "good": [
+    {
+     "t": [
+      "新发现的像素；首页和品类页不点同意即加载。",
+      "Newly found pixel; loads on home and category without a consent click."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "issues": [
+    {
+     "t": [
+      "首页和品类页都只有 Pageview（3 次全新会话一致）。同页 Meta 也只有 PageView。商品页没有测。",
+      "Pageview only on the homepage and the category page (identical in three fresh sessions). Meta also gets PageView only on those pages. Product pages were not tested."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "Meta 的去重 id 基本齐全，TikTok 没有。Pinterest 收到退出类型字段，TikTok 没有隐私字段。",
+      "Meta's dedup id is near complete; TikTok has none. Pinterest receives an opt-out type field; TikTok gets no privacy field."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "在页面的隐私选项里选择“Reject Non-Functional”并确认后，下一页仍加载 TikTok、Meta、Snap、Pinterest、TTD（单次测试）。开启 GPC 时这些标签不加载。",
+      "After choosing Reject Non-Functional in the on-page privacy choices and confirming, the next page still loaded TikTok, Meta, Snap, Pinterest and TTD (single test). With GPC on these tags do not load."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "自动点击采集把退出按钮的文字上报给了 TikTok。",
+      "Automatic click capture reported the text of the opt-out buttons to TikTok."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "商品页及之后。",
+    "Product page and later steps."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 12。2026 年 3 月入驻 TikTok Shop。TikTok 发布过它的零售媒体网络 UB Media 的案例，说明 Ulta 也代品牌在 TikTok 投放，像素数据同时服务于它的零售媒体衡量。",
+     "Ranked 12 by AdCurrent. It joined TikTok Shop in March 2026. TikTok has published a case study on its retail media network UB Media, which shows Ulta also runs TikTok campaigns for brands, so pixel data serves its retail-media measurement too."
+    ],
+    "impact": [
+     "只看到 Pageview，无法评估。",
+     "Only Pageview was seen; no assessment possible."
+    ],
+    "actions": [
+     [
+      "测试商品页到结账。",
+      "Test from product page to checkout."
+     ],
+     [
+      "按 Sephora 的清单逐项核对。",
+      "Check against the Sephora list item by item."
+     ],
+     [
+      "请客户团队核实页面上的退出选择为什么没有阻止广告标签，并再测一次。",
+      "Ask the account team to check why the on-page opt-out did not stop ad tags, and repeat the test once."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "hellofresh",
+   "deep": false,
+   "stack": [
+    "GTM",
+    "GTM"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "两次扫描结果不一致：第一次见到像素和完整广告栈，第二次整页只加载了 GTM（Meta、Snap 等也没有加载）。",
+      "The two scans disagree: the first showed the pixel and a full ad stack; in the second the page loaded GTM only (Meta, Snap and others did not load either)."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "全部漏斗。",
+    "The whole funnel."
+   ],
+   "x": {
+    "context": [
+     "订阅制餐食。两次扫描结果不一致，原因可能是数据中心 IP 触发了站点的防护或同意逻辑。",
+     "Meal-kit subscription. The two scans disagree, possibly because the data-centre IP triggered the site's protection or consent logic."
+    ],
+    "impact": [
+     "无法评估。",
+     "No assessment possible."
+    ],
+    "actions": [
+     [
+      "用住宅 IP 重测，并测试订阅流程。",
+      "Test again with a residential IP and test the subscription flow."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "walmart",
+   "deep": false,
+   "stack": [
+    "自有标签 + Criteo",
+    "First-party tags + Criteo"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "HTML、241 个脚本包、CSP、347 个请求里都没有 TikTok；第三方扫描 140 次中 0 次。",
+      "No TikTok in the HTML, 241 bundles, CSP or 347 requests; 0 of 140 third-party scans."
+     ],
+     "ev": [
+      "C",
+      "T"
+     ]
+    },
+    {
+     "t": [
+      "过去一年 205 次公开扫描（含商品页和品类页）都没有 TikTok 请求。",
+      "None of 205 public scans in the last year (product and category pages included) requested TikTok."
+     ],
+     "ev": [
+      "T"
+     ]
+    }
+   ],
+   "untested": [
+    "服务端 Events API 是否接入（浏览器不可见）。",
+    "Whether the server-side Events API is connected (not visible from the browser)."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 2。Walmart Connect 是它的零售媒体业务，代品牌投放 TikTok，并用自有购买数据做闭环归因。",
+     "Ranked 2 by AdCurrent. Walmart Connect, its retail media business, runs TikTok campaigns for brands and attributes them in a closed loop on its own purchase data."
+    ],
+    "impact": [
+     "对 Walmart 推网页像素没有意义。它的购买数据比像素更完整，而且是它自己的商业资产。",
+     "Pitching a web pixel to Walmart makes no sense. Its purchase data is more complete than a pixel and is its own commercial asset."
+    ],
+    "actions": [
+     [
+      "确认现有的数据合作方式；评估洁净室或合作伙伴接口层面的衡量对接。",
+      "Confirm the current data arrangement; assess measurement through a clean room or a partner interface."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "amazon",
+   "deep": false,
+   "absent": true,
+   "stack": [
+    "自有广告系统",
+    "Own ad system"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "首页只有 Amazon 自家广告系统的请求，没有任何第三方社交像素。",
+      "The homepage shows only Amazon's own ad system and no third-party social pixel."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "过去一年 6602 次公开扫描中 9 次请求了 TikTok，在带达人联盟标签的商品页和验证页上。一个 TikTok 广告落地页用 Amazon 自己的联盟标签归因。",
+      "Nine of 6,602 public scans in the last year requested TikTok, on product pages with creator affiliate tags and a checkpoint page. One TikTok ad landing page is attributed with Amazon's own associate tag."
+     ],
+     "ev": [
+      "T"
+     ]
+    }
+   ],
+   "untested": [
+    "商品页和结账。",
+    "Product pages and checkout."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 1。自 2024 年 8 月起，用户可以在 TikTok 内直接用 Amazon 账户结账。",
+     "Ranked 1 by AdCurrent. Since August 2024 users can check out with their Amazon account inside TikTok."
+    ],
+    "impact": [
+     "转化在 TikTok 内或 Amazon 自有体系内完成，网页像素不在路径上。",
+     "Conversions complete inside TikTok or inside Amazon's own systems; a web pixel is not on the path."
+    ],
+    "actions": [
+     [
+      "不适用像素方案。关注站内结账的归因数据是否满足 Amazon 的衡量需要。",
+      "The pixel setup does not apply. Check whether attribution data from in-app checkout meets Amazon's measurement needs."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "libertymutual",
+   "deep": false,
+   "absent": true,
+   "stack": [
+    "GTM + Tealium",
+    "GTM + Tealium"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "首页和车险页 60 秒内有 Meta、Google、Snap、TTD、Amazon 的请求，没有 TikTok。",
+      "Home and auto pages show Meta, Google, Snap, TTD and Amazon within 60 s, and no TikTok."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "抓到的请求载荷里没有 ttclid 或 _ttp 字段。",
+      "No ttclid or _ttp field in the captured payloads."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "报价流程；服务端是否接入。",
+    "The quote flow; whether a server-side connection exists."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 3，保险。网站上有 Meta、Google、Snap、TTD、Amazon 五家。",
+     "Ranked 3 by AdCurrent, insurance. The site runs Meta, Google, Snap, TTD and Amazon."
+    ],
+    "impact": [
+     "排名靠前而没有网页信号。保险报价是典型的线索类转化，如果以品牌曝光为主则影响有限；如果有报价类投放，没有像素意味着无法按报价优化。",
+     "A high rank with no web signal. Insurance quotes are a typical lead conversion; if spend is mostly brand awareness the effect is limited, but any quote-driven campaign cannot optimise to quotes without a pixel."
+    ],
+    "actions": [
+     [
+      "确认投放目标和测量方式。",
+      "Confirm campaign objectives and the measurement route."
+     ],
+     [
+      "以 State Farm 为参照，提供受监管行业的接入方案（R12）。",
+      "Offer the regulated-sector setup with State Farm as the reference (R12)."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "att",
+   "deep": false,
+   "absent": true,
+   "stack": [
+    "GTM + Adobe Launch",
+    "GTM + Adobe Launch"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "点击同意后，首页和套餐页 60 秒内有 Meta、Google、Microsoft、Pinterest、Snap、Reddit、TTD、Amazon 的请求，没有 TikTok。",
+      "After the consent click, home and plans pages show Meta, Google, Microsoft, Pinterest, Snap, Reddit, TTD and Amazon within 60 s, and no TikTok."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "自有端点 /ssaf/ssafc/v1/controllerdata 的数据里有 ttclid 和 _ttp 字段，与 gclid、fbclid 等并列；两者都为空，尽管落地 URL 带了 ttclid。",
+      "Data sent to the first-party endpoint /ssaf/ssafc/v1/controllerdata has ttclid and _ttp fields beside gclid, fbclid and others; both are empty although the landing URL carried a ttclid."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "Meta 的 3 个请求都带 LDU 和哈希的 external_id；Google 增强转化已开启。它对其他厂商的隐私和标识配置是成熟的。",
+      "All 3 Meta requests carry LDU and a hashed external_id; Google Enhanced Conversions is switched on. Its privacy and identity setup for other vendors is mature."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "下单流程；服务端是否接入。",
+    "The order flow; whether a server-side connection exists."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 10，电信。网站上有 8 家广告厂商的标签，是样本中广告栈最全的站点之一。",
+     "Ranked 10 by AdCurrent, telecom. The site runs eight ad vendors, one of the fullest ad stacks in the sample."
+    ],
+    "impact": [
+     "如果 AT&T 只走服务端，本次看到的空字段说明服务端事件既没有点击 ID 也没有 cookie，只能靠邮箱、手机号或 IP 匹配。如果完全没有接入，这是头部广告主中最值得跟进的缺口之一。",
+     "If AT&T reports server-side only, the empty fields seen here mean its server events carry neither click id nor cookie and can match only on email, phone or IP. If it is not connected at all, this is one of the gaps most worth following up among top spenders."
+    ],
+    "actions": [
+     [
+      "在事件管理工具中查看是否有 Events API 事件。",
+      "Check Events Manager for Events API events."
+     ],
+     [
+      "如果有：指出没有像素时 _ttp 为空，建议至少在落地时采集 URL 里的 ttclid。",
+      "If yes: point out that _ttp is empty without the pixel and recommend at least capturing the ttclid from the landing URL."
+     ],
+     [
+      "如果没有：了解是否存在针对 TikTok 的内部政策限制。",
+      "If no: find out whether an internal policy specific to TikTok is the blocker."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "verizon",
+   "deep": false,
+   "absent": true,
+   "stack": [
+    "GTM + Adobe Launch",
+    "GTM + Adobe Launch"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "首页和手机页 60 秒内有 10 家广告厂商的请求，没有 TikTok。",
+      "Home and smartphones pages show ten ad vendors within 60 s, and no TikTok."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "抓到的请求载荷里没有 ttclid 或 _ttp 字段。",
+      "No ttclid or _ttp field in the captured payloads."
+     ],
+     "ev": [
+      "N"
+     ]
+    }
+   ],
+   "untested": [
+    "下单流程；服务端是否接入。",
+    "The order flow; whether a server-side connection exists."
+   ],
+   "x": {
+    "context": [
+     "AdCurrent 排名第 17，电信。网站上有 10 家广告厂商的标签，包括 X 和 LinkedIn，是样本中最多的。",
+     "Ranked 17 by AdCurrent, telecom. The site runs ten ad vendors including X and LinkedIn, the most in the sample."
+    ],
+    "impact": [
+     "同 AT&T。抓到的请求里没有任何 TikTok 相关字段，无法区分纯服务端和没有接入。",
+     "As for AT&T. No TikTok-related field appears in the captured requests, so server-only and not connected cannot be told apart."
+    ],
+    "actions": [
+     [
+      "同 AT&T。",
+      "As for AT&T."
+     ]
+    ]
+   }
+  },
+  {
+   "key": "uber",
+   "deep": false,
+   "absent": true,
+   "stack": [
+    "GTM + Tealium",
+    "GTM + Tealium"
+   ],
+   "good": [],
+   "issues": [
+    {
+     "t": [
+      "点击同意后有 Meta、Google、Microsoft、TTD 的请求，没有 TikTok；页面上有一个空的 ttq 对象。",
+      "After the consent click there are Meta, Google, Microsoft and TTD requests and no TikTok; an empty ttq object exists on the page."
+     ],
+     "ev": [
+      "N"
+     ]
+    },
+    {
+     "t": [
+      "过去一年 505 次公开扫描中 6 次请求了 TikTok：Uber Eats 登录流程 3 次，叫车页、代购业务页、巴西企业页各 1 次。",
+      "Six of 505 public scans in the last year requested TikTok: the Uber Eats sign-in flow 3, and a ride pickup page, a shop-and-pay page and a Brazil business page once each."
+     ],
+     "ev": [
+      "T"
+     ]
+    }
+   ],
+   "untested": [
+    "注册流程；应用事件。",
+    "The sign-up flow; app events."
+   ],
+   "x": {
+    "context": [
+     "不在 AdCurrent 前 25 名单内。Sensor Tower 估算 2024 年 Uber 约 30% 的美国数字广告花费投在 TikTok。业务以应用为主。",
+     "Not on AdCurrent's top-25 list. Sensor Tower estimates Uber put about 30% of its US digital ad spend on TikTok in 2024. The business is app-first."
+    ],
+    "impact": [
+     "转化主要发生在应用内，通过应用事件衡量。网页像素只影响网页注册等少数场景。页面上的空 ttq 对象说明曾经或计划接入。",
+     "Conversions happen mainly in the app and are measured through app events. A web pixel matters only for a few flows such as web sign-up. The empty ttq object on the page suggests a past or planned setup."
+    ],
+    "actions": [
+     [
+      "确认应用事件接入状态，以及网页端 ttq 对象为何为空。",
+      "Confirm the app-event setup and why the web ttq object is empty."
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+[
+ {
+  "vendor": "meta",
+  "event": "SubscribedButtonClick",
+  "account": "935181608215333",
+  "event_id": "ob3_plugin-set_653528c5d65cc3121cb59767053eab6110509a0f304cdc2eaf25cfb1611db7ec",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[buttonFeatures]": "{\"classList\":\"relative btn-primary btn-large\",\"destination\":\"\",\"id\":\"\",\"imageUrl\":\"\",\"innerText\":\"Proceed to Checkout\",\"numChildButtons\":0,\"tag\":\"button\",\"type\":\"button\",\"name\":\"\",\"value\":\"\"}",
+   "cd[buttonText]": "Proceed to Checkout",
+   "cd[formFeatures]": "[]",
+   "cd[pageFeatures]": "{\"title\":\"Your Shopping Cart | Fashion Nova\"}"
+  },
+  "flags": [],
+  "time": "16:11:53.115",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:11:53.115",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "16:11:55.670",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ }
+]

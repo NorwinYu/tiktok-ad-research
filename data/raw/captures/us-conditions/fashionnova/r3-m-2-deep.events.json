@@ -1,0 +1,1000 @@
+[
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": "AW-964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:39.442",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&auid=2005322751.1798037488&dt=Erin%20Contrast%20Ruched%20Maxi%20Dress%20%7C%20Fashion%20Nova&tid=AW-964745028&en=page_view&dl=https%3A%2F%2Fwww.f",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "ViewContent",
+  "account": "935181608215333",
+  "event_id": "Vmlld0NvbnRlbnQ=-35cb30cc-21ba-4460-bc9e-4053daaa85a3-2553.5000",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[app]": "Blotout",
+   "cd[value]": "69.99",
+   "cd[currency]": "USD",
+   "cd[contents]": "[{\"id\":\"6543598878844\",\"quantity\":1,\"item_price\":69.99,\"category\":\"Dresses\",\"title\":\"Erin Contrast Ruched Maxi Dress - Black/White\"}]",
+   "cd[num_items]": "1"
+  },
+  "flags": [],
+  "time": "14:52:39.503",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:39.624",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "meta",
+  "event": "PageView",
+  "account": "935181608215333",
+  "event_id": "UGFnZVZpZXc=-0a3f5a53-ffff-43e3-b336-496e8335a65a-2881.7000",
+  "user_keys": [
+   "ud[external_id]"
+  ],
+  "click_id": null,
+  "params": {
+   "cd[app]": "Blotout"
+  },
+  "flags": [],
+  "time": "14:52:39.759",
+  "status": 200,
+  "url": "https://www.facebook.com/tr/",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:39.825",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "tiktok",
+  "event": "LandingPageView",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037503737",
+  "params": {},
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "LandingPageView",
+   "event_id": "",
+   "message_id": "messageId-1798037561668-1125733311674-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:52:41.668Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037503737",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+     "external_id": "959a5ea5-132d-45af-811d-f3d8979d5c40-1798037475376"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "578b973a-fee0-11f1-b1d1-02001729d4e6::HEbfYU3uW2j1zZukqelW-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "578b973a-fee0-11f1-b1d1-02001729d4e6-vCqZB.1.0::81072907-fee0-11f1-a6ec-02001732229f-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1798037561653::VjvuFBqkOu37biFx3UZG",
+    "page_csid": "1798037561653::176PdlAkKRSS2nZTqZPf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1798037503740",
+    "ppf": [],
+    "vids": "77502530,77629963"
+   },
+   "properties": {},
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:52:41.669",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "ViewContent",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "Vmlld0NvbnRlbnQ=-35cb30cc-21ba-4460-bc9e-4053daaa85a3-2553.5000",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037503737",
+  "params": {
+   "value": 69.99,
+   "currency": "USD",
+   "content_type": "product",
+   "price": 69.99,
+   "quantity": 1,
+   "content_id": "6543598878844",
+   "content_name": "Erin Contrast Ruched Maxi Dress - Black/White",
+   "content_category": "Dresses"
+  },
+  "flags": [],
+  "raw": {
+   "event": "ViewContent",
+   "event_id": "Vmlld0NvbnRlbnQ=-35cb30cc-21ba-4460-bc9e-4053daaa85a3-2553.5000",
+   "message_id": "messageId-1798037561665-2026772100531-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:52:41.665Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037503737",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+     "external_id": "959a5ea5-132d-45af-811d-f3d8979d5c40-1798037475376"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "578b973a-fee0-11f1-b1d1-02001729d4e6::HEbfYU3uW2j1zZukqelW-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "578b973a-fee0-11f1-b1d1-02001729d4e6-vCqZB.1.0::81072907-fee0-11f1-a6ec-02001732229f-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1798037561653::VjvuFBqkOu37biFx3UZG",
+    "page_csid": "1798037561653::176PdlAkKRSS2nZTqZPf",
+    "csct": 1,
+    "css": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1798037503740",
+    "ppf": [
+     {
+      "id": 7,
+      "d": 10900,
+      "f": [
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 1,
+        "d": 300
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 2,
+        "d": 4500
+       },
+       {
+        "id": 18,
+        "d": 0
+       },
+       {
+        "id": 15,
+        "d": 1500
+       },
+       {
+        "id": 6,
+        "d": 200
+       },
+       {
+        "id": 8,
+        "d": 0
+       },
+       {
+        "id": 9,
+        "d": 0
+       },
+       {
+        "id": 11,
+        "d": 0
+       },
+       {
+        "id": 4,
+        "d": 1300
+       },
+       {
+        "id": 22,
+        "d": 0
+       },
+       {
+        "id": 3,
+        "d": 3500
+       },
+       {
+        "id": 19,
+        "d": 0
+       },
+       {
+        "id": 16,
+        "d": 0
+       },
+       {
+        "id": 17,
+        "d": 0
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "d": 100
+     }
+    ],
+    "vids": "77502530,77629963"
+   },
+   "properties": {
+    "value": 69.99,
+    "currency": "USD",
+    "content_type": "product",
+    "price": 69.99,
+    "quantity": 1,
+    "content_id": "6543598878844",
+    "content_name": "Erin Contrast Ruched Maxi Dress - Black/White",
+    "content_category": "Dresses"
+   },
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:52:41.669",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "EngagedSession",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037503737",
+  "params": {
+   "lpv_trigger_type": "second_jump"
+  },
+  "flags": [
+   "no event_id"
+  ],
+  "raw": {
+   "event": "EngagedSession",
+   "event_id": "",
+   "message_id": "messageId-1798037561670-9359620915130-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:52:41.670Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037503737",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+     "external_id": "959a5ea5-132d-45af-811d-f3d8979d5c40-1798037475376"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "578b973a-fee0-11f1-b1d1-02001729d4e6::HEbfYU3uW2j1zZukqelW-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "578b973a-fee0-11f1-b1d1-02001729d4e6-vCqZB.1.0::81072907-fee0-11f1-a6ec-02001732229f-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1798037561653::VjvuFBqkOu37biFx3UZG",
+    "page_csid": "1798037561653::176PdlAkKRSS2nZTqZPf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "trigger_source": "pixel_self",
+    "cio": "E.C.P.TESTCLICKID123.1798037503740",
+    "ppf": [],
+    "vids": "77502530,77629963"
+   },
+   "properties": {
+    "lpv_trigger_type": "second_jump"
+   },
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:52:41.671",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "tiktok",
+  "event": "Pageview",
+  "account": "CNAIAVBC77U398K7PQ10",
+  "event_id": "UGFnZVZpZXc=-0a3f5a53-ffff-43e3-b336-496e8335a65a-2881.7000",
+  "user_keys": [
+   "anonymous_id",
+   "external_id"
+  ],
+  "click_id": "E.C.P.TESTCLICKID123.1798037503737",
+  "params": {},
+  "flags": [],
+  "raw": {
+   "event": "Pageview",
+   "event_id": "UGFnZVZpZXc=-0a3f5a53-ffff-43e3-b336-496e8335a65a-2881.7000",
+   "message_id": "messageId-1798037561670-8896248251675-CNAIAVBC77U398K7PQ10",
+   "is_onsite": false,
+   "timestamp": "2026-12-23T14:52:41.670Z",
+   "context": {
+    "ad": {
+     "callback": "E.C.P.TESTCLICKID123.1798037503737",
+     "ad_info_status": "fulfilled(cache)",
+     "sdk_env": "external",
+     "jsb_status": 2
+    },
+    "device": {
+     "platform": "ios"
+    },
+    "user": {
+     "anonymous_id": "01MAHP5ZQVHMPP702BDN9ZSCBR_.tt.1.1798037503739",
+     "external_id": "959a5ea5-132d-45af-811d-f3d8979d5c40-1798037475376"
+    },
+    "pixel": {
+     "code": "CNAIAVBC77U398K7PQ10",
+     "runtime": "1"
+    },
+    "page": {
+     "url": "https://www.fashionnova.com/products/erin-contrast-ruched-maxi-dress",
+     "referrer": "",
+     "load_progress": "1"
+    },
+    "library": {
+     "name": "pixel.js",
+     "version": "2.2.1"
+    },
+    "session_id": "578b973a-fee0-11f1-b1d1-02001729d4e6::HEbfYU3uW2j1zZukqelW-CNAIAVBC77U398K7PQ10",
+    "pageview_id": "578b973a-fee0-11f1-b1d1-02001729d4e6-vCqZB.1.0::81072907-fee0-11f1-a6ec-02001732229f-CNAIAVBC77U398K7PQ10",
+    "variation_id": "default",
+    "csid": "1798037561653::VjvuFBqkOu37biFx3UZG",
+    "page_csid": "1798037561653::176PdlAkKRSS2nZTqZPf",
+    "csct": 1,
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1"
+   },
+   "_inspection": {
+    "identity_params": {
+     "email_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_email": [
+      "empty_value"
+     ],
+     "phone_is_hashed": [
+      "empty_value"
+     ],
+     "sha256_phone": [
+      "empty_value"
+     ],
+     "zip_code": [
+      "empty_value"
+     ]
+    },
+    "cio": "E.C.P.TESTCLICKID123.1798037503740",
+    "ppf": [],
+    "vids": "77502530,77629963"
+   },
+   "properties": {},
+   "partner": "Blotout",
+   "signal_diagnostic_labels": {
+    "raw_email": {
+     "label": "missing"
+    },
+    "raw_auto_email": {
+     "label": "missing"
+    },
+    "raw_phone": {
+     "label": "missing"
+    },
+    "raw_auto_phone": {
+     "label": "missing"
+    },
+    "hashed_email": {
+     "label": "missing"
+    },
+    "hashed_phone": {
+     "label": "missing"
+    },
+    "raw_eb_email": {
+     "label": "missing"
+    },
+    "raw_eb_phone": {
+     "label": "missing"
+    },
+    "hashed_eb_email": {
+     "label": "missing"
+    },
+    "hashed_eb_phone": {
+     "label": "missing"
+    }
+   }
+  },
+  "time": "14:52:41.671",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/pixel",
+  "method": "POST",
+  "has_body": true,
+  "_dup": false
+ },
+ {
+  "vendor": "snap",
+  "event": null,
+  "account": null,
+  "event_id": null,
+  "user_keys": [
+   "u_scsid"
+  ],
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.028",
+  "status": 200,
+  "url": "https://tr.snapchat.com/p",
+  "method": "POST",
+  "has_body": true,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "page_view",
+  "account": null,
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.600",
+  "status": 200,
+  "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&ae=g&auid=2005322751.1798037488&dt=Erin%20Contrast%20Ruched%20Maxi%20Dress%20%7C%20Fashion%20Nova&en=page_view&dl=https%3A%2F%2Fwww.fashionnova.co",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "optimizely-decision-fs",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.636",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1798037558930&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "optimizely-decision-fs",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.639",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1798037558930&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "ga4",
+  "event": "view_item",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.641",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1798037558930&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "ga4",
+  "event": "page_view",
+  "account": "G-CHPZC04957",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:42.647",
+  "status": 200,
+  "url": "https://www.fashionnova.com/metricsa/g/collect?v=2&tid=G-CHPZC04957&gtm=45g92e6cg1v870064405z876036396za20kzb76036396zd76036396xf4&_p=1798037558930&gcs=G111&gcd=13t3t3Z3t5l1&npa=0&dma=0&gdid=dNzQzZD&e",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:43.063",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/964745028/?random=1723388208&fst=1798037563005&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd7603639",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:43.063",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17897115191/?random=1844003650&fst=1798037563005&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd76036",
+  "method": "POST",
+  "has_body": false,
+  "_dup": false
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:43.063",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/964745028/?random=1723388208&fst=1798037563005&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z992279",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:43.063",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17897115191/?random=1844003650&fst=1798037563005&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z9922",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:43.077",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/964745028/?random=815712263&fst=1798037562996&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99227930188za20kzb76036396zd760363",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:43.079",
+  "status": 200,
+  "url": "https://www.google.com/rmkt/collect/17897115191/?random=1158681044&fst=1798037562997&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99227930188za20kzb76036396zd760",
+  "method": "POST",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:43.079",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/964745028/?random=815712263&fst=1798037562996&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99227",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:43.079",
+  "status": 0,
+  "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17897115191/?random=1158681044&fst=1798037562997&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:44.483",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17897115191/?random=1844003650&fst=1798034400000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=page_view"
+  },
+  "flags": [],
+  "time": "14:52:44.484",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/964745028/?random=1723388208&fst=1798034400000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6cg1v870064405z876036396z99227930188za20kzb76036396zd",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "17897115191",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:44.757",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/17897115191/?random=1158681044&fst=1798034400000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99227930188za20kzb760363",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "google_ads",
+  "event": "remarketing",
+  "account": "964745028",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {
+   "data": "event=view_item"
+  },
+  "flags": [],
+  "time": "14:52:44.758",
+  "status": 200,
+  "url": "https://www.google.com/pagead/1p-user-list/964745028/?random=815712263&fst=1798034400000&cv=10&fmt=3&bg=ffffff&guid=ON&u_w=1470&u_h=956&gtm=45g91e6ch0h2v870064405z876036396z99227930188za20kzb76036396z",
+  "method": "GET",
+  "has_body": false,
+  "_dup": true
+ },
+ {
+  "vendor": "microsoft",
+  "event": "pageLoad",
+  "account": "187124120",
+  "event_id": null,
+  "user_keys": null,
+  "click_id": null,
+  "params": {},
+  "flags": [],
+  "time": "14:52:47.061",
+  "status": 204,
+  "url": "https://bat.bing.com/action/0?ti=187124120&tm=gtm002&Ver=2&mid=1ff05f4d-c423-4471-9a7b-deea02f695f5&bo=1&pi=918639831&lg=zh-CN&sw=1470&sh=956&sc=30&nwd=1&tl=Erin%20Contrast%20Ruched%20Maxi%20Dress%20%",
+  "method": "GET",
+  "has_body": false,
+  "_dup": false
+ }
+]

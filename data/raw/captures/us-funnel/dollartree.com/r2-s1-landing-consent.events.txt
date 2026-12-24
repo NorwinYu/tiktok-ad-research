@@ -1,0 +1,13 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out/dollartree.com/r2-s1-landing-consent.har  entries=2  landing=https://analytics.google.com/g/collect?v=2&tid=G-B224PK6JGF&gtm=45je6cg1v894275494za200zd894275494xf1&_p=1797957841867&_  landing_has_ttclid=True
+TikTok hosts contacted: NONE
+TikTok SDK requests: []
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+16:45:21.166 ga4        trackOptanonEvent            G-B224PK6JGF           204 None                        | 
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'ga4': 1}
+
+TikTok events: 0
+  none parsed. If TikTok hosts were contacted above, inspect those requests by hand: the payload format may differ from what this parser expects.
+wrote /Users/binghong/tiktok-ad-research/toolkit/out/dollartree.com/r2-s1-landing-consent.events.json

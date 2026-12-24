@@ -1,0 +1,98 @@
+[
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:35:49.071Z",
+    "event": "LandingPageView",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:35:49.072Z",
+    "event": "ViewContent",
+    "event_id": "4cb5408c56bd3a4cab82832175c2d29c",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "content_id": "10001001",
+      "content_type": "product",
+      "content_name": "Classic Clog",
+      "content_category": "clogs",
+      "price": 49.99,
+      "value": 49.99,
+      "currency": "USD"
+    }
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:35:49.072Z",
+    "event": "Pageview",
+    "event_id": "260b1d0a7b1c6321c8ae4621bd445241",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:35:49.282Z",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s5-addtocart",
+    "t": "2026-12-22T12:35:59.080Z",
+    "event": "EngagedSession",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {
+      "lpv_trigger_type": "duration_10s"
+    }
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:36:10.575Z",
+    "event": "Pageview",
+    "event_id": "6bc8512bfa5cccfd8ea1d134db74d44a",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s6-cart",
+    "t": "2026-12-22T12:36:10.781Z",
+    "event_id": null,
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  },
+  {
+    "step": "s7-checkout",
+    "t": "2026-12-22T12:36:35.849Z",
+    "event": "Download",
+    "event_id": "6db29fc3a8e6d39f12de76fc7b0f03c1",
+    "callback": null,
+    "user_keys": [
+      "anonymous_id"
+    ],
+    "props": {}
+  }
+]

@@ -1,0 +1,4 @@
+✓ Top Deals at Target
+  https://www.target.com/c/top-deals/-/N-4xw74
+WebMCP tools are available on this page (experimental)
+Run `agent-browser webmcp list` to view them

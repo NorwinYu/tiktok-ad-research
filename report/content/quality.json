@@ -1,0 +1,2262 @@
+{
+ "score": {
+  "sephora": {
+   "load": {
+    "st": "ok",
+    "t": [
+     "没有同意控件，像素直接加载。",
+     "No consent control; the pixel loads directly."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "首页到品类页的事件都带 callback，ttclid cookie 全程保持。",
+     "Events from home to category carry the callback; the ttclid cookie persists."
+    ],
+    "ev": [
+     "N",
+     "C"
+    ]
+   },
+   "identity": {
+    "st": "bad",
+    "t": [
+     "商品页和加购时 identify 的 external_id 是空字符串的 SHA-256；从不传手机号；网络层只有 anonymous_id。",
+     "On the product page and add-to-cart, identify sends the SHA-256 of an empty string as external_id; phone is never passed; only anonymous_id on the wire."
+    ],
+    "ev": [
+     "C",
+     "F"
+    ]
+   },
+   "eventid": {
+    "st": "ok",
+    "t": [
+     "广告主事件都带 event_id，并与 Meta、Pinterest 共用。",
+     "Advertiser events all carry an event_id shared with Meta and Pinterest."
+    ],
+    "ev": [
+     "N",
+     "C"
+    ]
+   },
+   "coverage": {
+    "st": "bad",
+    "t": [
+     "搜索页和购物车页只有 Pageview，Meta 有 Search 和 ViewCart；容器里没有 InitiateCheckout、AddPaymentInfo、AddToWishlist。",
+     "Search and basket pages send only Pageview while Meta gets Search and ViewCart; the container has no InitiateCheckout, AddPaymentInfo or AddToWishlist."
+    ],
+    "ev": [
+     "C",
+     "F"
+    ]
+   },
+   "params": {
+    "st": "bad",
+    "t": [
+     "品类页用 SubmitForm，线上变成 Lead，value 为 0、quantity 为 0；Pageview 带 value；AddToCart 没有 currency。",
+     "Category uses SubmitForm, which becomes Lead on the wire with value 0 and quantity 0; Pageview carries value; AddToCart has no currency."
+    ],
+    "ev": [
+     "N",
+     "C"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "点击结账后站点报错。容器里有 3 条 CompletePayment 规则，可能重复计数。",
+     "The site errors on checkout click. The container has three CompletePayment rules, a possible double count."
+    ],
+    "ev": [
+     "F"
+    ]
+   }
+  },
+  "crocs": {
+   "load": {
+    "st": "ok",
+    "t": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "同一会话三步的 ttclid 和 callback 都在。",
+     "ttclid and callback present on all three steps of one session."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "bad",
+    "t": [
+     "identify 传空对象；同一页面 Meta 和 Reddit 的 init 都拿到同一个 external_id。",
+     "identify sends an empty object; on the same page Meta and Reddit init both receive the same external_id."
+    ],
+    "ev": [
+     "N",
+     "C"
+    ]
+   },
+   "eventid": {
+    "st": "ok",
+    "t": [
+     "每个广告主事件带 md5 event_id，并存入 utag.globals 供服务端去重。",
+     "Every advertiser event carries an md5 event_id, also stored in utag.globals for server-side dedup."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "coverage": {
+    "st": "ok",
+    "t": [
+     "13 个事件映射，含 Search、AddToWishlist、InitiateCheckout、AddPaymentInfo；Search 和 ViewContent 已在网络层确认。",
+     "13 event mappings including Search, AddToWishlist, InitiateCheckout and AddPaymentInfo; Search and ViewContent confirmed on the wire."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "params": {
+    "st": "warn",
+    "t": [
+     "停留型信号借用标准事件 Download；手机号哈希前没有加国家码；Search 的 value 为 null。",
+     "An engaged-visit signal is sent as the standard event Download; phone is hashed without a country code; Search value is null."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "两个 IP 下自动化加购都被站点拒绝。",
+     "The site refuses automated add-to-cart on both IPs."
+    ],
+    "ev": [
+     "N"
+    ]
+   }
+  },
+  "gymshark": {
+   "load": {
+    "st": "bad",
+    "t": [
+     "加州出口：同意前 TikTok 为 0，Meta 的 ViewContent 已发出。同意后整页加载商品页仍因时序丢 ViewContent。",
+     "California exit: zero TikTok before consent while Meta's ViewContent already fires. After consent, full-load product pages still lose ViewContent to a timing race."
+    ],
+    "ev": [
+     "N",
+     "C",
+     "F"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "同意后事件都带 callback。",
+     "Events carry the callback after consent."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "bad",
+    "t": [
+     "匿名访客带占位邮箱 no@email.com 的哈希；external_id 是未哈希的 _ga；配置把 customerId 填进 phone_number。",
+     "Anonymous visitors get the hash of the placeholder no@email.com; external_id is the unhashed _ga; the config puts customerId into phone_number."
+    ],
+    "ev": [
+     "N",
+     "C",
+     "F"
+    ]
+   },
+   "eventid": {
+    "st": "bad",
+    "t": [
+     "所有事件的 event_id 为空。",
+     "event_id is empty on every event."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "coverage": {
+    "st": "warn",
+    "t": [
+     "有 ViewContent 和 AddToCart；没有 Search、AddPaymentInfo、CompleteRegistration。",
+     "ViewContent and AddToCart present; no Search, AddPaymentInfo or CompleteRegistration."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "params": {
+    "st": "warn",
+    "t": [
+     "ViewContent 用商品 id 和 product_group，AddToCart 用变体 id 和 product，层级不一致。",
+     "ViewContent uses the product id with product_group; AddToCart uses the variant id with product. The levels differ."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "checkout": {
+    "st": "bad",
+    "t": [
+     "Shopify 结账域没有 ttq，没有 InitiateCheckout；Meta 的 InitiateCheckout 正常触发。",
+     "The Shopify checkout domain has no ttq and no InitiateCheckout; Meta's InitiateCheckout fires."
+    ],
+    "ev": [
+     "N"
+    ]
+   }
+  },
+  "fashionnova": {
+   "load": {
+    "st": "warn",
+    "t": [
+     "不点同意即加载；一次首屏加载完全没有 TikTok，刷新后恢复。",
+     "Loads without a consent click; one first load had no TikTok at all and recovered on reload."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "商品页到购物车的事件都带 callback。",
+     "Events from product page to cart carry the callback."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "warn",
+    "t": [
+     "匿名访客有稳定的 external_id（uuid，未哈希）；结账页填邮箱后没有任何 TikTok 请求。",
+     "Anonymous visitors get a stable external_id (uuid, unhashed); no TikTok request after an email is entered at checkout."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "eventid": {
+    "st": "ok",
+    "t": [
+     "浏览器像素与自有服务端端点使用同一个 event_id。",
+     "The browser pixel and the first-party server endpoint use the same event_id."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "coverage": {
+    "st": "warn",
+    "t": [
+     "ViewContent 和 AddToCart 正常；购物车页只有 Pageview。",
+     "ViewContent and AddToCart fire; the cart page sends only Pageview."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "params": {
+    "st": "ok",
+    "t": [
+     "content_id、value、currency、quantity 齐全。",
+     "content_id, value, currency and quantity all present."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "checkout": {
+    "st": "warn",
+    "t": [
+     "结账页没有 ttq，也没有自有服务端端点请求；未观察到 InitiateCheckout。服务端是否发送，浏览器不可见。",
+     "The checkout page has no ttq and no first-party endpoint request; InitiateCheckout not observed. Whether a server sends it is not visible from the browser."
+    ],
+    "ev": [
+     "N"
+    ]
+   }
+  },
+  "samsung": {
+   "load": {
+    "st": "warn",
+    "t": [
+     "点 Accept All 后才加载。Launch 规则的生效日期到 2026-12-31 截止，之后基础像素不再加载。",
+     "Loads only after Accept All. The Launch rule's date range ends on 2026-12-31, after which the base pixel stops loading."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "ttclid 和 _ttp 都在，并写入 Tealium Collect 数据。",
+     "ttclid and _ttp present and also written into the Tealium Collect data."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "warn",
+    "t": [
+     "只有 anonymous_id，没有 identify。",
+     "anonymous_id only; no identify call."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "eventid": {
+    "st": "bad",
+    "t": [
+     "浏览器 Pageview 的 event_id 为空，而服务端也有 es_page_view，存在重复计数风险。",
+     "The browser Pageview has an empty event_id while the server side also has es_page_view, a double-count risk."
+    ],
+    "ev": [
+     "N",
+     "F"
+    ]
+   },
+   "coverage": {
+    "st": "warn",
+    "t": [
+     "浏览器端商品页只有 Pageview，Meta 有 ViewContent 和 Lead。ViewContent 依赖 Tealium EventStream，是否送达不可见。",
+     "The browser sends only Pageview on the product page while Meta gets ViewContent and Lead. ViewContent depends on Tealium EventStream; delivery is not visible."
+    ],
+    "ev": [
+     "N",
+     "I"
+    ]
+   },
+   "params": {
+    "st": "na",
+    "t": [
+     "浏览器端没有带参数的事件。",
+     "No browser event with parameters."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "未测加购和结账。",
+     "Add-to-cart and checkout not tested."
+    ],
+    "ev": []
+   }
+  },
+  "nike": {
+   "load": {
+    "st": "ok",
+    "t": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "首页和商品页事件都带 callback。",
+     "Events on home and product page carry the callback."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "warn",
+    "t": [
+     "只有 anonymous_id。",
+     "anonymous_id only."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "eventid": {
+    "st": "ok",
+    "t": [
+     "ViewContent 带 uuid event_id；Pageview 为空。",
+     "ViewContent carries a uuid event_id; Pageview has none."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "coverage": {
+    "st": "ok",
+    "t": [
+     "商品页 ViewContent 已确认；加购之后未测。",
+     "ViewContent confirmed on the product page; steps after it not tested."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "params": {
+    "st": "ok",
+    "t": [
+     "content_id、content_merch_id、value 220、USD。",
+     "content_id, content_merch_id, value 220, USD."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "未测。",
+     "Not tested."
+    ],
+    "ev": []
+   }
+  },
+  "statefarm": {
+   "load": {
+    "st": "ok",
+    "t": [
+     "不点同意即加载。",
+     "Loads without a consent click."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "首页和车险页事件都带 callback。",
+     "Events on home and auto page carry the callback."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "warn",
+    "t": [
+     "只有 anonymous_id。",
+     "anonymous_id only."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "eventid": {
+    "st": "na",
+    "t": [
+     "只观察到 Pageview，event_id 为空。",
+     "Only Pageview observed, with an empty event_id."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "coverage": {
+    "st": "warn",
+    "t": [
+     "首页和车险页只有 Pageview；报价流程未测。",
+     "Only Pageview on home and auto page; the quote flow was not tested."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "params": {
+    "st": "na",
+    "t": [
+     "没有带参数的事件。",
+     "No event with parameters."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "不适用（保险报价流程未测）。",
+     "Not applicable (insurance quote flow not tested)."
+    ],
+    "ev": []
+   }
+  },
+  "ulta": {
+   "load": {
+    "st": "ok",
+    "t": [
+     "不点同意即加载（首页和品类页）。",
+     "Loads without a consent click (home and category)."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "clickid": {
+    "st": "ok",
+    "t": [
+     "带 ttclid 落地的首页事件带 callback。",
+     "Homepage events carry the callback when landing with a ttclid."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "identity": {
+    "st": "warn",
+    "t": [
+     "只有 anonymous_id。",
+     "anonymous_id only."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "eventid": {
+    "st": "na",
+    "t": [
+     "只观察到 Pageview，event_id 为空。",
+     "Only Pageview observed, with an empty event_id."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "coverage": {
+    "st": "na",
+    "t": [
+     "只测了首页和品类页，都只有 Pageview。",
+     "Only home and category tested; both send Pageview only."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "params": {
+    "st": "na",
+    "t": [
+     "没有带参数的事件。",
+     "No event with parameters."
+    ],
+    "ev": [
+     "N"
+    ]
+   },
+   "checkout": {
+    "st": "na",
+    "t": [
+     "未测。",
+     "Not tested."
+    ],
+    "ev": []
+   }
+  }
+ },
+ "scorenote": [
+  "评分只反映本次观察到的情况。“未测到”表示该步骤没有走到或被站点拦截，不代表没有问题。",
+  "Ratings reflect only what this study observed. \"Not tested\" means the step was not reached or the site blocked it; it does not mean there is no problem."
+ ],
+ "funnel": {
+  "sephora": {
+   "landing": {
+    "st": "issue",
+    "tt": "Pageview {value:\"0.00\"}",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "Pageview 不应带 value。",
+     "Pageview should not carry value."
+    ]
+   },
+   "search": {
+    "st": "gap",
+    "tt": "Pageview",
+    "meta": "Search",
+    "ev": [
+     "C"
+    ],
+    "note": [
+     "Pinterest 也有 Search。",
+     "Pinterest also gets Search."
+    ]
+   },
+   "category": {
+    "st": "issue",
+    "tt": "SubmitForm → Lead {value:0}",
+    "meta": "ViewCategory (custom)",
+    "ev": [
+     "N",
+     "C"
+    ],
+    "note": [
+     "浏览行为被记成线索。",
+     "A browse action is recorded as a lead."
+    ]
+   },
+   "pdp": {
+    "st": "na",
+    "tt": "ViewContent",
+    "meta": "not recorded",
+    "ev": [
+     "C"
+    ],
+    "note": [
+     "TikTok 的 ViewContent 已在调用层确认；Meta 在该步的事件没有记录，无法对照。",
+     "TikTok's ViewContent is confirmed at call level; Meta's event on this step was not recorded, so no comparison is possible."
+    ]
+   },
+   "atc": {
+    "st": "issue",
+    "tt": "AddToCart (no currency)",
+    "meta": "AddToCart {value, contents}",
+    "ev": [
+     "C"
+    ],
+    "note": null
+   },
+   "cart": {
+    "st": "gap",
+    "tt": "Pageview",
+    "meta": "ViewCart (custom)",
+    "ev": [
+     "C"
+    ],
+    "note": null
+   },
+   "checkout": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": [
+     "站点报错，未进入结账。",
+     "Site error; checkout not reached."
+    ]
+   }
+  },
+  "crocs": {
+   "landing": {
+    "st": "parity",
+    "tt": "Pageview",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "search": {
+    "st": "parity",
+    "tt": "Search",
+    "meta": "Search",
+    "ev": [
+     "N",
+     "F"
+    ],
+    "note": [
+     "Meta 一侧来自配置。",
+     "Meta side from config."
+    ]
+   },
+   "category": {
+    "st": "issue",
+    "tt": "Pageview + Download",
+    "meta": "PageView + Quality (custom)",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "同一个停留信号，Meta 用自定义事件，TikTok 用标准事件 Download。",
+     "The same engagement signal is a custom event on Meta but the standard Download on TikTok."
+    ]
+   },
+   "pdp": {
+    "st": "parity",
+    "tt": "ViewContent",
+    "meta": "ViewContent",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "atc": {
+    "st": "na",
+    "tt": "AddToCart (config)",
+    "meta": "AddToCart (config)",
+    "ev": [
+     "F"
+    ],
+    "note": [
+     "站点拒绝自动化加购。",
+     "Site refuses automated add-to-cart."
+    ]
+   },
+   "cart": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "checkout": {
+    "st": "lead",
+    "tt": "InitiateCheckout + AddPaymentInfo (config)",
+    "meta": "InitiateCheckout (config)",
+    "ev": [
+     "F"
+    ],
+    "note": [
+     "仅配置证据。",
+     "Config evidence only."
+    ]
+   }
+  },
+  "gymshark": {
+   "landing": {
+    "st": "gap",
+    "tt": "Pageview (after consent only)",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "同意前 TikTok 无请求。",
+     "No TikTok request before consent."
+    ]
+   },
+   "search": {
+    "st": "parity",
+    "tt": "none",
+    "meta": "none",
+    "ev": [
+     "F"
+    ],
+    "note": [
+     "两家在浏览器端都没有 Search。",
+     "Neither vendor has a browser Search event."
+    ]
+   },
+   "category": {
+    "st": "parity",
+    "tt": "Pageview",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "pdp": {
+    "st": "gap",
+    "tt": "ViewContent (lost 1/3 US, 3/3 local)",
+    "meta": "ViewContent",
+    "ev": [
+     "N",
+     "C"
+    ],
+    "note": [
+     "同意前 Meta 已发 ViewContent。",
+     "Meta fires ViewContent even before consent."
+    ]
+   },
+   "atc": {
+    "st": "parity",
+    "tt": "AddToCart",
+    "meta": "AddToCart",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "TikTok 没有 event_id。",
+     "TikTok has no event_id."
+    ]
+   },
+   "cart": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "checkout": {
+    "st": "gap",
+    "tt": "none",
+    "meta": "InitiateCheckout",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "结账域没有 ttq。",
+     "No ttq on the checkout domain."
+    ]
+   }
+  },
+  "fashionnova": {
+   "landing": {
+    "st": "na",
+    "tt": "none on first load",
+    "meta": "none on first load",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "首次加载两家都没有请求。",
+     "Neither vendor sent a request on the first load."
+    ]
+   },
+   "search": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "category": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "pdp": {
+    "st": "parity",
+    "tt": "ViewContent",
+    "meta": "ViewContent",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "atc": {
+    "st": "parity",
+    "tt": "AddToCart",
+    "meta": "AddToCart",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "cart": {
+    "st": "parity",
+    "tt": "Pageview",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "checkout": {
+    "st": "gap",
+    "tt": "none (no pixel on page)",
+    "meta": "SubscribedButtonClick only",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "结账页没有 TikTok 像素；Meta 像素在，但只有自动点击事件。两家在浏览器端都没有 InitiateCheckout。",
+     "The checkout page has no TikTok pixel; the Meta pixel is there but sends only an automatic click event. Neither vendor has a browser InitiateCheckout."
+    ]
+   }
+  },
+  "samsung": {
+   "landing": {
+    "st": "gap",
+    "tt": "Pageview",
+    "meta": "PageView + Lead",
+    "ev": [
+     "N"
+    ],
+    "note": [
+     "同意后。",
+     "After consent."
+    ]
+   },
+   "search": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "category": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "pdp": {
+    "st": "gap",
+    "tt": "Pageview",
+    "meta": "ViewContent + Lead",
+    "ev": [
+     "N",
+     "I"
+    ],
+    "note": [
+     "TikTok 的 ViewContent 走服务端（推断）。",
+     "TikTok ViewContent goes server-side (inferred)."
+    ]
+   },
+   "atc": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "cart": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "checkout": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   }
+  },
+  "nike": {
+   "landing": {
+    "st": "parity",
+    "tt": "Pageview",
+    "meta": "PageView",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "search": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "category": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "pdp": {
+    "st": "parity",
+    "tt": "ViewContent",
+    "meta": "ViewContent",
+    "ev": [
+     "N"
+    ],
+    "note": null
+   },
+   "atc": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "cart": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   },
+   "checkout": {
+    "st": "na",
+    "tt": "—",
+    "meta": "—",
+    "ev": [],
+    "note": null
+   }
+  }
+ },
+ "deep.sdk": {
+  "intro": [
+   "解码了 8 个有像素站点发给 TikTok 的全部请求载荷（美国 IP 抓包）。8 个站点的像素版本都是 2.2.1。脚本本体没有保存，以下结论来自请求载荷。",
+   "All request payloads sent to TikTok on the eight sites with the pixel were decoded again (US-IP captures). All eight run pixel version 2.2.1. The script body was not saved, so the findings below come from the payloads."
+  ],
+  "cols": [
+   [
+    "SDK 行为",
+    "SDK behaviour"
+   ],
+   [
+    "在哪里看到",
+    "Where seen"
+   ],
+   [
+    "对 TikTok 的含义",
+    "What it means for TikTok"
+   ]
+  ],
+  "rows": [
+   [
+    [
+     "自动发送落地页浏览和互动会话事件",
+     "Sends LandingPageView and EngagedSession automatically"
+    ],
+    [
+     "8/8 站点。触发条件字段为停留 10 秒或发生第二次跳转。",
+     "8/8 sites. The trigger field is a 10-second stay or a second navigation."
+    ],
+    [
+     "TikTok 已有以互动会话为目标的流量优化。浏览器端只有 Pageview 的广告主（State Farm、Ulta、Samsung）其实已经在提供这个信号。",
+     "TikTok already optimises traffic campaigns toward Engaged Session. Advertisers with Pageview only in the browser (State Farm, Ulta, Samsung) are already supplying this signal."
+    ]
+   ],
+   [
+    [
+     "上报页面的结构化数据",
+     "Reports the page's structured data"
+    ],
+    [
+     "6/8：Sephora、Crocs、Gymshark、Samsung、State Farm、Ulta。包括 Open Graph、JSON-LD、microdata、meta。Fashion Nova、Nike 未见。",
+     "6/8: Sephora, Crocs, Gymshark, Samsung, State Farm, Ulta. Covers Open Graph, JSON-LD, microdata and meta. Not seen on Fashion Nova or Nike."
+    ],
+    [
+     "用于理解商品和页面内容。受监管行业页面上的结构化数据同样会被读取。",
+     "Used to understand products and page content. Structured data on regulated-sector pages is read in the same way."
+    ]
+   ],
+   [
+    [
+     "自动采集点击和表单",
+     "Captures clicks and forms automatically"
+    ],
+    [
+     "Sephora、Gymshark 的点击事件带元素的 class、id、文字、目标地址和路径。State Farm 有表单可见检测。 条件测试中，Ulta、Sephora、State Farm 上退出按钮的文字也被上报。",
+     "Click events on Sephora and Gymshark carry the element's class, id, text, destination and path. State Farm shows form-visibility detection. In the condition tests the text of the opt-out buttons on Ulta, Sephora and State Farm was reported as well."
+    ],
+    [
+     "Meta 也有同类自动采集（按钮文字、表单特征）。在保险报价这类页面上，这是广告主合规团队会问的问题。 隐私控件上的点击被上报给广告平台，需要在 SDK 侧排除。",
+     "Meta has similar automatic collection (button text, form features). On pages such as insurance quotes this is a question advertiser compliance teams will ask. Clicks on privacy controls reaching an ad platform is something to exclude on the SDK side."
+    ]
+   ],
+   [
+    [
+     "读取站点的 GTM 数据层",
+     "Reads the site's GTM data layer"
+    ],
+    [
+     "Crocs：7 次加载都上报检测到数据层数据，并定位到其中的 transaction_id 字段。",
+     "Crocs: all 7 loads report data-layer data detected, pointing at its transaction_id field."
+    ],
+    [
+     "与 Disconnect 和 BBC 在 2026 年 2 月报道的像素更新一致。同页 Meta 的请求里没有见到对应行为。",
+     "Consistent with the pixel update reported by Disconnect and the BBC in February 2026. No equivalent was seen in Meta's requests on the same pages."
+    ]
+   ],
+   [
+    [
+     "在载荷里给每个标识打诊断标签",
+     "Labels every identifier with a diagnostic in the payload"
+    ],
+    [
+     "7 个站点全部为 missing。Gymshark 的占位邮箱被标为 valid，同时带“域名拼写错误”标记和修正建议；SDK 收到的是明文邮箱，由它自行哈希（22 个载荷，其中事件端点 10 个）。",
+     "Seven sites: all missing. Gymshark's placeholder email is labelled valid, with a domain-typo flag and suggested corrections; the SDK received the email in plain text and hashed it itself (22 payloads, 10 of them on the event endpoint)."
+    ],
+    [
+     "SDK 已经在判断值的质量，但把占位邮箱判为有效。把占位值和空值哈希加入判断，就是 R1 的落点。",
+     "The SDK already judges value quality but passes a placeholder email as valid. Adding placeholder and empty-hash checks is where R1 lands."
+    ]
+   ],
+   [
+    [
+     "隐私字段",
+     "Privacy fields"
+    ],
+    [
+     "8/8 站点的 TikTok 载荷里没有同意、LDU 或 GPC 字段。 条件测试的 152 个事件同样没有。",
+     "No consent, LDU or GPC field in any TikTok payload on 8/8 sites. Nor in the 152 events of the condition tests."
+    ],
+    [
+     "同一批站点上，Meta、Google、Microsoft 或 Pinterest 至少有一家收到了隐私信号，见下表。 条件测试显示，开启 GPC 后这些站点整体不加载 TikTok，所以没有字段不等于退出用户的数据被发送。",
+     "On the same sites at least one of Meta, Google, Microsoft or Pinterest received a privacy signal; see the next table. The condition tests show that with GPC on these sites do not load TikTok at all, so the missing field does not mean opted-out users' data is sent."
+    ]
+   ],
+   [
+    [
+     "SDK 加载时间",
+     "SDK load time"
+    ],
+    [
+     "Crocs 的 7 次加载距导航开始 13.2 到 54.1 秒，中位 42.3 秒；State Farm 37.7 秒。 条件测试的 38 次加载：TikTok 首个事件中位 41.8 秒，Meta 39.9 秒；TikTok 晚 3 秒以上 13 次，最多 15.3 秒。",
+     "Crocs 13.2 to 54.1 s after navigation start over 7 loads, median 42.3 s; State Farm 37.7 s. Condition tests, 38 loads: median first TikTok event at 41.8 s, Meta at 39.9 s; TikTok 3 s or more later in 13 loads, by 15.3 s at most."
+    ],
+    [
+     "偏晚来自数据中心网络，Meta 同样晚，不是 TikTok 特有的问题。TikTok 相对 Meta 的额外滞后值得在真实网络下复核：它会让短停留访问的事件少于 Meta。",
+     "The lateness comes from the data-centre network and Meta is equally late, so it is not specific to TikTok. TikTok's extra lag behind Meta is worth rechecking on a real network: it would lose events from short visits that Meta still gets."
+    ]
+   ],
+   [
+    [
+     "合作伙伴标记",
+     "Partner marker"
+    ],
+    [
+     "Crocs、Ulta 为 Tealium；Fashion Nova 为 Blotout。",
+     "Tealium on Crocs and Ulta; Blotout on Fashion Nova."
+    ],
+    [
+     "TikTok 可以按合作伙伴汇总接入质量，从模板层面修复。",
+     "TikTok can aggregate integration quality by partner and fix it at template level."
+    ]
+   ]
+  ]
+ },
+ "deep.parity": {
+  "intro": [
+   "同一次页面加载中，各厂商实际收到了什么。只比较请求里能看到的三类信号：去重 id、隐私信号、用户标识。",
+   "What each vendor actually received in the same page loads. Only three signals visible in the requests are compared: deduplication id, privacy signal and user identifier."
+  ],
+  "cols": [
+   [
+    "站点",
+    "Site"
+   ],
+   [
+    "TikTok 去重 id",
+    "TikTok dedup id"
+   ],
+   [
+    "Meta 去重 id",
+    "Meta dedup id"
+   ],
+   [
+    "TikTok 隐私字段",
+    "TikTok privacy field"
+   ],
+   [
+    "其他厂商收到的隐私信号",
+    "Privacy signals other vendors got"
+   ],
+   [
+    "TikTok 用户标识",
+    "TikTok identifier"
+   ],
+   [
+    "其他厂商收到的标识",
+    "Identifiers other vendors got"
+   ]
+  ],
+  "rows": [
+   [
+    "Sephora",
+    {
+     "st": "warn",
+     "t": [
+      "8 个事件中 5 个",
+      "5 of 8 events"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "基本齐全",
+      "Near complete"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Meta LDU 9/9；Google 同意状态",
+      "Meta LDU 9/9; Google consent state"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "美国抓包中未传；本地调用层抓包中是空字符串的哈希",
+      "Not sent in the US captures; hash of an empty string in the local call-level captures"
+     ]
+    },
+    {
+     "st": "na",
+     "t": [
+      "未见",
+      "None seen"
+     ]
+    }
+   ],
+   [
+    "Crocs",
+    {
+     "st": "ok",
+     "t": [
+      "站点事件全部带",
+      "All site events"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "基本齐全",
+      "Near complete"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "Microsoft 同意状态；Meta 的 13 个事件都不带 LDU（只在容器配置里）",
+      "Microsoft consent state; none of 13 Meta events carries LDU (container config only)"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "空对象",
+      "Empty object"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Meta、Reddit 收到哈希的 external_id",
+      "Meta and Reddit get a hashed external_id"
+     ]
+    }
+   ],
+   [
+    "Gymshark",
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "40 个中 11 个",
+      "11 of 40"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Google 同意模式；Microsoft 同意状态",
+      "Google consent mode; Microsoft consent state"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "占位邮箱；未哈希的 _ga",
+      "Placeholder email; unhashed _ga"
+     ]
+    },
+    {
+     "st": "na",
+     "t": [
+      "未见",
+      "None seen"
+     ]
+    }
+   ],
+   [
+    "Fashion Nova",
+    {
+     "st": "ok",
+     "t": [
+      "站点事件全部带",
+      "All site events"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "基本齐全",
+      "Near complete"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Google 同意模式（已同意）",
+      "Google consent mode (granted)"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "自有访客 id 作为 external_id",
+      "Own visitor id as external_id"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Meta 收到哈希的 external_id",
+      "Meta gets a hashed external_id"
+     ]
+    }
+   ],
+   [
+    "Samsung US",
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "10 个中 8 个",
+      "8 of 10"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Meta LDU 10/10",
+      "Meta LDU 10/10"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "未传",
+      "Not sent"
+     ]
+    },
+    {
+     "st": "na",
+     "t": [
+      "未见",
+      "None seen"
+     ]
+    }
+   ],
+   [
+    "Nike",
+    {
+     "st": "warn",
+     "t": [
+      "只有 ViewContent 带",
+      "ViewContent only"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "基本齐全",
+      "Near complete"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Google 同意模式（拒绝转为同意）；Microsoft 同意状态",
+      "Google consent mode (denied then granted); Microsoft consent state"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "未传",
+      "Not sent"
+     ]
+    },
+    {
+     "st": "na",
+     "t": [
+      "未见",
+      "None seen"
+     ]
+    }
+   ],
+   [
+    "State Farm",
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "4 个中 2 个",
+      "2 of 4"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Meta LDU 2/4",
+      "Meta LDU 2/4"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "未传",
+      "Not sent"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "Google 增强转化已开启（匿名页面上为空）",
+      "Google Enhanced Conversions switched on (empty on anonymous pages)"
+     ]
+    }
+   ],
+   [
+    "Ulta Beauty",
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "基本齐全",
+      "Near complete"
+     ]
+    },
+    {
+     "st": "bad",
+     "t": [
+      "无",
+      "None"
+     ]
+    },
+    {
+     "st": "ok",
+     "t": [
+      "Pinterest 退出类型字段",
+      "Pinterest opt-out type field"
+     ]
+    },
+    {
+     "st": "warn",
+     "t": [
+      "未传",
+      "Not sent"
+     ]
+    },
+    {
+     "st": "na",
+     "t": [
+      "未见",
+      "None seen"
+     ]
+    }
+   ]
+  ],
+  "notes": [
+   [
+    "去重 id：8 个站点中，TikTok 在 2 个站点上全部事件都带，4 个站点完全没有；Meta 在 6 个站点上基本齐全。Samsung、State Farm、Ulta 给了 Meta 去重 id，却没有给 TikTok。",
+    "Dedup id: of eight sites, TikTok has it on every event at two and on none at four; Meta has it near complete at six. Samsung, State Farm and Ulta give Meta a dedup id but not TikTok."
+   ],
+   [
+    "隐私信号：8 个站点的 TikTok 载荷都没有隐私字段，而每个站点至少有一家其他厂商收到了。Google 的同意参数在全部 15 个抓包站点上都有。 6 个站点开启 GPC 后，TikTok 收到 0 个事件，Meta 只有 Gymshark 上的 1 个；Meta 收到的 LDU 是对所有访客设置的。",
+    "Privacy signal: no TikTok payload carries a privacy field on any of the eight sites, while at least one other vendor gets one on every site. Google's consent parameters are present on all 15 captured sites. With GPC on at six sites TikTok receives no events and Meta a single one, on Gymshark; the LDU Meta receives is set for every visitor."
+   ],
+   [
+    "没有 TikTok 像素的 AT&T：Meta 的 3 个请求都带 LDU，并收到哈希的 external_id；Google 增强转化已开启。可见它对其他厂商的隐私和标识配置是成熟的。",
+    "AT&T, which has no TikTok pixel: all three Meta requests carry LDU and a hashed external_id, and Google Enhanced Conversions is switched on. Its privacy and identity setup for other vendors is mature."
+   ],
+   [
+    "用户标识：美国 IP 条件测试的 152 个 TikTok 事件里，只有 Fashion Nova 的 4 个带 external_id，与漏斗抓包一致。",
+    "Identifiers: of the 152 TikTok events in the US-IP condition tests only Fashion Nova's four carry an external_id, as in the funnel captures."
+   ],
+   [
+    "“未见”指匿名访问的页面上没有看到，不代表登录后也没有。",
+    "\"None seen\" refers to anonymous page views and says nothing about logged-in sessions."
+   ]
+  ]
+ },
+ "deep.tests": {
+  "clickid": {
+   "intro": [
+    "方法：8 个有像素的站点，iPhone 浏览器标识加 390 宽视口。落地网址带测试点击 id（ttclid=E.C.P.TESTCLICKID123）和 utm 参数，等待 60 秒后在站内再打开一个页面。统计两步里 TikTok 事件带测试点击 id 的数量，以及 _ttp 和 ttclid 两个 cookie 是否写入并保持。",
+    "Method: eight sites with the pixel, iPhone user agent and a 390-pixel viewport. The landing URL carries a test click id (ttclid=E.C.P.TESTCLICKID123) and utm parameters; after 60 seconds a second page on the site is opened. Counted: TikTok events carrying the test click id on both steps, and whether the _ttp and ttclid cookies are written and kept."
+   ],
+   "cols": [
+    [
+     "站点",
+     "Site"
+    ],
+    [
+     "落地页：带测试点击 id 的事件",
+     "Landing page: events with the test click id"
+    ],
+    [
+     "下一页：带测试点击 id 的事件",
+     "Next page: events with the test click id"
+    ],
+    [
+     "_ttp 和 ttclid cookie",
+     "_ttp and ttclid cookies"
+    ],
+    [
+     "说明",
+     "Notes"
+    ]
+   ],
+   "rows": [
+    [
+     "Sephora",
+     {
+      "st": "ok",
+      "t": [
+       "4 / 4",
+       "4 / 4"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "5 / 5",
+       "5 / 5"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "写入并保持",
+       "Written and kept"
+      ]
+     },
+     [
+      "第二页直接访问被站点拒绝（403），改为点击站内链接到达。品类页再次出现被映射成 Lead 的事件。",
+      "Direct navigation to the second page was refused (403), so it was reached by an in-page link. The category page again shows the event mapped to Lead."
+     ]
+    ],
+    [
+     "Crocs",
+     {
+      "st": "ok",
+      "t": [
+       "3 / 3",
+       "3 / 3"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "5 / 5",
+       "5 / 5"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "写入并保持",
+       "Written and kept"
+      ]
+     },
+     [
+      "商品页的 ViewContent 带点击 id。",
+      "ViewContent on the product page carries the click id."
+     ]
+    ],
+    [
+     "Gymshark",
+     {
+      "st": "warn",
+      "t": [
+       "同意前 0；点击 Accept 后 4 / 4",
+       "0 before consent; 4 / 4 after Accept"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "2 / 2",
+       "2 / 2"
+      ]
+     },
+     {
+      "st": "warn",
+      "t": [
+       "同意后才写入",
+       "Written only after consent"
+      ]
+     },
+     [
+      "同意后，落地网址里的点击 id 仍被读到。商品页 TikTok 只有 Pageview，Meta 有 ViewContent。",
+      "After consent the click id in the landing address is still picked up. On the product page TikTok gets Pageview only while Meta gets ViewContent."
+     ]
+    ],
+    [
+     "Fashion Nova",
+     {
+      "st": "warn",
+      "t": [
+       "0（约 50 秒内没有事件）",
+       "0 (no event within about 50 s)"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "4 / 4",
+       "4 / 4"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "落地页即写入",
+       "Written on landing"
+      ]
+     },
+     [
+      "落地页上 SDK 已加载并写入 cookie，但 TikTok 和 Meta 都没有发事件；下一页恢复。与漏斗抓包中见到的首屏偶发不发送一致。",
+      "On landing the SDK loaded and wrote the cookies, yet neither TikTok nor Meta sent an event; the next page recovered. Consistent with the occasional silent first load seen before."
+     ]
+    ],
+    [
+     "Samsung US",
+     {
+      "st": "warn",
+      "t": [
+       "同意前 0；点击 Accept 后 4 / 4",
+       "0 before consent; 4 / 4 after Accept"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "2 / 2",
+       "2 / 2"
+      ]
+     },
+     {
+      "st": "warn",
+      "t": [
+       "同意后才写入",
+       "Written only after consent"
+      ]
+     },
+     [
+      "商品页 TikTok 只有 Pageview。",
+      "On the product page TikTok gets Pageview only."
+     ]
+    ],
+    [
+     "Nike",
+     {
+      "st": "ok",
+      "t": [
+       "3 / 3",
+       "3 / 3"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "2 / 2",
+       "2 / 2"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "写入并保持",
+       "Written and kept"
+      ]
+     },
+     [
+      "商品页的 ViewContent 带点击 id。",
+      "ViewContent on the product page carries the click id."
+     ]
+    ],
+    [
+     "State Farm",
+     {
+      "st": "ok",
+      "t": [
+       "5 / 5",
+       "5 / 5"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "3 / 3",
+       "3 / 3"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "写入并保持",
+       "Written and kept"
+      ]
+     },
+     [
+      "两个页面都只有页面浏览类事件。",
+      "Page-view events only on both pages."
+     ]
+    ],
+    [
+     "Ulta Beauty",
+     {
+      "st": "ok",
+      "t": [
+       "4 / 4",
+       "4 / 4"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "2 / 2",
+       "2 / 2"
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "写入并保持",
+       "Written and kept"
+      ]
+     },
+     [
+      "两个页面都只有页面浏览类事件。",
+      "Page-view events only on both pages."
+     ]
+    ]
+   ],
+   "notes": [
+    [
+     "合计：落地页 27 / 27，下一页 25 / 25。两步之间 _ttp 的值在 8 个站点上都相同。没有带测试点击 id 的其他步骤里，带回调参数的事件是 0 个，说明读到的确实是这次测试的点击 id。",
+     "Totals: 27 of 27 on landing and 25 of 25 on the next page. The _ttp value is the same across the two steps on all eight sites. On steps without the test click id, no event carries a callback, so what was read is this test's click id."
+    ],
+    [
+     "含义：在移动端浏览器标识下，点击归因所需的参数没有在跳转中丢失。Gymshark 和 Samsung 的损失在同意之前，不在跳转。",
+     "Meaning: under a mobile user agent the parameters click attribution needs are not lost across the step. On Gymshark and Samsung the loss sits before consent, not in the step."
+    ]
+   ]
+  },
+  "optout": {
+   "intro": [
+    "方法：6 个站点，各取首页和一个深层页，三种条件各运行一次。对照：不开 GPC，不点任何按钮。GPC：请求带 Sec-GPC: 1，页面内 navigator.globalPrivacyControl 为 true，不点横幅。拒绝：点击同意横幅上的拒绝，横幅没有拒绝按钮时在页面的隐私选项里退出。每一步都核对了设置是否生效。",
+    "Method: six sites, the homepage and one deeper page each, three conditions run once each. Control: GPC off, no button clicked. GPC: requests carry Sec-GPC: 1 and navigator.globalPrivacyControl is true in the page; the banner is not touched. Reject: the reject button on the consent banner, or the on-page privacy choices where the banner has none. The settings were checked on every step."
+   ],
+   "cols": [
+    [
+     "站点",
+     "Site"
+    ],
+    [
+     "对照：不开 GPC、不点按钮",
+     "Control: GPC off, no click"
+    ],
+    [
+     "开启 GPC",
+     "GPC on"
+    ],
+    [
+     "点击拒绝或在页面上退出",
+     "Reject click or on-page opt-out"
+    ],
+    [
+     "解读",
+     "Reading"
+    ]
+   ],
+   "rows": [
+    [
+     "Sephora",
+     [
+      "TikTok 4 个事件；Meta、Google、Snap、Pinterest、Reddit、Microsoft 都加载",
+      "4 TikTok events; Meta, Google, Snap, Pinterest, Reddit and Microsoft all load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "首页没有任何广告厂商的请求。站点写入 3 个 GPC 相关 cookie。第二页被站点拒绝访问（403）。",
+       "No request to any ad vendor on the homepage. The site writes three GPC-related cookies. The second page was refused (403)."
+      ]
+     },
+     {
+      "st": "na",
+      "t": [
+       "未测：需要提交“请勿出售或共享”表单",
+       "Not tested: a Do Not Sell or Share form must be submitted"
+      ]
+     },
+     [
+      "GPC 生效。TikTok 和 Meta 同样收不到。",
+      "GPC is honoured. TikTok and Meta are cut alike."
+     ]
+    ],
+    [
+     "Crocs",
+     [
+      "TikTok 5 个事件；Meta、Google、Amazon、Snap、Pinterest、Reddit、Microsoft、TTD 都加载",
+      "5 TikTok events; Meta, Google, Amazon, Snap, Pinterest, Reddit, Microsoft and TTD all load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "两个页面都没有任何广告厂商的请求。",
+       "No request to any ad vendor on either page."
+      ]
+     },
+     {
+      "st": "na",
+      "t": [
+       "未测：横幅上的拒绝没有点成",
+       "Not tested: the banner's reject could not be clicked"
+      ]
+     },
+     [
+      "GPC 生效。TikTok 和 Meta 同样收不到。",
+      "GPC is honoured. TikTok and Meta are cut alike."
+     ]
+    ],
+    [
+     "State Farm",
+     [
+      "TikTok 5 个事件；Meta、Google、Amazon、Snap、TTD、Pinterest、Reddit 都加载",
+      "5 TikTok events; Meta, Google, Amazon, Snap, TTD, Pinterest and Reddit all load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "两个页面都没有任何广告厂商的请求，标签管理器也没有加载。站点写入 4 个隐私类别 cookie。",
+       "No request to any ad vendor on either page, and the tag manager does not load. The site writes four privacy-category cookies."
+      ]
+     },
+     {
+      "st": "na",
+      "t": [
+       "未测：需要在加州隐私权利申请页提交表单",
+       "Not tested: a form on the California privacy-rights page must be submitted"
+      ]
+     },
+     [
+      "GPC 生效。TikTok 和 Meta 同样收不到。",
+      "GPC is honoured. TikTok and Meta are cut alike."
+     ]
+    ],
+    [
+     "Ulta Beauty",
+     [
+      "TikTok 4 个事件；Meta、Google、TTD、Snap、Pinterest、Reddit、Criteo、Microsoft 都加载",
+      "4 TikTok events; Meta, Google, TTD, Snap, Pinterest, Reddit, Criteo and Microsoft all load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "两个页面都没有 TikTok、Meta、Snap、Pinterest、TTD、Criteo 的请求。只剩一个 Google Ads 再营销标签（4 到 6 个请求，对照为 81 个）。",
+       "No request to TikTok, Meta, Snap, Pinterest, TTD or Criteo on either page. One Google Ads remarketing tag remains (4 to 6 requests against 81 in the control)."
+      ]
+     },
+     {
+      "st": "bad",
+      "t": [
+       "在“Your Privacy Choices”里选择“Reject Non-Functional”并确认。同意管理平台记录了 2 份回执，各含 2 项退出。87 秒后打开下一页：TikTok（Pageview、Metadata）、Meta（PageView，不带 LDU）、Snap、Pinterest、TTD、Criteo、Google 仍照常加载。",
+       "Chose Reject Non-Functional under Your Privacy Choices and confirmed. The consent platform recorded two receipts with two opt-outs each. The next page, opened 87 s later, still loaded TikTok (Pageview, Metadata), Meta (PageView, no LDU), Snap, Pinterest, TTD, Criteo and Google as usual."
+      ]
+     },
+     [
+      "浏览器信号生效，页面上的退出选择没有生效。单次测试，需要重复并请客户团队核实。",
+      "The browser signal works; the on-page opt-out did not. A single test, to be repeated and checked with the account team."
+     ]
+    ],
+    [
+     "Gymshark",
+     [
+      "TikTok 0（同意前本来就不加载）；Meta 脚本已加载，未发事件",
+      "TikTok 0 (not loaded before consent anyway); Meta's script loads, no event sent"
+     ],
+     {
+      "st": "warn",
+      "t": [
+       "TikTok 两个页面都是 0。横幅未作答时，商品页 Meta 发了 ViewContent，不带 LDU。",
+       "TikTok zero on both pages. With the banner unanswered, Meta sent ViewContent on the product page, without LDU."
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "点击“只接受必要 cookie”后：当页和下一页 TikTok 0 个请求，Meta 0 个事件。",
+       "After Accept only essential cookies: zero TikTok requests and zero Meta events on that page and the next."
+      ]
+     },
+     [
+      "拒绝生效。Meta 在同意前发事件是这个站点原有的行为，不是 GPC 造成的。",
+      "Reject works. Meta firing before consent is this site's existing behaviour, not an effect of GPC."
+     ]
+    ],
+    [
+     "Samsung US",
+     [
+      "TikTok 0，Meta 0（同意前都不加载）",
+      "TikTok 0, Meta 0 (neither loads before consent)"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "TikTok 0，Meta 0。站点写入“已识别 GPC”的 cookie。",
+       "TikTok 0, Meta 0. The site writes a GPC-honoured cookie."
+      ]
+     },
+     {
+      "st": "ok",
+      "t": [
+       "选择只保留必要 cookie 后：当页和下一页 TikTok 0 个请求，Meta 0 个事件。",
+       "After choosing required cookies only: zero TikTok requests and zero Meta events on that page and the next."
+      ]
+     },
+     [
+      "拒绝和 GPC 都生效。",
+      "Reject and GPC both work."
+     ]
+    ]
+   ],
+   "notes": [
+    [
+     "对照说明这是站点对 GPC 的响应：同一页面不开 GPC、不点任何按钮时，Sephora、Crocs、State Farm、Ulta 分别发了 4、5、5、4 个 TikTok 事件；开启 GPC 后连请求都没有发起。Sephora、State Farm、Samsung 还写入了各自的 GPC 或隐私类别 cookie。",
+     "The control shows this is the sites' response to GPC: on the same page with GPC off and no button clicked, Sephora, Crocs, State Farm and Ulta sent 4, 5, 5 and 4 TikTok events; with GPC on no request was even attempted. Sephora, State Farm and Samsung also wrote their own GPC or privacy-category cookies."
+    ],
+    [
+     "12 次开启 GPC 的加载中 11 次页面正常打开，TikTok 的请求都是 0。Meta 只有 Gymshark 商品页上的 1 个事件。",
+     "Of 12 loads with GPC on, 11 opened normally, and TikTok requests are zero in all of them. Meta has a single event, on Gymshark's product page."
+    ],
+    [
+     "对 TikTok 的含义：开启退出信号的访客在这些站点上对 TikTok 完全不可见，对 Meta 也一样。这部分访客目前约占美国用户的 6%，加州约 9%；2027 年起浏览器必须提供这个设置，比例会上升。损失是两家共同的，不是 TikTok 的劣势。",
+     "What it means for TikTok: visitors with an opt-out signal are completely invisible to TikTok on these sites, and equally to Meta. They are about 6% of US users today and about 9% in California; from 2027 browsers must offer the setting, so the share will rise. The loss is shared, not a TikTok disadvantage."
+    ],
+    [
+     "Meta 的 LDU 标记：条件测试中 Sephora 6 个事件全部带，Samsung 40 个全部带，State Farm 20 个中 10 个带，其余站点为 0。标记里的国家和州都填 0，也就是对所有访客统一设置，由 Meta 按位置判断。它不是“退出用户走的通道”。",
+     "Meta's LDU flag: in the condition tests all 6 events on Sephora carry it, all 40 on Samsung, 10 of 20 on State Farm, and none elsewhere. Country and state in the flag are both 0, meaning it is set for every visitor and Meta decides by location. It is not a path that opted-out users' events travel."
+    ],
+    [
+     "Ulta 的结果需要谨慎对待。它是一次测试；“Reject Non-Functional”是否等同于退出出售和共享，取决于站点的定义；选择也可能要过一段时间才生效。这里只记录观察到的事实，不做法律判断。",
+     "The Ulta result needs care. It is one test; whether Reject Non-Functional equals an opt-out of sale and sharing depends on the site's own definitions; and the choice may take time to apply. Only the observation is recorded here, with no legal judgement."
+    ],
+    [
+     "没有在服务端通道里看到带 TikTok 字段的数据：Gymshark 和 Samsung 拒绝之后，发往客户数据平台的请求里没有 TikTok 相关内容。浏览器看不到平台之后的转发。",
+     "Nothing with TikTok fields was seen on the server path: after reject on Gymshark and Samsung, requests to the customer data platforms contain nothing TikTok-related. What those platforms forward is not visible from the browser."
+    ]
+   ]
+  },
+  "samepage": {
+   "intro": [
+    "方法：比较同一次页面加载里 TikTok 和 Meta 各自收到的站点事件。Nike、State Farm、Ulta、Samsung 各做 3 次全新会话（每次重启浏览器，打开首页和一个深层页），其余站点的行来自移动端测试的第二个页面。",
+    "Method: compare the site events TikTok and Meta each receive in the same page load. Nike, State Farm, Ulta and Samsung each ran three fresh sessions (browser restarted each time, homepage and one deeper page); rows for the other sites come from the second page of the mobile test."
+   ],
+   "cols": [
+    [
+     "站点",
+     "Site"
+    ],
+    [
+     "第二个页面",
+     "Second page"
+    ],
+    [
+     "TikTok 收到的站点事件",
+     "Site events TikTok received"
+    ],
+    [
+     "Meta 收到的事件",
+     "Events Meta received"
+    ],
+    [
+     "重复次数",
+     "Repeats"
+    ],
+    [
+     "解读",
+     "Reading"
+    ]
+   ],
+   "rows": [
+    [
+     "Samsung US",
+     [
+      "商品页",
+      "Product page"
+     ],
+     "Pageview",
+     "PageView, ViewContent, Lead",
+     [
+      "3 次一致，另有移动端 1 次",
+      "3 identical, plus 1 mobile"
+     ],
+     {
+      "st": "bad",
+      "t": [
+       "TikTok 少于 Meta",
+       "TikTok gets less than Meta"
+      ]
+     }
+    ],
+    [
+     "Gymshark",
+     [
+      "商品页",
+      "Product page"
+     ],
+     "Pageview",
+     "PageView, ViewContent",
+     [
+      "移动端 1 次",
+      "1 mobile load"
+     ],
+     {
+      "st": "bad",
+      "t": [
+       "TikTok 少于 Meta；与漏斗抓包中测到的同意时序丢失表现一致",
+       "TikTok gets less than Meta; consistent with the consent-timing loss measured in the funnel captures"
+      ]
+     }
+    ],
+    [
+     "Sephora",
+     [
+      "品类页",
+      "Category page"
+     ],
+     "Pageview, Lead",
+     "PageView, ViewCategory, SubscribedButtonClick",
+     [
+      "移动端 1 次",
+      "1 mobile load"
+     ],
+     {
+      "st": "warn",
+      "t": [
+       "品类浏览被映射成 Lead",
+       "Category view mapped to Lead"
+      ]
+     }
+    ],
+    [
+     "Nike",
+     [
+      "商品页",
+      "Product page"
+     ],
+     "Pageview, ViewContent",
+     "PageView, ViewContent",
+     [
+      "3 次一致",
+      "3 identical"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "持平",
+       "Level"
+      ]
+     }
+    ],
+    [
+     "Crocs",
+     [
+      "商品页",
+      "Product page"
+     ],
+     "Pageview, ViewContent, Download",
+     "PageView, ViewContent, Quality Site Visit",
+     [
+      "移动端 1 次",
+      "1 mobile load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "持平",
+       "Level"
+      ]
+     }
+    ],
+    [
+     "Fashion Nova",
+     [
+      "商品页",
+      "Product page"
+     ],
+     "Pageview, ViewContent",
+     "PageView, ViewContent",
+     [
+      "移动端 1 次",
+      "1 mobile load"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "持平",
+       "Level"
+      ]
+     }
+    ],
+    [
+     "State Farm",
+     [
+      "车险页（没有开始报价）",
+      "Auto-insurance page (no quote started)"
+     ],
+     "Pageview",
+     "PageView",
+     [
+      "3 次一致",
+      "3 identical"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "持平：两家都只有页面浏览",
+       "Level: page views only for both"
+      ]
+     }
+    ],
+    [
+     "Ulta Beauty",
+     [
+      "品类页（商品页未测）",
+      "Category page (product page not tested)"
+     ],
+     "Pageview",
+     "PageView",
+     [
+      "3 次一致",
+      "3 identical"
+     ],
+     {
+      "st": "ok",
+      "t": [
+       "持平：两家都只有页面浏览",
+       "Level: page views only for both"
+      ]
+     }
+    ]
+   ],
+   "notes": [
+    [
+     "表中不含 SDK 自动发送的事件（落地页浏览、互动会话、页面结构化数据、点击）。Nike、State Farm、Ulta、Samsung 各做了 3 次全新会话，首页和第二页的事件列表 3 次完全相同。",
+     "The table excludes events the SDK sends by itself (LandingPageView, EngagedSession, Metadata, Click). Nike, State Farm, Ulta and Samsung each ran three fresh sessions, and the event lists on the homepage and the second page are identical all three times."
+    ],
+    [
+     "TikTok 特有的事件缺口在 Samsung 和 Gymshark 的商品页。State Farm 和 Ulta 在测到的页面上与 Meta 持平，它们是否有更深的差距要看报价流程和商品页。",
+     "The TikTok-specific event gap is on Samsung's and Gymshark's product pages. On the pages tested State Farm and Ulta are level with Meta; whether a deeper gap exists depends on the quote flow and product pages."
+    ]
+   ]
+  },
+  "timing": {
+   "intro": [
+    "TikTok 和 Meta 首个事件的时间（条件测试）",
+    "Time to the first TikTok and Meta event (condition tests)"
+   ],
+   "items": [
+    [
+     "口径与结果：没有开启 GPC、两家都发了事件的 38 次整页加载中，从抓包开始到首个事件的中位时间，TikTok 为 41.8 秒，Meta 为 39.9 秒。两家都很晚，原因是数据中心网络和代理，不代表真实用户。",
+     "Definition and result: across 38 full page loads without GPC in which both vendors sent events, the median time from the start of the capture to the first event is 41.8 seconds for TikTok and 39.9 seconds for Meta. Both are late because of the data-centre network and proxy, and neither is representative of real users."
+    ],
+    [
+     "TikTok 比 Meta 晚 3 秒以上的有 13 次，分布在 Crocs、Nike、Ulta、State Farm、Gymshark，最多 15.3 秒（Crocs 商品页）；Meta 比 TikTok 晚 3 秒以上的是 0 次。值得在真实网络下复核的是这段额外滞后，它会让短停留访问的事件少于 Meta。",
+     "TikTok is 3 seconds or more behind Meta in 13 loads, on Crocs, Nike, Ulta, State Farm and Gymshark, by 15.3 seconds at most (a Crocs product page); Meta is never 3 seconds or more behind TikTok. This extra lag is what is worth rechecking on a real network, because it would lose events from short visits that Meta still gets."
+    ]
+   ]
+  }
+ }
+}

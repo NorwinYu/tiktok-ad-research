@@ -1,0 +1,45 @@
+HAR: /Users/binghong/tiktok-ad-research/toolkit/out-r3/nike/r3-rep3-2-deep.har  entries=326  landing=https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001  landing_has_ttclid=True
+TikTok hosts contacted: ['analytics.tiktok.com']
+TikTok SDK requests: [('/i18n/pixel/events.js', 200), ('i18n/pixel/static/main.MWRmN2RiOGY1MQ.js', 200), ('/i18n/pixel/static/identify_acc0a459.js', 200)]
+
+time         vendor     event                        account                 st event_id                   user_keys / params
+15:43:04.151 google_ads page_view                    DC-4171764             200 None                        | 
+15:43:07.106 google_ads page_view                    None                   200 None                        | 
+15:43:07.119 ga4        page_view                    G-QTVTHYLBQS           200 None                        | 
+15:43:07.124 ga4        view_item                    G-QTVTHYLBQS           200 None                        | 
+15:43:07.126 ga4        misc_payload_emea            G-QTVTHYLBQS           200 None                        | 
+15:43:07.128 ga4        misc_payload_apac            G-QTVTHYLBQS           200 None                        | 
+15:43:07.130 ga4        misc_payload_na              G-QTVTHYLBQS           200 None                        | 
+15:43:07.132 ga4        misc_payload_global          G-QTVTHYLBQS           200 None                        | 
+15:43:07.163 pinterest  None                         2616816324064          200 None                       ["gtm_version", "np", "pin_unauth"] | 
+15:43:07.165 pinterest  pagevisit                    2616816324064          200 ca23600d-9ea7-447b-a4fc-49…  | {"event_id": "ca23600d-9ea7-447b-a4fc-49fc2f526fde", "np": "gtm", "gtm_version": "legacy", "line_items": [{"pr…
+15:43:07.166 snap       PAGE_VIEW                    33a360ef-51f9-46b3-93f… 200 ca23600d-9ea7-447b-a4fc-49… ["u_c1", "u_hem", "u_sclid", "u_scsid"] | {"e_tid": "", "e_ni": "1", "e_pr": "0", "e_iids": "1015989094", "e_cur": "USD", "e_ic": "FOOTWEAR"}
+15:43:07.177 meta       ViewContent                  753367016113185        200 ca23600d-9ea7-447b-a4fc-49…  | {"cd[currency]": "usd", "cd[content_ids]": "[\"1015989094\"]", "cd[content_type]": "product", "cd[value]": "22…
+15:43:07.177 meta       PageView                     753367016113185        200 ca23600d-9ea7-447b-a4fc-49…  | 
+15:43:07.185 pinterest  init                         2616816324064          200 None                       ["gtm_version", "np", "pin_unauth"] | 
+15:43:07.189 microsoft  consent                      175017889              204 None                        | 
+15:43:07.191 microsoft  pageLoad                     175017889              204 None                        | 
+15:43:07.191 microsoft  custom                       175017889              204 None                        | {"pagetype": "product", "prodid": "HV0823"}
+15:43:07.629 floodlight None/None                    None                     0 None                        | 
+15:43:07.629 google_ads remarketing                  947143981              200 None                        | 
+15:43:07.630 google_ads remarketing                  1019013699             200 None                        | {"label": "jwGxCMWNm1sQw9Tz5QM", "data": "ecomm_prodid=1015989094;ecomm_totalvalue=220"}
+15:43:10.368 snap       None                         None                   200 None                       ["u_scsid"] | 
+15:43:10.707 reddit     None                         None                   200 None                        | 
+15:43:10.709 reddit     ViewContent                  t2_1rfhkf4r            200 951a6d3df253b553877f26d924…  | {"m.products": "[{\"id\":\"1015989094\",\"name\":\"WMNS AIR JORDAN 4 RETRO\",\"category\":\"FOOTWEAR\"}]", "m.…
+15:43:10.754 tiktok     Pageview                     CCUOCJ3C77UDPV42FEH0   200                            ["anonymous_id"] | 
+15:43:10.755 tiktok     ViewContent                  CCUOCJ3C77UDPV42FEH0   200 ca23600d-9ea7-447b-a4fc-49… ["anonymous_id"] | {"content_id": "1015989094", "content_merch_id": "f7ec53fb-5460-52f4-a9c3-25016a45f49d", "content_type": "prod…
+(repeat requests with the same vendor/event/account/event_id are collapsed; status 0 = no response recorded, e.g. blocked, aborted or a beacon)
+
+Requests per vendor: {'google_ads': 6, 'amazon_ads': 5, 'ttd': 6, 'ga4': 7, 'pinterest': 4, 'snap': 2, 'meta': 2, 'microsoft': 3, 'floodlight': 1, 'reddit': 2, 'tiktok': 2}
+
+TikTok events: 2
+  Pageview               pixel=CCUOCJ3C77UDPV42FEH0 event_id= click_id=no user_keys=['anonymous_id']
+     FLAG: no event_id
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "Pageview", "event_id": "", "message_id": "messageId-1798040590754-9113401953815-CCUOCJ3C77UDPV42FEH0", "is_onsite": false, "timestamp": "2026-12-23T15:43:10.754Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHS2959ZWAVZJ02DXN4F5NB_.tt.1.1798040528041"}, "pixel": {"code": "CCUOCJ3C77UDPV42FEH0", "runtime": "1"}, "page": {"url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "644c188a-fee7-11f1-9adc-0200172949bd::2ebrzSnkDICh96JREfkZ-CCUOCJ3C77UDPV42FEH0", "pageview_id": "644c188a-fee7-11f1-9adc-0200172949bd-CEDmp.1.0::8e29a3f2-fee7-11f1-838d-ee614fce541e-CCUOCJ3C77UDPV42FEH0", "variation_id": "default", "csid": "1798040528042::GqpZu2YBHagwpn-YQS63", "page_csid": "1798040528042::yzoKcaKrsySKy--i2cPr", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"ppf": [{"id": 7, "d": 6800, "f": [{"id": 19, "d": 0}, {"id": 1, "d": 200}, {"id": 19, "d": 0}, {"id": 2, "d": 1900}, {"id": 18, "d": 0}, {"id": 15, "d": 900}, {"id": 6, "d": 100}, {"id": 8, "d": 0}, {"id": 9, "d": 0}, {"id": 11, "d": 0}, {"id": 4, "d": 1500}, {"id": 23, "d": 500}, {"id": 22, "d": 1500}, {"id": 3, "d": 3100}, {"id": 19, "d": 0}, {"id": 16, "d": 0}, {"id": 17, "d": 100}]}], "vids": "76936273,77502531,77537398"}, "properties": {}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+  ViewContent            pixel=CCUOCJ3C77UDPV42FEH0 event_id=ca23600d-9ea7-447b-a4fc-49fc2f526fde click_id=no user_keys=['anonymous_id']
+     FLAG: no advanced-matching identifiers
+     FLAG: ttclid not attached
+     RAW: {"event": "ViewContent", "event_id": "ca23600d-9ea7-447b-a4fc-49fc2f526fde", "message_id": "messageId-1798040590755-6704965177897-CCUOCJ3C77UDPV42FEH0", "is_onsite": false, "timestamp": "2026-12-23T15:43:10.755Z", "context": {"ad": {"sdk_env": "external", "jsb_status": 2}, "device": {"platform": "pc"}, "user": {"anonymous_id": "01MAHS2959ZWAVZJ02DXN4F5NB_.tt.1.1798040528041"}, "pixel": {"code": "CCUOCJ3C77UDPV42FEH0", "runtime": "1"}, "page": {"url": "https://www.nike.com/t/air-jordan-4-retro-pink-thunder-womens-shoes-fb96Wvxt/HV0823-001", "referrer": "", "load_progress": "1"}, "library": {"name": "pixel.js", "version": "2.2.1"}, "session_id": "644c188a-fee7-11f1-9adc-0200172949bd::2ebrzSnkDICh96JREfkZ-CCUOCJ3C77UDPV42FEH0", "pageview_id": "644c188a-fee7-11f1-9adc-0200172949bd-CEDmp.1.0::8e29a3f2-fee7-11f1-838d-ee614fce541e-CCUOCJ3C77UDPV42FEH0", "variation_id": "default", "csid": "1798040528042::GqpZu2YBHagwpn-YQS63", "page_csid": "1798040528042::yzoKcaKrsySKy--i2cPr", "csct": 1, "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"}, "_inspection": {"ppf": [{"id": 6, "d": 1200}], "vids": "76936273,77502531,77537398"}, "properties": {"content_id": "1015989094", "content_merch_id": "f7ec53fb-5460-52f4-a9c3-25016a45f49d", "content_type": "product", "content_name": "WMNS AIR JORDAN 4 RETRO", "quantity": 1, "currency": "USD", "value": 220}, "signal_diagnostic_labels": {"raw_email": {"label": "missing"}, "raw_auto_email": {"label": "missing"}, "raw_phone": {"label": "missing"}, "raw_auto_phone": {"label": "missing"}, "hashed_email": {"label": "missing"}, "hashed_phone": {"label": "missing"}, "raw_eb_email": {"label": "missing"}, "raw_eb_phone": {"label": "missing"}, "hashed_eb_email": {"label": "missing"}, "hashed_eb_phone": {"label": "missing"}}}
+wrote /Users/binghong/tiktok-ad-research/toolkit/out-r3/nike/r3-rep3-2-deep.events.json

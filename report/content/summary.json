@@ -1,0 +1,198 @@
+{
+ "bottomline": [
+  "结论：在样本站点中，TikTok 像素的覆盖率低于 Meta 和 Google。已安装像素的站点多数还有服务端通道，所以问题主要不在事件缺失，而在三处：标识参数的值有误、两条通道之间无法去重、隐私标记只配给了 Meta 而没有配给 TikTok。美国 IP 条件测试显示，访客的退出信号生效后两家同样收不到事件，所以这一项是合规上的差距，不是信号上的差距。头部广告主里，没有网页像素的多数是以应用、品牌或自有闭环为主的广告主；真正的缺口是 5 个可能投网页转化的账户，以金融和电信为主。 TikTok 的产品能力基本齐全，要补的是值的有效性校验、合作伙伴模板里缺少的隐私设置项和采用率。",
+  "Bottom line: across the sampled sites the TikTok pixel is less widely deployed than Meta and Google. Most sites that have it also have a server path, so the problem is less about missing events than about three things: wrong identifier values, no deduplication between the two paths, and privacy flags configured for Meta but not for TikTok. The US-IP condition tests show that once a visitor's opt-out signal is honoured neither platform receives events, so this last item is a compliance gap, not a signal gap. Among top spenders, most of those without a web pixel are app-first, brand-led or closed-loop; the real gap is five accounts likely to optimise to web conversions, mainly in finance and telecom. TikTok's product toolset is largely complete; what needs work is validity checking, the privacy settings missing from partner templates, and adoption."
+ ],
+ "findings": [
+  {
+   "t": [
+    "TikTok 像素覆盖率低于 Meta 和 Google",
+    "TikTok pixel coverage trails Meta and Google"
+   ],
+   "d": [
+    "24 个完整扫描的站点中，9 个有 TikTok 像素（38%），Meta 13 个（54%），Google 15 个（62%）。有 TikTok 的站点全部同时有 Meta；另有 4 个站点有 Meta 而没有 TikTok（AT&T、Verizon、Liberty Mutual、Uber）。 全网口径也是同一方向：HTTP Archive 在 2026 年 9 月抓取的 1547 万个首页中，TikTok 像素占 1.65%，Meta 像素是它的 9.4 倍。Adobe 在我们的抓包中未见像素，但 19% 的第三方扫描见到了。",
+    "Of 24 sites with a complete scan, 9 load the TikTok pixel (38%), 13 load Meta (54%) and 15 load Google (62%). Every site with TikTok also runs Meta; four run Meta without TikTok (AT&T, Verizon, Liberty Mutual, Uber). Web-wide data points the same way: of 15.47 million homepages crawled by HTTP Archive in September 2026, 1.65% load the TikTok pixel and Meta's pixel is on 9.4 times as many. Adobe showed no pixel in our capture, but 19% of third-party scans did."
+   ],
+   "ev": [
+    "N",
+    "C"
+   ]
+  },
+  {
+   "t": [
+    "头部广告主的像素缺口集中在 5 个账户，不是普遍现象",
+    "The pixel gap among top spenders is concentrated in five accounts, not general"
+   ],
+   "d": [
+    "AdCurrent 估算的美国前 25 大 TikTok 广告主中扫描了 22 个。按可能的主要投放目标分组后，12 个可能以网页转化为目标，其中 6 个见到像素（我们抓到 Ulta、State Farm、Samsung；第三方扫描另见 Adobe、Disney+、DoorDash），5 个没有（Liberty Mutual、AT&T、Verizon、Capital One、Lego），Allstate 未知。其余 10 个以应用、品牌曝光或自有闭环为主，没有网页像素是合理的。Liberty Mutual、AT&T、Verizon 的证据最强：它们装了 5 到 10 家其他广告厂商的标签，包括 Meta，唯独没有 TikTok。AT&T 的自有采集端点里有 ttclid 和 _ttp 字段，但本次都是空的。分组是推断，浏览器也看不到 Events API，所以这 5 个账户是测量缺口、纯服务端接入，还是出于合规的有意回避，需要客户团队确认。过去一年的公开扫描中，Walmart（205 次）、Target（161 次）、Verizon（155 次）、Capital One（146 次）都是 0 次。",
+    "Twenty-two of AdCurrent's modeled top 25 US TikTok advertisers were scanned. Grouped by likely main campaign objective, 12 probably optimise to web conversions; 6 of them show the pixel (Ulta, State Farm and Samsung in our captures; Adobe, Disney+ and DoorDash in third-party scans), 5 do not (Liberty Mutual, AT&T, Verizon, Capital One, Lego) and Allstate is unknown. The other 10 are app-first, brand-led or closed-loop, where no web pixel is to be expected. The evidence is strongest for Liberty Mutual, AT&T and Verizon, which run 5 to 10 other ad vendors, Meta included, but not TikTok. AT&T's first-party collection endpoint has ttclid and _ttp fields, both empty in this capture. The grouping is an inference and the browser cannot see the Events API, so account teams need to confirm whether these five are a measurement gap, a server-only setup or deliberate avoidance for compliance reasons. In public scans from the last year, Walmart (205 scans), Target (161), Verizon (155) and Capital One (146) all show zero."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "T",
+    "I"
+   ]
+  },
+  {
+   "t": [
+    "用户标识是最薄弱的环节",
+    "Identifiers are the weakest part"
+   ],
+   "d": [
+    "5 个深度分析站点中 3 个向 TikTok 传了错误或空的标识：Sephora 传空字符串的哈希，Gymshark 传占位邮箱和未哈希的 _ga，Crocs 传空对象而同页的 Meta 和 Reddit 拿到了 external_id。8 个有像素的站点里，只有 Fashion Nova 给匿名访客传了自有的访客 id 作为 external_id。 TikTok 的 SDK 在载荷里给每个标识打了诊断标签，Gymshark 的占位邮箱被标为有效。",
+    "Three of five deep-dive sites send wrong or empty identifiers to TikTok: Sephora sends the hash of an empty string, Gymshark a placeholder email and an unhashed _ga, Crocs an empty object while Meta and Reddit get an external_id on the same page. Of eight sites with the pixel, only Fashion Nova sends its own visitor id as external_id for anonymous visitors. TikTok's SDK labels every identifier in the payload, and it labels Gymshark's placeholder email as valid."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ]
+  },
+  {
+   "t": [
+    "事件在同意时序和结账域上丢失",
+    "Events are lost to consent timing and checkout domains"
+   ],
+   "d": [
+    "Gymshark 在同意后整页加载商品页时仍会丢 ViewContent（美国 3 次丢 1 次，本地 3 次丢 3 次），而 Meta 不受影响。Gymshark 和 Fashion Nova 的 Shopify 结账页上没有 TikTok 像素；Gymshark 的 Meta InitiateCheckout 正常触发。两站都有服务端通道，这些事件可能在服务端补发，见第 6 条。 条件测试中 Gymshark 又出现一次：移动端浏览器标识下整页加载商品页，TikTok 只有 Pageview，Meta 有 ViewContent。",
+    "Gymshark still loses ViewContent on full-load product pages after consent (1 of 3 from the US, 3 of 3 locally) while Meta is unaffected. Neither Gymshark's nor Fashion Nova's Shopify checkout page has the TikTok pixel; on Gymshark, Meta's InitiateCheckout fires normally. Both sites have a server path that may send these events, see finding 6. The condition tests show it once more on Gymshark: on a full load of a product page under a mobile user agent TikTok gets Pageview only while Meta gets ViewContent."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ]
+  },
+  {
+   "t": [
+    "同一页面上 TikTok 的事件少于 Meta",
+    "TikTok gets fewer events than Meta on the same pages"
+   ],
+   "d": [
+    "Sephora 的搜索页和购物车页只给 TikTok 发 Pageview，Meta 有 Search 和 ViewCart；品类页事件被映射成 Lead，金额为 0。Samsung 商品页浏览器端只有 Pageview，Meta 有 ViewContent。Crocs 是正面例子：13 个事件映射，为同容器内最多。 条件测试（Nike、State Farm、Ulta、Samsung 各 3 次全新会话，结果一致）：Samsung 商品页 TikTok 只有 Pageview，Meta 有 Lead 和 ViewContent；Nike 商品页两家持平；State Farm 车险页和 Ulta 品类页两家都只有页面浏览。",
+    "Sephora's search and basket pages send only Pageview to TikTok while Meta gets Search and ViewCart; its category event is mapped to Lead with zero value. Samsung's product page sends only Pageview in the browser while Meta gets ViewContent. Crocs is the positive case, with 13 event mappings, the most of any vendor in its container. The condition tests (three fresh sessions each on Nike, State Farm, Ulta and Samsung, identical every time): on Samsung's product page TikTok gets Pageview only while Meta gets Lead and ViewContent; Nike's product page is level; on State Farm's auto page and Ulta's category page both get page views only."
+   ],
+   "ev": [
+    "N",
+    "C",
+    "F"
+   ]
+  },
+  {
+   "t": [
+    "5 个深度站点中 4 个有服务端通道，浏览器端的缺口不等于信号缺失",
+    "Four of five deep-dive sites have a server path, so a browser gap is not proof of a missing signal"
+   ],
+   "d": [
+    "Gymshark 经 mParticle 发送的每个事件都带 TikTok 专用标记；Fashion Nova 的 EdgeTag 端点与像素共用 event_id；Crocs 的数据层带有 Tealium TikTok 连接器使用的 event_id 字段；Samsung 把 ttclid 和 _ttp 送进 Tealium。在这些站点上，主要风险从事件缺失转为去重和服务端事件的匹配：Gymshark 浏览器端 event_id 为空，服务端批次里没有用户标识。",
+    "Every event Gymshark sends through mParticle carries TikTok-specific flags; Fashion Nova's EdgeTag endpoint shares event_id with the pixel; Crocs's data layer carries the event-id fields used by Tealium's TikTok connector; Samsung passes ttclid and _ttp into Tealium. On these sites the main risk moves from missing events to deduplication and matching of server events: Gymshark's browser event_id is empty and its server batches carry no user identity."
+   ],
+   "ev": [
+    "N",
+    "F",
+    "I"
+   ]
+  },
+  {
+   "t": [
+    "退出信号生效后，TikTok 和 Meta 同样收不到事件",
+    "Once an opt-out signal is honoured, TikTok and Meta are cut off alike"
+   ],
+   "d": [
+    "美国 IP 条件测试在 6 个站点上开启了全球隐私控制（GPC）：12 次加载中 11 次页面正常打开，TikTok 的请求都是 0。Sephora、Crocs、State Farm、Ulta 平时不点同意就加载像素，开启 GPC 后 TikTok、Meta、Snap、Pinterest 等广告标签都不再加载（Ulta 只剩一个 Google Ads 再营销标签）。Gymshark 和 Samsung 点击拒绝后，TikTok 和 Meta 也都是 0。所以退出的访客对两家同样不可见。Meta 在 Sephora、Samsung、State Farm 收到的有限数据使用（LDU）标记是对所有访客设置的，不是退出用户走的通道；8 个站点的 TikTok 载荷没有任何隐私字段。两个例外：Ulta 在页面的隐私选项里退出并确认后，下一页仍加载了 TikTok、Meta 等标签（单次测试）；Gymshark 在横幅未作答时给 Meta 发了 ViewContent，TikTok 为 0。另外，TikTok 的自动点击采集把 Ulta、Sephora、State Farm 上退出按钮的文字上报给了 TikTok。加州监管机构在 2026 年 11 月明确，退出请求也必须阻止服务端传输；2027 年起浏览器必须提供退出信号的设置。",
+    "The US-IP condition tests switched on Global Privacy Control (GPC) on six sites: 11 of 12 loads opened normally and TikTok requests are zero in all of them. Sephora, Crocs, State Farm and Ulta normally load the pixel without a consent click; with GPC on, TikTok, Meta, Snap, Pinterest and other ad tags no longer load (on Ulta one Google Ads remarketing tag remains). After a reject click on Gymshark and Samsung, TikTok and Meta are both at zero. Opted-out visitors are therefore equally invisible to both. The Limited Data Use (LDU) flag Meta receives on Sephora, Samsung and State Farm is set for every visitor and is not a path for opted-out users; TikTok payloads on the eight sites carry no privacy field. Two exceptions: on Ulta, after opting out and confirming in the on-page privacy choices, the next page still loaded TikTok, Meta and other tags (single test); on Gymshark, with the banner unanswered, Meta received ViewContent while TikTok received nothing. In addition, TikTok's automatic click capture reported the text of the opt-out buttons on Ulta, Sephora and State Farm. In November 2026 California's regulator made clear that an opt-out must also stop server-side transfers, and from 2027 browsers must offer an opt-out signal setting."
+   ],
+   "ev": [
+    "N",
+    "F",
+    "T"
+   ]
+  },
+  {
+   "t": [
+    "像素自动采集的范围比多数广告主以为的大",
+    "The pixel collects more automatically than most advertisers assume"
+   ],
+   "d": [
+    "8 个站点的像素都自动发送落地页浏览和互动会话事件；6 个站点上报页面的结构化数据；Sephora 和 Gymshark 的点击事件带元素文字和路径；在 Crocs 上 SDK 读取了站点的 GTM 数据层。Meta 也有自动采集，读取数据层是 TikTok 特有的。Disconnect 和 BBC 在 2026 年 2 月就此做了报道。对受监管行业的广告主，这是一个具体的顾虑。",
+    "On all eight sites the pixel sends landing-page-view and engaged-session events automatically; on six it reports the page's structured data; click events on Sephora and Gymshark carry element text and path; on Crocs the SDK read the site's GTM data layer. Meta collects automatically too, but reading the data layer is specific to TikTok. Disconnect and the BBC reported on it in February 2026. For regulated-sector advertisers this is a concrete concern."
+   ],
+   "ev": [
+    "N",
+    "T"
+   ]
+  },
+  {
+   "t": [
+    "TikTok 的工具基本齐全，差距在有效性校验、默认值和采用率",
+    "TikTok's toolset is largely complete; the gaps are validity checks, defaults and adoption"
+   ],
+   "d": [
+    "TikTok 已有事件匹配质量评分、诊断页、Events API 网关、像素同意模式、LDU 和互动会话优化目标。对照 Meta 和 Google，差距有三处：评分衡量字段覆盖率，不判断值是否有效；服务端方案需要自行托管，而 Meta 已有免托管方案；隐私设置在合作伙伴模板里不是默认项，8 个站点没有一个启用，Meta 的 LDU 却在其中 3 个站点上生效。",
+    "TikTok already has an Event Match Quality score, a diagnostics page, an Events API Gateway, a pixel consent mode, LDU and an Engaged Session goal. Against Meta and Google there are three gaps: the score measures field coverage, not whether values are valid; the server path must be self-hosted, while Meta has a no-hosting option; and privacy settings are not defaults in partner templates, so none of the eight sites uses them while Meta's LDU is live on three of those sites."
+   ],
+   "ev": [
+    "T",
+    "N"
+   ]
+  }
+ ],
+ "good": [
+  [
+   "Fashion Nova：浏览器像素、自有服务端端点、Snap、Meta 网关使用同一个 event_id，去重条件完备。",
+   "Fashion Nova: the browser pixel, first-party server endpoint, Snap and the Meta gateway share one event_id, so deduplication is in place."
+  ],
+  [
+   "Crocs：Tealium 官方模板自动生成 md5 event_id，事件映射覆盖搜索、收藏、结账、支付信息。",
+   "Crocs: Tealium's official template generates an md5 event_id and maps search, wishlist, checkout and payment-info events."
+  ],
+  [
+   "Nike：商品页 ViewContent 带 uuid event_id，参数含 content_id 和金额。",
+   "Nike: product-page ViewContent carries a uuid event_id with content_id and value."
+  ],
+  [
+   "所有测试到的站点：ttclid 在会话内保持，事件带 callback。 条件测试在移动端浏览器标识下结果相同（8 个站点，52 个事件全部带测试点击 id）。",
+   "All tested sites: ttclid persists within the session and events carry the callback. The condition tests under a mobile user agent give the same result (eight sites, all 52 events carry the test click id)."
+  ]
+ ],
+ "deep.asks": [
+  {
+   "t": [
+    "产品与诊断：让匹配质量评分判断值是否有效，并向合作伙伴开放",
+    "Product and diagnostics: make the match-quality score judge validity, and open it to partners"
+   ],
+   "d": [
+    "把占位邮箱、空值哈希、未哈希的 cookie 计入评分；提供可批量读取的质量接口；评估免托管的服务端方案。",
+    "Count placeholder emails, empty-value hashes and unhashed cookies in the score; provide a quality interface readable in bulk; assess a server path that needs no hosting."
+   ],
+   "recs": "R1, R4, R11, R15"
+  },
+  {
+   "t": [
+    "合作伙伴模板：把隐私设置和自动采集开关补进 TikTok 的模板",
+    "Partner templates: add privacy settings and an automatic-collection switch to TikTok's templates"
+   ],
+   "d": [
+    "TikTok 自己维护的两个 GTM 模板加 LDU 和同意字段，服务端模板透传 LDU；mParticle 加 LDU 设置，Tealium 加同意映射；广告主没填去重 id 时由模板生成；受监管行业默认关闭自动采集。",
+    "Add LDU and consent fields to the two GTM templates TikTok maintains, and pass LDU through the server template; an LDU setting in mParticle and a consent mapping in Tealium; have the template generate a dedup id when the advertiser leaves it blank; automatic collection off by default for regulated sectors."
+   ],
+   "recs": "R2, R4, R10, R12, R14"
+  },
+  {
+   "t": [
+    "内部数据与试点：批准调取 12 个账户的数据并做 3 个对照试点",
+    "Internal data and pilots: approve a data pull for 12 accounts and three controlled pilots"
+   ],
+   "d": [
+    "本报告的服务端判断、影响估算和规模测算都是推断。事件管理工具里的数据可以在两周内把它们变成事实。",
+    "The server-path levels, impact estimates and sizing in this report are all inferences. Events Manager data can turn them into facts within two weeks."
+   ],
+   "recs": "R3, R7, R11"
+  }
+ ],
+ "scope": [
+  "范围：32 个美国广告主网站，即 AdCurrent 估算的前 25 大 TikTok 广告主中的 22 个，加 10 个在 TikTok 上投放活跃的零售和 DTC 站点。采集于 2026-12-22 至 12-23。方法：用真实浏览器从上海和洛杉矶两个出口加载公开页面并记录请求，美国 IP 的漏斗抓包和条件测试各 76 次；读 5 个站点的标签管理容器；用 urlscan.io 公开扫描和大样本数据交叉核对。26 组关键数字可由脚本从原始数据重算。只看浏览器端，没有下单，没有使用任何账户的内部数据。",
+  "Scope: 32 US advertiser websites, namely 22 of AdCurrent's modeled top 25 TikTok advertisers plus 10 retail and DTC sites active on TikTok. Collected 22-23 December 2026. Method: public pages loaded in a real browser from a Shanghai and a Los Angeles exit with every request recorded, 76 US-IP funnel captures and 76 condition-test captures; tag-manager containers read for five sites; cross-checks against public urlscan.io scans and large-sample data. 26 sets of key numbers can be recomputed from the raw data by script. Browser side only; no orders placed and no internal account data used."
+ ]
+}

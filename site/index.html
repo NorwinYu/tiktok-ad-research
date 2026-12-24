@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok 广告主网站埋点研究 · 交付物</title>
+<meta name="description" content="TikTok 广告主网站埋点研究：32 个美国广告主站点的像素覆盖、信号质量与美国 IP 条件测试。">
+<style>
+  :root{
+    --ink:#111827; --muted:#5b6472; --line:#e5e7eb; --bg:#f7f8fa; --card:#ffffff;
+    --accent:#0f766e; --accent2:#7c3aed; --sky:#0ea5e9;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);background:var(--bg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header.hero{background:linear-gradient(135deg,#0b2b33 0%,#12344a 45%,#2a1b4a 100%);color:#fff;padding:64px 0 56px}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;
+    border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;margin-bottom:18px}
+  h1{font-size:40px;line-height:1.22;margin:0 0 10px;font-weight:750;letter-spacing:-.01em}
+  .sub{font-size:19px;opacity:.86;margin:0 0 26px;font-weight:400}
+  .bottomline{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-left:4px solid #5eead4;
+    border-radius:10px;padding:16px 20px;max-width:880px;font-size:16px;margin:0 0 30px}
+  .bottomline b{color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:880px}
+  .stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 16px}
+  .stat .n{font-size:28px;font-weight:750;letter-spacing:-.01em}
+  .stat .l{font-size:13px;opacity:.78}
+  main{padding:44px 0 20px}
+  h2{font-size:25px;margin:44px 0 14px;letter-spacing:-.01em}
+  h2 .num{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
+  h3{font-size:18px;margin:26px 0 8px}
+  p{margin:8px 0;color:#1f2937}
+  .muted{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+    box-shadow:0 1px 2px rgba(16,24,40,.04);display:flex;flex-direction:column;gap:6px}
+  .card .t{font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .badge{font-size:12px;font-weight:600;color:var(--accent);background:#ecfdf5;border:1px solid #a7f3d0;border-radius:999px;padding:1px 9px;white-space:nowrap}
+  .card .d{font-size:14px;color:var(--muted)}
+  .card .links{margin-top:8px;font-size:14px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;border-radius:9px;padding:8px 14px;font-weight:600;font-size:14px;margin-top:6px}
+  .btn:hover{background:#0b5f59;text-decoration:none}
+  .btn.ghost{background:#fff;color:var(--accent);border:1px solid #a7f3d0}
+  .btn.ghost:hover{background:#ecfdf5}
+  .btn.small{padding:5px 10px;font-size:13px;margin-top:0}
+  .findings{counter-reset:f;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .finding{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14.5px;counter-increment:f}
+  .finding::before{content:counter(f);display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;
+    background:#ecfdf5;color:var(--accent);border-radius:50%;font-size:12px;font-weight:700;margin-right:8px}
+  .finding b{font-weight:650}
+  .finding.wide{grid-column:1 / -1}
+  .video{background:#0b1220;border-radius:14px;overflow:hidden;border:1px solid #1f2937}
+  .video video{display:block;width:100%;height:auto;background:#000}
+  .videobar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;color:#cbd5e1;font-size:13px;flex-wrap:wrap}
+  .videobar a{color:#5eead4}
+  .embed{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;height:640px;margin-top:10px}
+  .embed iframe{width:100%;height:100%;border:0;display:block}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f3f4f6;font-weight:650;font-size:13px;color:#374151;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  .note{font-size:13.5px;color:var(--muted)}
+  ul.clean{margin:8px 0;padding-left:20px}
+  ul.clean li{margin:5px 0}
+  .pill{display:inline-block;background:#eef2ff;color:#4338ca;border-radius:6px;padding:0 7px;font-size:13px;font-weight:600}
+  footer{margin-top:54px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+  @media (max-width:760px){
+    h1{font-size:29px} .stats{grid-template-columns:repeat(2,1fr)} .grid,.findings{grid-template-columns:1fr}
+    .embed{height:520px} header.hero{padding:44px 0 38px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Ad-tech research · 2026-12</span>
+    <h1>TikTok 广告主网站埋点研究</h1>
+    <p class="sub">32 个美国广告主站点：广告标签装了哪些、TikTok 像素的覆盖与信号质量如何、应该先改什么</p>
+    <p class="bottomline"><b>一句话结论：</b>样本站点中，TikTok 像素覆盖率低于 Meta 和 Google。已装像素的站点多数还有服务端通道，问题不在“缺事件”，而在<b>标识值无效、两条通道无法去重、隐私信号只配给了 Meta</b>。美国 IP 条件测试显示：退出信号生效后，TikTok 和 Meta 同样收不到事件。</p>
+    <div class="stats">
+      <div class="stat"><div class="n">32</div><div class="l">美国广告主站点</div></div>
+      <div class="stat"><div class="n">76 + 76</div><div class="l">漏斗抓包 + 条件测试抓包</div></div>
+      <div class="stat"><div class="n">105 页</div><div class="l">中英双语研究报告</div></div>
+      <div class="stat"><div class="n">26 / 26</div><div class="l">关键数字由脚本从原始数据复算一致</div></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h2><span class="num">01</span>交付物</h2>
+  <p class="muted">四份交付物来自同一份内容源（<code>report/content/</code>），数字一致。以下链接都在本页可直接打开。</p>
+  <div class="grid" style="margin-top:14px">
+    <div class="card">
+      <div class="t">交互式仪表盘 <span class="badge">HTML · 单文件</span></div>
+      <div class="d">按主题分页查看：概览、供应商、信号质量、同页对照、美国 IP 复测结果、建议与机会规模、数据与来源。中 / 英 / 双语可切换。</div>
+      <div class="links"><a class="btn" href="dashboard.html">打开仪表盘</a></div>
+    </div>
+    <div class="card">
+      <div class="t">完整研究报告 <span class="badge">PDF · 105 页</span></div>
+      <div class="d">中英双语。含带页码的目录与书签、方法章、发现、同页对照、建议与影响估算、法律与合规、局限、附录（含 26 项数字复核表）。</div>
+      <div class="links"><a class="btn" href="report.pdf">查看 / 下载 PDF</a></div>
+    </div>
+    <div class="card">
+      <div class="t">汇报演示文稿 <span class="badge">PPTX · 15 页</span></div>
+      <div class="d">中英双语，带讲稿备注。覆盖核心发现、三处信号问题、升级条件和建议。</div>
+      <div class="links"><a class="btn" href="deck.pptx">下载 PPTX</a></div>
+    </div>
+    <div class="card">
+      <div class="t">说明视频 <span class="badge">MP4 · 约 3 分钟</span></div>
+      <div class="d">中文旁白 + 字幕：问题、方法、对象、尝试、结果、结论与边界。同页下方可直接播放。</div>
+      <div class="links"><a class="btn ghost" href="video.mp4">下载 MP4</a> <a class="btn ghost" href="video.srt">字幕 SRT</a></div>
+    </div>
+  </div>
+
+  <h2><span class="num">02</span>说明视频（可直接播放）</h2>
+  <div class="video">
+    <video controls preload="metadata" src="video.mp4">
+      你的浏览器不支持视频播放，<a href="video.mp4">点击下载 MP4</a>。
+    </video>
+    <div class="videobar">
+      <span>TikTok 广告主网站埋点研究 · 说明视频（约 3 分钟，中文旁白 + 字幕）</span>
+      <span><a href="video.mp4">MP4</a> · <a href="video.srt">SRT 字幕</a></span>
+    </div>
+  </div>
+
+  <h2><span class="num">03</span>交互式仪表盘（可直接操作）</h2>
+  <p class="muted">如果下方嵌入页显示受限，请<a href="dashboard.html" target="_blank" rel="noopener">在新窗口打开仪表盘</a>。</p>
+  <div class="embed">
+    <iframe src="dashboard.html" title="TikTok 广告主网站埋点研究 · 交互式仪表盘" loading="lazy"></iframe>
+  </div>
+
+  <h2><span class="num">04</span>研究了什么</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="t">研究问题</div>
+      <div class="d">
+        1. 这些广告主网站上装了哪些广告供应商的标签？TikTok 像素的覆盖和 Meta、Google 相比如何？<br>
+        2. 装了 TikTok 像素的站点，发给 TikTok 的信号质量如何（事件覆盖、参数、用户标识、去重、点击 id、同意与退出信号）？和同一页面上 Meta、Google 收到的相比差在哪里？<br>
+        3. 基于这些观察，TikTok 在产品、合作伙伴模板和客户支持上应该优先改什么，量级多大？
+      </div>
+    </div>
+    <div class="card">
+      <div class="t">怎么做的</div>
+      <div class="d">
+        <b>三层证据：</b>网络层（真实浏览器抓到的请求载荷）、调用层（站点传给各厂商 SDK 的参数队列）、配置层（标签管理容器里的规则）；再用 urlscan.io、HTTP Archive、Semrush 等公开数据补充。<br>
+        <b>美国 IP 采集：</b>洛杉矶数据中心出口（144.168.61.6，AS25820），有头桌面 Chrome，每步等待 60 秒。漏斗与首页抓包 17 站 76 次；条件测试 8 站 76 次。<br>
+        <b>条件测试：</b>A 移动端浏览器标识 + 测试点击 id；B 开启 GPC、点击拒绝；C 4 个站点各 3 次全新会话重复。<br>
+        <b>不作弊：</b>只观察公开页面，不登录、不注册、不提交表单、不下单。
+      </div>
+    </div>
+  </div>
+
+  <h2><span class="num">05</span>主要发现</h2>
+  <div class="findings">
+    <div class="finding"><b>覆盖率低于 Meta 和 Google。</b>24 个完整扫描站点中，TikTok 9 个（38%），Meta 13 个（54%），Google 15 个（62%）。有 TikTok 的站点全部同时有 Meta。</div>
+    <div class="finding"><b>头部广告主缺口集中在 5 个账户。</b>22 个头部广告主中 12 个可能以网页转化为目标，其中 5 个没有像素（Liberty Mutual、AT&amp;T、Verizon、Capital One、Lego）；其余 10 个以 App、品牌或自有闭环为主。</div>
+    <div class="finding"><b>用户标识是最薄弱的环节。</b>5 个深度站点中 3 个传给 TikTok 的标识是空字符串哈希、占位邮箱或空对象；同一页 Meta 却拿到了有效标识。TikTok SDK 还把占位邮箱判为“有效”。</div>
+    <div class="finding"><b>两条通道无法去重。</b>5 个深度站点中 4 个有服务端通道。Gymshark 的浏览器事件 <code>event_id</code> 全为空，Samsung 的 Pageview 为空，而服务端也在发同类事件；Crocs、Fashion Nova 两边一致，是正面例子。</div>
+    <div class="finding"><b>隐私信号只配给了 Meta。</b>8 个站点的 TikTok 载荷中没有任何隐私字段；Meta 在 Sephora、Samsung、State Farm 对所有访客都带 LDU 标记。TikTok 的模板里没有这个默认项。</div>
+    <div class="finding"><b>退出后两家同样收不到。</b>开启 GPC 后 TikTok 请求全部为 0（Sephora 深层页被 403 拦）；Gymshark、Samsung 点击拒绝后 TikTok 和 Meta 均为 0。LDU 是合规对齐，不是找回信号。</div>
+    <div class="finding"><b>点击 id 能保持。</b>移动端浏览器标识 + 测试 ttclid 的 8 个站点中，落地页 27/27、下一页 25/25 的 TikTok 事件都带测试点击 id，cookie 8/8 写入并保持。</div>
+    <div class="finding wide"><b>工具基本齐全，差在有效性校验、默认值和采用率。</b>TikTok 已有事件匹配质量评分、诊断页、Events API 网关、像素同意模式、LDU 和互动会话优化目标；需要补的是：评分判断值是否有效、隐私设置在合作伙伴模板里成为默认项、服务端接入成本更低。</div>
+  </div>
+
+  <h2><span class="num">06</span>三处最值得优先改的信号问题</h2>
+  <table>
+    <tr><th>问题</th><th>观察到的证据（节选）</th><th>后果</th></tr>
+    <tr>
+      <td><b>① 标识值有效性</b><br><span class="note">传了字段，但值匹配不到人</span></td>
+      <td>Sephora 在商品页、加购等 4 步传 <code>sha256("")</code>；Gymshark 传占位邮箱 <code>sha256("no@email.com")</code> 和未哈希的原始 <code>_ga</code> cookie；Crocs 传空对象 <code>{}</code>，同页 Meta、Reddit 却拿到同一个 uuid。8 个站点只有 Fashion Nova 给匿名访客传了自有访客 ID。</td>
+      <td>跨浏览器、cookie 过期、曝光归因的转化匹配不上；占位值让“字段覆盖率”看起来正常。</td>
+    </tr>
+    <tr>
+      <td><b>② 双通道无共同 event_id</b><br><span class="note">浏览器和服务器各发各的，无法去重</span></td>
+      <td>Gymshark 浏览器 TikTok 事件带 <code>event_id</code> 0/12，mParticle 服务端默认用 message id；Samsung 浏览器 Pageview 为空而 Tealium 服务端有 <code>es_page_view</code>。对照：Crocs 11/11 全带 md5 并存入 <code>utag.globals</code>；Fashion Nova 浏览器与服务端 tag 的 eventId 逐字相同。</td>
+      <td>同一事件可能被算两次：报表数量最多翻倍，该事件报表成本最多偏低 50%（情景估算），污染优化模型与漏斗转化率。</td>
+    </tr>
+    <tr>
+      <td><b>③ 隐私信号（LDU）只给 Meta</b><br><span class="note">合规对齐，不是效果问题</span></td>
+      <td>TikTok 载荷里 0 个隐私字段（0/8 站点；条件测试 152 个事件里 0 个）；同一页 Meta 的 LDU：Sephora 9/9、Samsung 10/10、State Farm 2/4、AT&amp;T 3/3。Sephora（Adobe Launch）和 Crocs（Tealium）容器给 Meta 配了 LDU，5 个深度站点容器里都没有 TikTok 的 LDU 或同意模式。</td>
+      <td>Meta 收到的数据带使用限制标记，TikTok 没有。给 TikTok 补 LDU 不会让退出用户重新可见（GPC/拒绝后两家都不发）；LDU 对所有访客统一设置，是合规架构的一部分。</td>
+    </tr>
+  </table>
+  <p class="note" style="margin-top:10px">一个需要注意的例外：Ulta 在页面隐私中心选“Reject Non-Functional → Confirm My Choices”后，下一页仍加载 TikTok（Pageview、Metadata）和 Meta（不带 LDU 的 PageView）等；而且点击退出控件时，TikTok 的自动 Click 事件把按钮文字上报给了 TikTok。这是单次观察，报告已列为需要重复验证。</p>
+
+  <h2><span class="num">07</span>建议（R1–R15 摘要）</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="t">产品与诊断</div>
+      <div class="d"><b>R1</b> 校验标识参数的值（空值哈希、占位邮箱、<code>GA1.1.x</code> 形态 external_id、非 E.164 手机号），而不只校验是否存在。<b>R4</b> 让 <code>event_id</code> 成为默认项，两条通道一致。<b>R15</b> 降低服务端接入成本、向合作伙伴开放质量数据。<b>R5/R6</b> 补齐事件与参数；<b>R14</b> 受监管行业默认收紧自动采集；<b>R13</b> 用好已有的互动会话信号。</div>
+    </div>
+    <div class="card">
+      <div class="t">合作伙伴模板</div>
+      <div class="d"><b>R2</b> 用像素同意模式（holdConsent → grantConsent 补发）替代在标签管理器里拦截标签，解决同意时序丢事件。<b>R10</b> 把 LDU / 同意字段加进 TikTok 自己的 GTM 模板与服务端模板，mParticle 加 LDU 设置，Tealium 加同意映射。<b>R14</b> 默认值。</div>
+    </div>
+    <div class="card">
+      <div class="t">客户与账户</div>
+      <div class="d"><b>R3</b> 核实 Shopify 结账域的事件由哪条通道发送。<b>R11</b> 核实并修复服务端通道的事件质量。<b>R7</b> 核实 5 个头部缺口账户的接入状态。<b>R8</b> 提醒 Samsung 的 TikTok 规则 2026-12-31 到期。<b>R9</b> 把审计方法固化并扩展到真机移动端、住宅 IP。<b>R12</b> 受监管行业专项方案。</div>
+    </div>
+    <div class="card">
+      <div class="t">权威验证</div>
+      <div class="d">最强的验证是 Events Manager 中约 12 个账户的内部数据，以及 3 个对照试点；本报告的服务端判断、影响估算与规模测算都属于<strong>推断或情景算术</strong>，不是测量结果。</div>
+    </div>
+  </div>
+
+  <h2><span class="num">08</span>边界与局限</h2>
+  <ul class="clean">
+    <li><b>只能看到浏览器端。</b>Events API、应用内事件、服务端是否真的转发给 TikTok 都看不到；“没有网页像素”不等于“没有测量”。</li>
+    <li><b>美国出口只有一个加州数据中心 IP。</b>同意行为只代表加州；该 IP 下 TikTok 与 Meta 的首个事件常在 40 秒左右才发出，不代表真实用户。</li>
+    <li><b>“移动端”是桌面 Chrome + iPhone 浏览器标识 + 390 宽视口</b>，不是真实 Safari 或应用内浏览器。</li>
+    <li><b>每个 GPC / 拒绝条件只跑了一次、两个页面。</b>Sephora、State Farm 的退出需要提交表单，Crocs 的拒绝没点成，这三站没有证据；Ulta 退出后仍加载标签是单次观察。</li>
+    <li><b>未测：</b>真实 Safari / 应用内浏览器、住宅 IP、Shopify 结账页的像素内容、购买事件、State Farm 报价流程。</li>
+    <li>Similarweb 11 个站点返回 403 未取得；流量数据只用 Semrush 免费概览页（2026 年 11 月估算）。</li>
+    <li>影响区间和机会规模是情景区间（TikTok 公布的一个跨广告主平均值，换算区间 0.3–0.8），不是测量结果；合规部分不是法律意见。</li>
+  </ul>
+
+  <h2><span class="num">09</span>原始数据与复现</h2>
+  <p>全部原始抓包、解析脚本、复核脚本与报告内容源都在 GitHub 仓库里：<a href="https://github.com/NorwinYu/tiktok-ad-research" target="_blank" rel="noopener"><b>github.com/NorwinYu/tiktok-ad-research</b></a>。</p>
+  <table style="margin-top:10px">
+    <tr><th>目录</th><th>内容</th></tr>
+    <tr><td><code>deliverables/</code></td><td>报告 PDF、交互仪表盘 HTML、汇报 PPTX、说明视频 MP4 + SRT</td></tr>
+    <tr><td><code>data/raw/captures/</code></td><td><code>us-funnel/</code>（17 站 76 个 HAR）、<code>us-conditions/</code>（8 站 76 个 HAR）、<code>local-calls/</code>（本地调用层抓包）</td></tr>
+    <tr><td><code>data/raw/</code> 其余</td><td><code>homepage-scans/</code>、<code>tag-containers/</code>（5 站标签容器）、<code>traffic/</code></td></tr>
+    <tr><td><code>data/derived/</code></td><td>扫描矩阵、urlscan 汇总、<code>us-agent/</code>、<code>evidence_index.json</code>（26 项复核）</td></tr>
+    <tr><td><code>scripts/</code> · <code>report/</code> · <code>docs/</code></td><td>抓包/采集/分析脚本、报告内容源与生成脚本、方法 / 数据字典 / 来源 / 修订记录 / 研究笔记</td></tr>
+  </table>
+  <p class="note" style="margin-top:10px">复核命令：<code>python3 scripts/analyze/verify_claims.py --json data/derived/evidence_index.json</code> · 当前结果 26/26 一致。</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    TikTok 广告主网站埋点研究 · 采集时间 2026-12-22 至 2026-12-23 · 全部结论来自浏览器端抓包和公开资料，没有使用任何内部数据。
+    <br>源代码、原始数据与重新生成说明：<a href="https://github.com/NorwinYu/tiktok-ad-research" target="_blank" rel="noopener">GitHub 仓库</a>
+  </div>
+</footer>
+
+</body>
+</html>
